@@ -1,78 +1,38 @@
 [
  {
-  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-  "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-  "source": "TechCrunch AI",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 25.83
+  "title": "具身智能的终局玩家，可能不是机器人公司",
+  "url": "https://www.tmtpost.com/8221832.html",
+  "published": "Sun, 29 Nov 2026 16:08:39 +0800",
+  "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+  "source": "钛媒体",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 26.88
  },
  {
-  "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-  "url": "https://www.qbitai.com/2026/11/513611.html",
-  "published": "Sun, 29 Nov 2026 03:30:12 +0000",
-  "summary": "马斯克：亟需反内鬼机制",
+  "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+  "url": "https://www.qbitai.com/2026/11/513753.html",
+  "published": "Sun, 29 Nov 2026 14:27:14 +0000",
+  "summary": "",
   "source": "量子位",
   "feed_weight": 10,
   "region": "cn",
   "score": 23.8
  },
  {
-  "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
-  "url": "https://www.ithome.com/1/034/132.htm",
-  "published": "Sun, 29 Nov 2026 07:23:45 GMT",
-  "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快，得益于递归式自我改进技术（IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险，谷歌不会完全放弃人类监督。“人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。”在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon —— 该模型",
-  "source": "IT之家",
-  "feed_weight": 6,
+  "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+  "url": "https://www.qbitai.com/2026/11/513767.html",
+  "published": "Sun, 29 Nov 2026 14:27:27 +0000",
+  "summary": "辍学并加入AI实验室",
+  "source": "量子位",
+  "feed_weight": 10,
   "region": "cn",
-  "score": 20.16
+  "score": 18.9
  },
  {
-  "title": "优必选发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”",
-  "url": "https://www.ithome.com/1/034/100.htm",
-  "published": "Sun, 29 Nov 2026 06:53:53 GMT",
-  "summary": "IT之家 11 月 29 日消息，优必选今日发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”。据介绍，Walker S3 开箱即开工，部署效率提升 38%，自研拟人灵巧手运动精度提升 22%；身高 174cm，采用航空级轻量化材料，重 59.3kg（下降 14.29%），核心零部件大幅精简，线束数量下降 66%，螺丝数量减少 50%；全身 51 DoF，采用全新髋关节结构设计，支持 2 m/s 拟人行走。Walker S3 算力提升 500%，达 2070 TOPS；由 VLA 大模型驱动，新任务适配效率提升超 50%；支持 9 目分布式全景矩阵，升级 3MP",
-  "source": "IT之家",
-  "feed_weight": 6,
-  "region": "cn",
-  "score": 20.16
- },
- {
-  "title": "[OpenAI] GEO 最大流量来源是 GPT 还是 Claude 还是 Gemini 呢？",
-  "url": "https://www.v2ex.com/t/1260712",
-  "published": "2026-11-29T07:30:32Z",
-  "summary": "圈内大家都在唱衰 GPT，为什么 GEO 里 GPT 又很关键呢",
-  "source": "V2EX 最热",
-  "feed_weight": 5,
-  "region": "cn",
-  "score": 19.25
- },
- {
-  "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
-  "url": "https://www.tmtpost.com/8221620.html",
-  "published": "Sun, 29 Nov 2026 13:15:15 +0800",
-  "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
-  "source": "钛媒体",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 19.04
- },
- {
-  "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
-  "url": "https://www.tmtpost.com/8221633.html",
-  "published": "Sun, 29 Nov 2026 12:09:29 +0800",
-  "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
-  "source": "钛媒体",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 19.04
- },
- {
-  "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-  "url": "https://www.qbitai.com/2026/11/513695.html",
-  "published": "Sun, 29 Nov 2026 06:37:47 +0000",
+  "title": "腾讯AI赛马：WorkBuddy已立",
+  "url": "https://www.qbitai.com/2026/11/513721.html",
+  "published": "Sun, 29 Nov 2026 06:48:54 +0000",
   "summary": "",
   "source": "量子位",
   "feed_weight": 10,
@@ -80,58 +40,64 @@
   "score": 18.9
  },
  {
-  "title": "机器人也有“三折叠”了！明年量产进家庭",
-  "url": "https://www.qbitai.com/2026/11/513654.html",
-  "published": "Sun, 29 Nov 2026 04:53:48 +0000",
-  "summary": "",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 18.9
- },
- {
-  "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-  "url": "https://www.qbitai.com/2026/11/513627.html",
-  "published": "Sun, 29 Nov 2026 04:20:03 +0000",
-  "summary": "怕是要被Claude给搅黄了",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 18.9
- },
- {
-  "source": "Web · www.scriptbyai.com",
-  "title": "AI Model Release Calendar: Latest AI Model Releases by Date",
-  "url": "https://www.scriptbyai.com/ai-model-release-calendar",
-  "summary": "| Release Date | Model | Provider | Model Type |\n------|\n| Dec. 26, 2024 | DeepSeek-V3 | DeepSeek | General |\n| Sep. 25, 2024 | Llama 3.2 | Meta | General / Multimodal |\n| Sep. 19, 2024 | Qwen2.5 | Alibaba / Qwen | General / Coding / Math |\n| Jul. 24, 2024 | Mistral Large 2 | Mistral AI | General |\n| Jul. 23, 2024 | Llama 3.1 | Meta | General |\n| Jul. 18, 2024 | Mistral NeMo | Mistral AI | General |\n| Jun. 27, 2024 | Gemma 2 | Google DeepMind | General |\n| Jun. 7, 2024 | Qwen2 | Alibaba / Qwen |",
-  "published_at": "Thu, 26 Nov 2026 14:01:52 GMT",
-  "web_score": 0.79310596,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+  "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
   "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
+  "score": 17.01
  },
  {
-  "source": "Web · www.sevenlab.ai",
-  "title": "Daily AI news for developers",
-  "url": "https://www.sevenlab.ai/ai-news",
-  "summary": "Models\n\n### OVHcloud introduces Olala model family with 7-billion-parameter release\n\nOVHcloud has announced the Olala large language model family, beginning with Olala mini. The vendor states that this initial 7-billion-parameter model runs on hardware with 8GB of GPU memory and supports agentic workflows.\n\nModels\n\n### Gemini 4 Neon enters SevenLab AI leaderboard at fifth position\n\nGoogle's Gemini 4 Neon (xhigh) has joined the top ten on the SevenLab AI leaderboard, entering the table at rank fi",
-  "published_at": "Tue, 24 Nov 2026 07:00:00 GMT",
-  "web_score": 0.78082967,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
+  "title": "Why I can't sell you a €1 email inbox",
+  "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+  "published": "Sun, 29 Nov 2026 18:35:02 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
   "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
+  "score": 17.01
+ },
+ {
+  "title": "If you want failover to work well, use it often",
+  "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+  "published": "Sun, 29 Nov 2026 17:02:54 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "published": "Sun, 29 Nov 2026 10:46:31 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+  "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+  "published": "Sun, 29 Nov 2026 16:24:27 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+  "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+  "published": "Fri, 27 Nov 2026 13:00:00 +0000",
+  "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entr",
+  "source": "MIT Technology Review",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
  },
  {
   "source": "Web · www.instagram.com",
@@ -151,12 +117,46 @@
   ]
  },
  {
-  "source": "Web · www.youtube.com",
-  "title": "5 Major AI Models Released in November 2026",
-  "url": "https://www.youtube.com/watch?v=XzCAjdlUKjc",
-  "summary": "more accessible to a wider audience, including smaller businesses and individual developers. However, there are significant critiques surrounding this model. Internal discussions at Anthropic have raised safety concerns about the risks associated with releasing such advanced AI models. These concerns highlight the ongoing debate about the level of autonomy AI systems should possess and the importance of human oversight. Next up is Gemini 4 Hydrogen by Google, [music] released on November 12th, 2",
-  "published_at": "Thu, 26 Nov 2026 00:00:00 GMT",
-  "web_score": 0.7516481,
+  "source": "Web · superpowerdaily.com",
+  "title": "Products AI News | Superpower Daily",
+  "url": "https://superpowerdaily.com/topics/products",
+  "summary": "Products\n\n2 min\n\nNew AI products, features, apps, and platform releases.\n\nOpenAI / Google / Meta / Anthropic / Perplexity / Adobe / Apple\n\nWhy it matters\n\nAI product launches, feature releases, and consumer or enterprise product changes.\n\nProduct releases show where AI is becoming usable.\n\nFeature launches reveal platform strategy and distribution leverage.\n\nConsumer adoption often previews enterprise demand.\n\nLatest coverage\n\nRelated topics\n\nOne concise briefing connects productsto the products",
+  "published_at": "Thu, 26 Nov 2026 11:00:00 GMT",
+  "web_score": 0.71492666,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · aleph-alpha.com",
+  "title": "Aleph Alpha releases Kolibri 1.1 — Aleph Alpha",
+  "url": "https://aleph-alpha.com/en/news/kolibri-1-1-release",
+  "summary": "Light grey background with the black Kolibri hummingbird logo and the wordmark “Kolibri 1.1” in the centre, framed by thin stepped outlines in the corners\n\n# Aleph Alpha releases Kolibri 1.1: sovereign open-weight AI model with 3.4 times higher cost efficiency\n\nHeidelberg, 23 November 2026 – Seven weeks after launching Kolibri 1.0, German AI company Aleph Alpha today released Kolibri 1.1, an upgraded version of its sovereign open-weight language model. Available immediately on Hugging Face under",
+  "published_at": "Mon, 23 Nov 2026 23:00:00 GMT",
+  "web_score": 0.6866853,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · aiweekly.co",
+  "title": "AI News Today, November 29: Top Stories | AI Weekly",
+  "url": "https://aiweekly.co/ai-news-today",
+  "summary": "Willison: code-driven LLM illustrations beat image models\n\nAnt's Robbyant open-sources robot nav models, cuts error 85%\n\nSamsung to reveal first humanoid at CES 2027, 40-motor hands\n\nTrump: SEC to mandate 'super intelligence' over AI in filings\n\nClaude.ai training opt-out toggle vanishes; Anthropic docs still mention it\n\nMusk: Google wants to rent more compute from SpaceX\n\nAMD becomes first tech partner of HKSTP's new AI developer community\n\nMATCH Act could hand China 350 ASML scanners, LithoWar",
+  "published_at": "Sun, 29 Nov 2026 04:00:00 GMT",
+  "web_score": 0.6669308,
   "score": 78,
   "heat": 78,
   "quality": 78,

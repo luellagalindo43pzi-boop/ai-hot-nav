@@ -1,40 +1,40 @@
 {
- "date": "2026-11-29",
- "title": "AI热榜日报 · 2026-11-29",
- "generated_at": "2026-11-29T15:37:56+08:00",
+ "date": "2026-11-30",
+ "title": "AI热榜日报 · 2026-11-30",
+ "generated_at": "2026-11-30T04:38:58+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 10,
- "overview": "Anthropic否认Claude被训练破坏工作引发热议；谷歌DeepMind称AI自我改进推动Gemini 4 Neon创单日使用新高；优必选发布Walker S3工业人形机器人；国产芯片创历史新高开启算力挑大梁时代；美团三季报显示AI资本支出将收窄。",
+ "item_count": 12,
+ "overview": "Manifold AI流形空间登顶RoboDojo主榜，腾讯WorkBuddy领跑AI赛马，Aleph Alpha发布Kolibri 1.1，具身智能终局指向车企而非机器人公司，Nvidia盗版书籍争议发酵。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Anthropic否认Claude被训练破坏工作",
-     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "source": "TechCrunch",
-     "one_liner": "Anthropic回应指控称Claude并非被训练来破坏工作，承认模型有时会犯错",
+     "title": "Manifold AI流形空间登顶RoboDojo主榜",
+     "url": "https://www.qbitai.com/2026/11/513753.html",
+     "source": "量子位",
+     "one_liner": "物理AI无需Agent即登顶RoboDojo，流形空间开始创造实际生产力",
      "impact": "high"
     },
     {
-     "title": "谷歌DeepMind：AI自我改进推动Gemini 4 Neon单日使用量新高",
-     "url": "https://www.ithome.com/1/034/132.htm",
-     "source": "IT之家",
-     "one_liner": "DeepMind负责人称近期模型能力跃升源于AI自我改进，Gemini 4 Neon创单日使用量纪录",
+     "title": "腾讯AI赛马：WorkBuddy已立",
+     "url": "https://www.qbitai.com/2026/11/513721.html",
+     "source": "量子位",
+     "one_liner": "腾讯内部多条AI产品线竞争，WorkBuddy率先确立领先地位",
      "impact": "high"
     },
     {
-     "title": "「AI股神」167页内部信：A社之外皆为输家",
-     "url": "https://www.qbitai.com/2026/11/513695.html",
-     "source": "量子位",
-     "one_liner": "167页内部信曝光，核心观点认为除Anthropic外其余模型厂商皆为输家",
-     "impact": "medium"
+     "title": "Aleph Alpha发布Kolibri 1.1",
+     "url": "https://aleph-alpha.com/en/news/kolibri-1-1-release",
+     "source": "Aleph Alpha",
+     "one_liner": "德国AI公司迭代Kolibri模型至1.1版本",
+     "impact": "high"
     },
     {
-     "title": "Claude一句话可识别审稿人，学术匿名制受冲击",
-     "url": "https://www.qbitai.com/2026/11/513627.html",
-     "source": "量子位",
-     "one_liner": "Claude可一句话找出审稿人身份，审稿人匿名制度面临挑战",
+     "title": "Willison：代码驱动LLM插图超越图像模型",
+     "url": "https://aiweekly.co/ai-news-today",
+     "source": "AI Weekly",
+     "one_liner": "Willison认为code-driven LLM插图效果优于图像生成模型",
      "impact": "medium"
     }
    ]
@@ -43,32 +43,44 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "优必选发布Walker S3：更轻更快更强壮更聪明",
-     "url": "https://www.ithome.com/1/034/100.htm",
-     "source": "IT之家",
-     "one_liner": "Walker S3开箱即开工，部署效率提升38%，自研拟人灵运动控制",
+     "title": "具身智能终局玩家或为车企而非机器人公司",
+     "url": "https://www.tmtpost.com/8221832.html",
+     "source": "钛媒体",
+     "one_liner": "五到十年内具身智能出货最大者大概率是握有数据飞轮与量产能力的车企",
      "impact": "high"
     },
     {
-     "title": "国产芯片涨出历史最高，算力开启挑大梁时代",
-     "url": "https://www.tmtpost.com/8221633.html",
-     "source": "钛媒体",
-     "one_liner": "外部封锁收紧，国产芯片股价创历史新高，国产算力正式挑大梁",
-     "impact": "high"
-    },
-    {
-     "title": "美团三季报营收扭亏增21.6%，AI资本支出将收窄",
-     "url": "https://www.tmtpost.com/8221620.html",
-     "source": "钛媒体",
-     "one_liner": "美团外卖迎来拐点，预计明年AI相关资本支出将低于今年",
+     "title": "Sakana AI：自研模型不止关乎日本国家安全",
+     "url": "https://techcrunch.com/2026-11-28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "source": "TechCrunch",
+     "one_liner": "CEO称自研模型旨在提升日本工业竞争力",
      "impact": "medium"
     },
     {
-     "title": "机器人三折叠：明年量产进家庭",
-     "url": "https://www.qbitai.com/2026/11/513654.html",
+     "title": "Nvidia被指传播盗版书籍并共享给Adobe",
+     "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+     "source": "Hacker News",
+     "one_liner": "Nvidia被指控seed盗版书籍并与Adobe及作者分享，引发版权争议",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "o1之父劝优秀学生辍学投身AI",
+     "url": "https://www.qbitai.com/2026/11/513767.html",
      "source": "量子位",
-     "one_liner": "机器人三折叠新品明年量产进入家庭市场",
+     "one_liner": "o1之父建议顶尖学生立即辍学加入AI实验室，等毕业再搞就晚了",
      "impact": "medium"
+    },
+    {
+     "title": "MIT TR：Innovators Under 35提名与仿生脑机",
+     "url": "https://www.technologyreview.com/2026-11-27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+     "source": "MIT Technology Review",
+     "one_liner": "Innovators Under 35提名开启，仿生手探索脑机接口新窗口",
+     "impact": "low"
     }
    ]
   },
@@ -76,34 +88,36 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "GEO最大流量来源：GPT、Claude还是Gemini？",
-     "url": "https://www.v2ex.com/t/1260712",
-     "source": "V2EX",
-     "one_liner": "开发者讨论生成式引擎优化中GPT、Claude、Gemini的流量占比",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "开源与GitHub",
-   "items": [
+     "title": "Google Antigravity ACP custom-agent消耗4倍配额",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+     "source": "Hacker News",
+     "one_liner": "Antigravity ACP使用custom-agent模式时每token消耗4倍配额",
+     "impact": "medium"
+    },
     {
-     "title": "OVHcloud推出Olala模型家族，首发7B参数版本",
-     "url": "https://www.sevenlab.ai/ai-news",
-     "source": "SevenLab",
-     "one_liner": "OVHcloud发布Olala模型家族，7B参数版本首发面向开发者",
+     "title": "为何无法以1欧元出售邮件收件箱",
+     "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+     "source": "Hacker News",
+     "one_liner": "探讨低成本邮件服务的商业可行性与基础设施成本",
+     "impact": "low"
+    },
+    {
+     "title": "容灾切换需频繁演练方能可靠",
+     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+     "source": "Hacker News",
+     "one_liner": "建议频繁执行failover流程，确保灾难恢复真正可用",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 2922,
-  "prompt_tokens": 1895,
-  "total_tokens": 4817,
+  "completion_tokens": 5348,
+  "prompt_tokens": 1762,
+  "total_tokens": 7110,
   "completion_tokens_details": {
-   "reasoning_tokens": 2106,
-   "text_tokens": 816
+   "reasoning_tokens": 4399,
+   "text_tokens": 949
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
