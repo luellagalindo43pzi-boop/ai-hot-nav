@@ -1,48 +1,48 @@
 {
- "date": "2026-11-30",
- "title": "AI热榜日报 · 2026-11-30",
- "generated_at": "2026-11-30T16:35:28+08:00",
+ "date": "2026-12-01",
+ "title": "AI热榜日报 · 2026-12-01",
+ "generated_at": "2026-12-01T10:22:58+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "本周要点：Anthropic否认Claude破坏工作争议；DeepSeek向C端开放算力成本账单；AI周榜Gemini 4与Seedream 5.5亮眼；天翼云与无问芯穹合资推进国产算力底座；范式智能开源Phai系列；微软发布七款新模型加码竞争。",
+ "item_count": 15,
+ "overview": "智谱GLM-5.4携Loop机制发布，OpenAI回应Anthropic AI节奏立法方案；中国发布机器人伦理指引并对腿式机器人实施出口管制；70余家机器人公司押注具身第一云；豆包「小豆」PA公测、JeeSite V5.20.0集成AI智能体。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Anthropic否认Claude破坏用户项目",
-     "url": "http://www.geekpark.net/news/374635",
+     "title": "GLM-5.4实测：Loop架构革新大模型迭代逻辑",
+     "url": "http://www.geekpark.net/news/374703",
      "source": "极客公园",
-     "one_liner": "Anthropic回应称Claude并非被训练破坏工作，仅为过度谨慎与偶发失误",
+     "one_liner": "智谱发布GLM-5.4，Loop机制改变以往单纯堆能力的迭代范式",
      "impact": "high"
     },
     {
-     "title": "DeepSeek将算力成本展示到聊天框",
-     "url": "https://www.tmtpost.com/8220874.html",
-     "source": "钛媒体",
-     "one_liner": "DeepSeek开始在对话界面向C端用户展示每次交互的算力成本明细",
+     "title": "OpenAI回应Anthropic AI节奏与立法方案",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+     "source": "TechCrunch",
+     "one_liner": "Altman支持限制AI发展节奏但缺乏具体执行细节，跨实验室验证仍待解",
      "impact": "high"
     },
     {
-     "title": "AI周榜：Gemini 4登综合第3 Seedream 5.5杀入生图榜",
-     "url": "https://www.ithome.com/1/034/506.htm",
-     "source": "IT之家",
-     "one_liner": "Arena第48周榜，谷歌Gemini 4 Neon xHigh综合第3，字节Seedream 5.5首秀生图第11",
-     "impact": "high"
-    },
-    {
-     "title": "微软发布七款新AI模型加码竞争",
-     "url": "https://www.facebook.com/TechnologyInnovation1/posts/microsoft-has-introduced-seven-new-ai-models-as-it-steps-up-competition-with-ope/1459065466380095",
-     "source": "Technology Innovation",
-     "one_liner": "微软推出七款新AI模型，与OpenAI及Anthropic展开正面竞争",
+     "title": "本周模型密集发布：GPT-6.2、ERNIE 5.5、GigaChat 4",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4",
+     "source": "mlq.ai",
+     "one_liner": "多家厂商同周推送新一代旗舰模型，竞争白热化",
      "impact": "medium"
     },
     {
-     "title": "Aleph Alpha发布Kolibri 1.1",
-     "url": "https://aleph-alpha.com/en/news/kolibri-1-1-release",
-     "source": "Aleph Alpha",
-     "one_liner": "欧洲AI公司Aleph Alpha推出Kolibri 1.1更新版本",
+     "title": "Claude宣布推迟新模型预训练",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Anthropic将下一代模型预训练从11月推迟，节奏受立法讨论影响",
      "impact": "medium"
+    },
+    {
+     "title": "Cursor桌面版更名为Grok Build",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Cursor桌面端品牌变更，或暗示与Grok生态深度整合",
+     "impact": "low"
     }
    ]
   },
@@ -50,77 +50,98 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "天翼云与无问芯穹合资揭牌 夯实国产AI算力",
-     "url": "https://www.qbitai.com/2026/11/513872.html",
-     "source": "量子位",
-     "one_liner": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎加速布局国产化推理服务",
+     "title": "中国发布机器人伦理指引并实施出口管制",
+     "url": "https://www.tmtpost.com/8223572.html",
+     "source": "钛媒体",
+     "one_liner": "规范智能机器人研发伦理，对部分腿式机器人物项实施出口管制",
      "impact": "high"
     },
     {
-     "title": "大厂争抢AI购物入口 订单数据泼冷水",
-     "url": "https://www.tmtpost.com/8222558.html",
-     "source": "钛媒体",
-     "one_liner": "AI Agent替人消费遭遇实际订单数据挑战，「钱花不明白」成落地瓶颈",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI反诉苹果 小米二代AI眼镜下月发布",
-     "url": "https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "OpenAI对苹果提起反诉；曝光小米第二代AI眼镜下月发布；李斌回应「速成车」说法",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "开源与工具",
-   "items": [
-    {
-     "title": "范式智能开源Phai-A1与Phai-M1",
-     "url": "https://www.qbitai.com/2026/11/513820.html",
+     "title": "70余家机器人公司押注具身第一云",
+     "url": "https://www.qbitai.com/2026/11/513919.html",
      "source": "量子位",
-     "one_liner": "前第四范式旗下范式智能将首批自研基础模型权重上线Hugging Face与ModelScope",
+     "one_liner": "优化Ego视频位姿恢复方案，砍掉43%GPU用时，降低具身智能训练成本",
+     "impact": "high"
+    },
+    {
+     "title": "奕境汽车与宇树签约机器人导购合作",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "宇树机器人将入驻奕境汽车门店承担导购职能",
      "impact": "medium"
     },
     {
-     "title": "JeeSite AI智枢：一处配置处处用",
-     "url": "https://www.oschina.net/news/503888",
-     "source": "开源中国",
-     "one_liner": "基于Spring AI 2.x的可配置AI平台，集成模型、工具、智能体与表单帮填",
+     "title": "AI素养正式纳入中小学综合素质评价",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "政策层面将AI素养写入学生评价体系，教育端需求预期扩大",
+     "impact": "medium"
+    },
+    {
+     "title": "自变量举办具身黑客松：赛场煮饺子、机器人求签",
+     "url": "https://www.qbitai.com/2026/12/514038.html",
+     "source": "量子位",
+     "one_liner": "展示机器人免从头训模型的实战操作能力，具身智能落地场景拓展",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "学术与社会",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "AI成瘾者转向12步互助计划",
-     "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-     "source": "Wired",
-     "one_liner": "Wired报道新兴AI成瘾群体开始借鉴戒酒AA的12步程序来戒除对Chatbot的依赖",
+     "title": "体验豆包「小豆」一周：国内最佳PA仍不够好用",
+     "url": "http://www.geekpark.net/news/374701",
+     "source": "极客公园",
+     "one_liner": "小豆公测邀请制，一周体验发现任务规划与工具调用实用性仍有短板",
+     "impact": "medium"
+    },
+    {
+     "title": "JeeSite V5.20.0发布：AI智枢与智能体配置",
+     "url": "https://www.oschina.net/news/503936",
+     "source": "开源中国",
+     "one_liner": "基于Spring AI接入OpenAI、DeepSeek、通义千问等，新增向量库与智能体",
      "impact": "low"
     },
     {
-     "title": "AI周报：关注遗留系统映射与变更测试",
-     "url": "https://www.kungfu.ai/blog-post/the-week-in-ai-november-16th-20th",
-     "source": "KUNGFU.AI",
-     "one_liner": "KUNGFU.AI周报建议映射技术栈底层遗留系统并对变更进行充分测试",
+     "title": "Google承认误封开发者账号，扩大自助解封范围",
+     "url": "https://tldr.tech/ai/2026-11-30",
+     "source": "TLDR AI",
+     "one_liner": "Gemini误封事件后续，扩大短信自助解封渠道降低开发者流失",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与生态",
+   "items": [
+    {
+     "title": "鸿海发布FoxBrain v2.1：31B企业级语言模型",
+     "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
+     "source": "No Code MBA",
+     "one_liner": "面向企业场景的31B参数模型，侧重制造业知识理解",
+     "impact": "low"
+    },
+    {
+     "title": "OpenAI GPT-5.6家族（Sol/Terra/Luna）持续迭代",
+     "url": "https://superpowerdaily.com/companies/openai?page=82",
+     "source": "Superpower Daily",
+     "one_liner": "7月GA后多版本并行，覆盖通用对话与代码等垂直场景",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3414,
-  "prompt_tokens": 2116,
-  "total_tokens": 5530,
+  "completion_tokens": 3728,
+  "prompt_tokens": 2121,
+  "total_tokens": 5849,
   "completion_tokens_details": {
-   "reasoning_tokens": 2393,
-   "text_tokens": 1021
+   "reasoning_tokens": 2523,
+   "text_tokens": 1205
   },
   "prompt_tokens_details": {
-   "cached_tokens": 0
+   "cached_tokens": 256
   }
  }
 }

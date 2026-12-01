@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-01",
+ "title": "AI热榜日报 · 2026-12-01",
+ "generated_at": "2026-12-01T10:22:58+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 15,
+ "overview": "智谱GLM-5.4携Loop机制发布，OpenAI回应Anthropic AI节奏立法方案；中国发布机器人伦理指引并对腿式机器人实施出口管制；70余家机器人公司押注具身第一云；豆包「小豆」PA公测、JeeSite V5.20.0集成AI智能体。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "GLM-5.4实测：Loop架构革新大模型迭代逻辑",
+     "url": "http://www.geekpark.net/news/374703",
+     "source": "极客公园",
+     "one_liner": "智谱发布GLM-5.4，Loop机制改变以往单纯堆能力的迭代范式",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI回应Anthropic AI节奏与立法方案",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+     "source": "TechCrunch",
+     "one_liner": "Altman支持限制AI发展节奏但缺乏具体执行细节，跨实验室验证仍待解",
+     "impact": "high"
+    },
+    {
+     "title": "本周模型密集发布：GPT-6.2、ERNIE 5.5、GigaChat 4",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4",
+     "source": "mlq.ai",
+     "one_liner": "多家厂商同周推送新一代旗舰模型，竞争白热化",
+     "impact": "medium"
+    },
+    {
+     "title": "Claude宣布推迟新模型预训练",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Anthropic将下一代模型预训练从11月推迟，节奏受立法讨论影响",
+     "impact": "medium"
+    },
+    {
+     "title": "Cursor桌面版更名为Grok Build",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Cursor桌面端品牌变更，或暗示与Grok生态深度整合",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "中国发布机器人伦理指引并实施出口管制",
+     "url": "https://www.tmtpost.com/8223572.html",
+     "source": "钛媒体",
+     "one_liner": "规范智能机器人研发伦理，对部分腿式机器人物项实施出口管制",
+     "impact": "high"
+    },
+    {
+     "title": "70余家机器人公司押注具身第一云",
+     "url": "https://www.qbitai.com/2026/11/513919.html",
+     "source": "量子位",
+     "one_liner": "优化Ego视频位姿恢复方案，砍掉43%GPU用时，降低具身智能训练成本",
+     "impact": "high"
+    },
+    {
+     "title": "奕境汽车与宇树签约机器人导购合作",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "宇树机器人将入驻奕境汽车门店承担导购职能",
+     "impact": "medium"
+    },
+    {
+     "title": "AI素养正式纳入中小学综合素质评价",
+     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "政策层面将AI素养写入学生评价体系，教育端需求预期扩大",
+     "impact": "medium"
+    },
+    {
+     "title": "自变量举办具身黑客松：赛场煮饺子、机器人求签",
+     "url": "https://www.qbitai.com/2026/12/514038.html",
+     "source": "量子位",
+     "one_liner": "展示机器人免从头训模型的实战操作能力，具身智能落地场景拓展",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "体验豆包「小豆」一周：国内最佳PA仍不够好用",
+     "url": "http://www.geekpark.net/news/374701",
+     "source": "极客公园",
+     "one_liner": "小豆公测邀请制，一周体验发现任务规划与工具调用实用性仍有短板",
+     "impact": "medium"
+    },
+    {
+     "title": "JeeSite V5.20.0发布：AI智枢与智能体配置",
+     "url": "https://www.oschina.net/news/503936",
+     "source": "开源中国",
+     "one_liner": "基于Spring AI接入OpenAI、DeepSeek、通义千问等，新增向量库与智能体",
+     "impact": "low"
+    },
+    {
+     "title": "Google承认误封开发者账号，扩大自助解封范围",
+     "url": "https://tldr.tech/ai/2026-11-30",
+     "source": "TLDR AI",
+     "one_liner": "Gemini误封事件后续，扩大短信自助解封渠道降低开发者流失",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与生态",
+   "items": [
+    {
+     "title": "鸿海发布FoxBrain v2.1：31B企业级语言模型",
+     "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
+     "source": "No Code MBA",
+     "one_liner": "面向企业场景的31B参数模型，侧重制造业知识理解",
+     "impact": "low"
+    },
+    {
+     "title": "OpenAI GPT-5.6家族（Sol/Terra/Luna）持续迭代",
+     "url": "https://superpowerdaily.com/companies/openai?page=82",
+     "source": "Superpower Daily",
+     "one_liner": "7月GA后多版本并行，覆盖通用对话与代码等垂直场景",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 3728,
+  "prompt_tokens": 2121,
+  "total_tokens": 5849,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2523,
+   "text_tokens": 1205
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
