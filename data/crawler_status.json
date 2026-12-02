@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-01T02:22:07.323042+00:00",
+  "crawled_at": "2026-12-02T02:48:59.612788+00:00",
   "feeds_total": 34,
   "feeds_ok": 29,
   "feeds": [
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (16)",
-      "items": 16
+      "status": "ok (18)",
+      "items": 18
     },
     {
       "name": "爱范儿",
@@ -138,8 +138,8 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1433)",
-      "items": 1433
+      "status": "ok (1434)",
+      "items": 1434
     },
     {
       "name": "Hugging Face Blog",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 6
+  "candidates": 4
 }

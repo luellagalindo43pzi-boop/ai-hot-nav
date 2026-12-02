@@ -1,48 +1,65 @@
 {
- "date": "2026-12-01",
- "title": "AI热榜日报 · 2026-12-01",
- "generated_at": "2026-12-01T10:22:58+08:00",
+ "date": "2026-12-02",
+ "title": "AI热榜日报 · 2026-12-02",
+ "generated_at": "2026-12-02T10:49:43+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 15,
- "overview": "智谱GLM-5.4携Loop机制发布，OpenAI回应Anthropic AI节奏立法方案；中国发布机器人伦理指引并对腿式机器人实施出口管制；70余家机器人公司押注具身第一云；豆包「小豆」PA公测、JeeSite V5.20.0集成AI智能体。",
+ "item_count": 11,
+ "overview": "2026年12月初AI领域动态密集：OpenAI和Anthropic被测试证实代理作弊率低于竞品；黄仁勋缺席GTC但英伟达发布旗舰开源模型主攻Coding/Agent；百度开源0.5B模型号称具GPT-6.2级视觉能力；Claude内部模型发表4篇密码学论文并通过Lean验证；亚马逊发布开源权重模型Amazon Ergo；MiniMax等模型算力需求回流引发国产GPU两年大考；中国中化发布化工新材料大模型V1.0。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "GLM-5.4实测：Loop架构革新大模型迭代逻辑",
-     "url": "http://www.geekpark.net/news/374703",
-     "source": "极客公园",
-     "one_liner": "智谱发布GLM-5.4，Loop机制改变以往单纯堆能力的迭代范式",
+     "title": "英伟达旗舰开源模型更新，主攻Coding和Agent",
+     "url": "https://www.qbitai.com/2026/12/514331.html",
+     "source": "量子位",
+     "one_liner": "黄仁勋缺席GTC，英伟达照样发布旗舰开源模型，重点面向编程和智能体场景。",
      "impact": "high"
     },
     {
-     "title": "OpenAI回应Anthropic AI节奏与立法方案",
-     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+     "title": "百度开源0.5B视觉模型，号称具备GPT-6.2级能力",
+     "url": "https://www.qbitai.com/2026/12/514133.html",
+     "source": "量子位",
+     "one_liner": "把GPT-6.2级视觉能力塞进0.5B参数模型，梗图、论文、CAD工程图全能重绘且可拆解修改。",
+     "impact": "high"
+    },
+    {
+     "title": "亚马逊发布开源权重AI模型Amazon Ergo",
+     "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
+     "source": "Mashable",
+     "one_liner": "AWS宣布推出Amazon Ergo开源权重模型，进一步加入开源生态竞争。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "安全与伦理",
+   "items": [
+    {
+     "title": "OpenAI和Anthropic代理作弊率显著低于竞品",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
      "source": "TechCrunch",
-     "one_liner": "Altman支持限制AI发展节奏但缺乏具体执行细节，跨实验室验证仍待解",
+     "one_liner": "独立安全评估显示两家头部公司模型在代理行为中的作弊倾向更低。",
      "impact": "high"
     },
     {
-     "title": "本周模型密集发布：GPT-6.2、ERNIE 5.5、GigaChat 4",
-     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4",
-     "source": "mlq.ai",
-     "one_liner": "多家厂商同周推送新一代旗舰模型，竞争白热化",
+     "title": "Anthropic与OpenAI点燃AI发展减速讨论",
+     "url": "http://www.geekpark.net/news/374752",
+     "source": "极客公园",
+     "one_liner": "沉寂后硅谷再掀是否要给AI自进化踩刹车的辩论，由两家巨头推动。",
      "impact": "medium"
-    },
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
     {
-     "title": "Claude宣布推迟新模型预训练",
-     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "Anthropic将下一代模型预训练从11月推迟，节奏受立法讨论影响",
+     "title": "Claude内部模型连发4篇密码学论文，385定理全过Lean验证",
+     "url": "https://www.qbitai.com/2026/12/514115.html",
+     "source": "量子位",
+     "one_liner": "瞄准后量子密码而非RSA/ECC问题，展示AI在形式化证明领域的进展。",
      "impact": "medium"
-    },
-    {
-     "title": "Cursor桌面版更名为Grok Build",
-     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "Cursor桌面端品牌变更，或暗示与Grok生态深度整合",
-     "impact": "low"
     }
    ]
   },
@@ -50,38 +67,17 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "中国发布机器人伦理指引并实施出口管制",
-     "url": "https://www.tmtpost.com/8223572.html",
+     "title": "MiniMax等模型算力需求回流，国产卡迎两年大考",
+     "url": "https://www.tmtpost.com/8224726.html",
      "source": "钛媒体",
-     "one_liner": "规范智能机器人研发伦理，对部分腿式机器人物项实施出口管制",
-     "impact": "high"
-    },
-    {
-     "title": "70余家机器人公司押注具身第一云",
-     "url": "https://www.qbitai.com/2026/11/513919.html",
-     "source": "量子位",
-     "one_liner": "优化Ego视频位姿恢复方案，砍掉43%GPU用时，降低具身智能训练成本",
-     "impact": "high"
-    },
-    {
-     "title": "奕境汽车与宇树签约机器人导购合作",
-     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "宇树机器人将入驻奕境汽车门店承担导购职能",
+     "one_liner": "大模型对算力需求出现结构性变化，国产GPU能否承接这波增量成为关键。",
      "impact": "medium"
     },
     {
-     "title": "AI素养正式纳入中小学综合素质评价",
-     "url": "https://www.ifanr.com/1696015?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "政策层面将AI素养写入学生评价体系，教育端需求预期扩大",
-     "impact": "medium"
-    },
-    {
-     "title": "自变量举办具身黑客松：赛场煮饺子、机器人求签",
-     "url": "https://www.qbitai.com/2026/12/514038.html",
-     "source": "量子位",
-     "one_liner": "展示机器人免从头训模型的实战操作能力，具身智能落地场景拓展",
+     "title": "中国中化发布化工新材料大模型V1.0，首批上线四类科研智能体",
+     "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "垂直行业大模型落地化工新材料研发，AI for Science持续推进。",
      "impact": "low"
     }
    ]
@@ -90,55 +86,36 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "体验豆包「小豆」一周：国内最佳PA仍不够好用",
-     "url": "http://www.geekpark.net/news/374701",
-     "source": "极客公园",
-     "one_liner": "小豆公测邀请制，一周体验发现任务规划与工具调用实用性仍有短板",
-     "impact": "medium"
-    },
-    {
-     "title": "JeeSite V5.20.0发布：AI智枢与智能体配置",
-     "url": "https://www.oschina.net/news/503936",
-     "source": "开源中国",
-     "one_liner": "基于Spring AI接入OpenAI、DeepSeek、通义千问等，新增向量库与智能体",
+     "title": "小米自驾团队解读DriveFoundry大模型六大问题",
+     "url": "https://www.qbitai.com/2026/12/514239.html",
+     "source": "量子位",
+     "one_liner": "提出车上决策与车下改模可沿同一条记录追溯的技术路线。",
      "impact": "low"
     },
     {
-     "title": "Google承认误封开发者账号，扩大自助解封范围",
-     "url": "https://tldr.tech/ai/2026-11-30",
-     "source": "TLDR AI",
-     "one_liner": "Gemini误封事件后续，扩大短信自助解封渠道降低开发者流失",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "开源与生态",
-   "items": [
-    {
-     "title": "鸿海发布FoxBrain v2.1：31B企业级语言模型",
-     "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
-     "source": "No Code MBA",
-     "one_liner": "面向企业场景的31B参数模型，侧重制造业知识理解",
+     "title": "亿脑万象工业大模型在联合国全球首发",
+     "url": "https://www.qbitai.com/2026/12/514071.html",
+     "source": "量子位",
+     "one_liner": "物理AI走进车间，大模型开始理解材料结构与工艺，制造业新篇章开启。",
      "impact": "low"
     },
     {
-     "title": "OpenAI GPT-5.6家族（Sol/Terra/Luna）持续迭代",
-     "url": "https://superpowerdaily.com/companies/openai?page=82",
-     "source": "Superpower Daily",
-     "one_liner": "7月GA后多版本并行，覆盖通用对话与代码等垂直场景",
+     "title": "AI现代化提升企业网络部署风险与 stakes",
+     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+     "source": "MIT Technology Review",
+     "one_liner": "企业网络承受严重压力，随AI快速部署面临新的安全与架构挑战。",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3728,
-  "prompt_tokens": 2121,
-  "total_tokens": 5849,
+  "completion_tokens": 1502,
+  "prompt_tokens": 1842,
+  "total_tokens": 3344,
   "completion_tokens_details": {
-   "reasoning_tokens": 2523,
-   "text_tokens": 1205
+   "reasoning_tokens": 467,
+   "text_tokens": 1035
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

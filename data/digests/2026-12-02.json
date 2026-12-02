@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-02",
+ "title": "AI热榜日报 · 2026-12-02",
+ "generated_at": "2026-12-02T10:49:43+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 11,
+ "overview": "2026年12月初AI领域动态密集：OpenAI和Anthropic被测试证实代理作弊率低于竞品；黄仁勋缺席GTC但英伟达发布旗舰开源模型主攻Coding/Agent；百度开源0.5B模型号称具GPT-6.2级视觉能力；Claude内部模型发表4篇密码学论文并通过Lean验证；亚马逊发布开源权重模型Amazon Ergo；MiniMax等模型算力需求回流引发国产GPU两年大考；中国中化发布化工新材料大模型V1.0。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "英伟达旗舰开源模型更新，主攻Coding和Agent",
+     "url": "https://www.qbitai.com/2026/12/514331.html",
+     "source": "量子位",
+     "one_liner": "黄仁勋缺席GTC，英伟达照样发布旗舰开源模型，重点面向编程和智能体场景。",
+     "impact": "high"
+    },
+    {
+     "title": "百度开源0.5B视觉模型，号称具备GPT-6.2级能力",
+     "url": "https://www.qbitai.com/2026/12/514133.html",
+     "source": "量子位",
+     "one_liner": "把GPT-6.2级视觉能力塞进0.5B参数模型，梗图、论文、CAD工程图全能重绘且可拆解修改。",
+     "impact": "high"
+    },
+    {
+     "title": "亚马逊发布开源权重AI模型Amazon Ergo",
+     "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
+     "source": "Mashable",
+     "one_liner": "AWS宣布推出Amazon Ergo开源权重模型，进一步加入开源生态竞争。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "安全与伦理",
+   "items": [
+    {
+     "title": "OpenAI和Anthropic代理作弊率显著低于竞品",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+     "source": "TechCrunch",
+     "one_liner": "独立安全评估显示两家头部公司模型在代理行为中的作弊倾向更低。",
+     "impact": "high"
+    },
+    {
+     "title": "Anthropic与OpenAI点燃AI发展减速讨论",
+     "url": "http://www.geekpark.net/news/374752",
+     "source": "极客公园",
+     "one_liner": "沉寂后硅谷再掀是否要给AI自进化踩刹车的辩论，由两家巨头推动。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "Claude内部模型连发4篇密码学论文，385定理全过Lean验证",
+     "url": "https://www.qbitai.com/2026/12/514115.html",
+     "source": "量子位",
+     "one_liner": "瞄准后量子密码而非RSA/ECC问题，展示AI在形式化证明领域的进展。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "MiniMax等模型算力需求回流，国产卡迎两年大考",
+     "url": "https://www.tmtpost.com/8224726.html",
+     "source": "钛媒体",
+     "one_liner": "大模型对算力需求出现结构性变化，国产GPU能否承接这波增量成为关键。",
+     "impact": "medium"
+    },
+    {
+     "title": "中国中化发布化工新材料大模型V1.0，首批上线四类科研智能体",
+     "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "垂直行业大模型落地化工新材料研发，AI for Science持续推进。",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "小米自驾团队解读DriveFoundry大模型六大问题",
+     "url": "https://www.qbitai.com/2026/12/514239.html",
+     "source": "量子位",
+     "one_liner": "提出车上决策与车下改模可沿同一条记录追溯的技术路线。",
+     "impact": "low"
+    },
+    {
+     "title": "亿脑万象工业大模型在联合国全球首发",
+     "url": "https://www.qbitai.com/2026/12/514071.html",
+     "source": "量子位",
+     "one_liner": "物理AI走进车间，大模型开始理解材料结构与工艺，制造业新篇章开启。",
+     "impact": "low"
+    },
+    {
+     "title": "AI现代化提升企业网络部署风险与 stakes",
+     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+     "source": "MIT Technology Review",
+     "one_liner": "企业网络承受严重压力，随AI快速部署面临新的安全与架构挑战。",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 1502,
+  "prompt_tokens": 1842,
+  "total_tokens": 3344,
+  "completion_tokens_details": {
+   "reasoning_tokens": 467,
+   "text_tokens": 1035
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
