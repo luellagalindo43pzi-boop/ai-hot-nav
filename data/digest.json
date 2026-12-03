@@ -1,64 +1,66 @@
 {
- "date": "2026-12-02",
- "title": "AI热榜日报 · 2026-12-02",
- "generated_at": "2026-12-02T10:49:43+08:00",
+ "date": "2026-12-03",
+ "title": "AI热榜日报 · 2026-12-03",
+ "generated_at": "2026-12-03T15:37:54+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 11,
- "overview": "2026年12月初AI领域动态密集：OpenAI和Anthropic被测试证实代理作弊率低于竞品；黄仁勋缺席GTC但英伟达发布旗舰开源模型主攻Coding/Agent；百度开源0.5B模型号称具GPT-6.2级视觉能力；Claude内部模型发表4篇密码学论文并通过Lean验证；亚马逊发布开源权重模型Amazon Ergo；MiniMax等模型算力需求回流引发国产GPU两年大考；中国中化发布化工新材料大模型V1.0。",
+ "item_count": 14,
+ "overview": "12月2日至3日AI资讯密集更新：OpenAI推出ChatGPT Dots agent，AWS首次支持Claude本地部署，DeepSeek开源昇腾推理代码，Perplexity发布GPT-6.2系列模型，Ora获7500万美元融资，NVIDIA推动AI工厂标准化交付，Google推进Gemini实时交互竞争，亚马逊重兵布局云+AI融合生态，英伟达黄仁勋赴国会作证引发合规担忧。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "英伟达旗舰开源模型更新，主攻Coding和Agent",
-     "url": "https://www.qbitai.com/2026/12/514331.html",
-     "source": "量子位",
-     "one_liner": "黄仁勋缺席GTC，英伟达照样发布旗舰开源模型，重点面向编程和智能体场景。",
+     "title": "OpenAI将Dots Agent接入ChatGPT Plus并更新移动端设计",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "source": "TechCrunch AI",
+     "one_liner": "OpenAI向Plus用户推送Dots智能体功能，同步更新移动端Tab入口，强化多模态Agent体验。",
      "impact": "high"
     },
     {
-     "title": "百度开源0.5B视觉模型，号称具备GPT-6.2级能力",
-     "url": "https://www.qbitai.com/2026/12/514133.html",
-     "source": "量子位",
-     "one_liner": "把GPT-6.2级视觉能力塞进0.5B参数模型，梗图、论文、CAD工程图全能重绘且可拆解修改。",
+     "title": "AWS首次在自家AI Factory支持Anthropic Claude本地部署",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "source": "TechCrunch AI",
+     "one_liner": "在re:Invent大会上，AWS宣布Claude成为AI Factory可选项，企业可在自有数据中心部署。",
      "impact": "high"
     },
     {
-     "title": "亚马逊发布开源权重AI模型Amazon Ergo",
-     "url": "https://mashable.com/tech/amazon-announces-open-weight-ai-model-amazon-ergo",
-     "source": "Mashable",
-     "one_liner": "AWS宣布推出Amazon Ergo开源权重模型，进一步加入开源生态竞争。",
+     "title": "亚马逊联合Anthropic、OpenAI开放云端模型私有化部署",
+     "url": "https://www.ithome.com/1/036/266.htm",
+     "source": "IT之家",
+     "one_liner": "通过AWS AI Factory，客户可在数据中心直接运行Anthropic及OpenAI最新模型，降低部署门槛。",
+     "impact": "high"
+    },
+    {
+     "title": "Perplexity发布GPT-6.2 Astra与GPT-6.2 Sol，公布WANDR基准成绩",
+     "url": "https://new.nat6.net/en/categories/ai-models",
+     "source": "new.nat6.net",
+     "one_liner": "Perplexity推出两款新模型并公开WANDR评测结果，持续挑战主流模型性能上限。",
+     "impact": "medium"
+    },
+    {
+     "title": "谷歌拟推Gemini 4 Live与Live Translate，转向实时交互竞争",
+     "url": "https://www.tmtpost.com/8226895.html",
+     "source": "钛媒体",
+     "one_liner": "谷歌强调自然交互与跨设备协同能力，试图从模型智力竞赛转向AI使用场景竞争。",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "安全与伦理",
+   "title": "开源与GitHub",
    "items": [
     {
-     "title": "OpenAI和Anthropic代理作弊率显著低于竞品",
-     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-     "source": "TechCrunch",
-     "one_liner": "独立安全评估显示两家头部公司模型在代理行为中的作弊倾向更低。",
-     "impact": "high"
-    },
-    {
-     "title": "Anthropic与OpenAI点燃AI发展减速讨论",
-     "url": "http://www.geekpark.net/news/374752",
+     "title": "DeepSeek开源昇腾生产级推理代码DeepInfer，已承接实际流量",
+     "url": "http://www.geekpark.net/news/374816",
      "source": "极客公园",
-     "one_liner": "沉寂后硅谷再掀是否要给AI自进化踩刹车的辩论，由两家巨头推动。",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
+     "one_liner": "DeepSeek官方开源覆盖算子优化与通信改进的生产级推理代码，全面适配华为昇腾平台。",
+     "impact": "high"
+    },
     {
-     "title": "Claude内部模型连发4篇密码学论文，385定理全过Lean验证",
-     "url": "https://www.qbitai.com/2026/12/514115.html",
+     "title": "『云计算一哥』发布万亿参数首个开源大模型，推理速度2200 Token/s",
+     "url": "https://www.qbitai.com/2026/12/514404.html",
      "source": "量子位",
-     "one_liner": "瞄准后量子密码而非RSA/ECC问题，展示AI在形式化证明领域的进展。",
+     "one_liner": "知名云服务商推出自研万亿参数开源大模型，性能表现接近美版DeepSeek水平。",
      "impact": "medium"
     }
    ]
@@ -67,17 +69,45 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "MiniMax等模型算力需求回流，国产卡迎两年大考",
-     "url": "https://www.tmtpost.com/8224726.html",
-     "source": "钛媒体",
-     "one_liner": "大模型对算力需求出现结构性变化，国产GPU能否承接这波增量成为关键。",
+     "title": "Ora完成7500万美元融资，估值6个月飙升至4.35亿美元",
+     "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+     "source": "TechCrunch AI",
+     "one_liner": "红杉、Index、Bessemer联合领投，专注让网页与数字基础设施适配AI Agent需求。",
      "impact": "medium"
     },
     {
-     "title": "中国中化发布化工新材料大模型V1.0，首批上线四类科研智能体",
-     "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "垂直行业大模型落地化工新材料研发，AI for Science持续推进。",
+     "title": "OmAI联汇再获融资，加速物理AI基础模型落地",
+     "url": "https://www.qbitai.com/2026/12/514400.html",
+     "source": "量子位",
+     "one_liner": "公司以端侧原生多模态基础模型为核心，推动AI在真实物理世界的规模化应用。",
+     "impact": "low"
+    },
+    {
+     "title": "英伟达黄仁勋赴众议院闭门作证，出口合规风险陡升",
+     "url": "https://www.tmtpost.com/8226895.html",
+     "source": "钛媒体",
+     "one_liner": "英伟达面临客户尽调、创始人治理及出口管制等多重审查压力，股价走势受政策因素影响增大。",
+     "impact": "medium"
+    },
+    {
+     "title": "Andy Burnham警告AI迈入拐点，呼吁英国出台新监管框架",
+     "url": "https://www.bbc.com/news/articles/cmx28pdqp3r3o",
+     "source": "bbc.com",
+     "one_liner": "曼彻斯特市长援引AISI进展指出AI发展已至临界点，政府应尽快建立相应监管体系。",
+     "impact": "low"
+    },
+    {
+     "title": "亚马逊重金押注太空算力，芯片产能极限下寻求替代方案",
+     "url": "https://www.tmtpost.com/8227031.html",
+     "source": "钛媒体",
+     "one_liner": "地面数据中心扩张受限，太空建设被视为突破算力瓶颈的关键出路，成本虽高昂但前景引人瞩目。",
+     "impact": "medium"
+    },
+    {
+     "title": "NVIDIA希望AI工厂以集装箱形态快速交付，14天内就绪",
+     "url": "https://coolpowerindex.com/ai-news",
+     "source": "coolpowerindex.com",
+     "one_liner": "英伟达提出模块化AI基础设施方案，大幅缩短从采购到上线的时间周期。",
      "impact": "low"
     }
    ]
@@ -86,36 +116,22 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "小米自驾团队解读DriveFoundry大模型六大问题",
-     "url": "https://www.qbitai.com/2026/12/514239.html",
-     "source": "量子位",
-     "one_liner": "提出车上决策与车下改模可沿同一条记录追溯的技术路线。",
-     "impact": "low"
-    },
-    {
-     "title": "亿脑万象工业大模型在联合国全球首发",
-     "url": "https://www.qbitai.com/2026/12/514071.html",
-     "source": "量子位",
-     "one_liner": "物理AI走进车间，大模型开始理解材料结构与工艺，制造业新篇章开启。",
-     "impact": "low"
-    },
-    {
-     "title": "AI现代化提升企业网络部署风险与 stakes",
-     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-     "source": "MIT Technology Review",
-     "one_liner": "企业网络承受严重压力，随AI快速部署面临新的安全与架构挑战。",
+     "title": "LibTV APP手机AI视频创作实测：无限画布玩法令人惊喜",
+     "url": "http://www.geekpark.net/news/374751",
+     "source": "极客公园",
+     "one_liner": "作者第三次使用LibTV进行AI视频制作，借助多模型组合与创新功能实现高质量创作。",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 1502,
-  "prompt_tokens": 1842,
-  "total_tokens": 3344,
+  "completion_tokens": 1702,
+  "prompt_tokens": 1993,
+  "total_tokens": 3695,
   "completion_tokens_details": {
-   "reasoning_tokens": 467,
-   "text_tokens": 1035
+   "reasoning_tokens": 429,
+   "text_tokens": 1273
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

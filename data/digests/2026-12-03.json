@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-03",
+ "title": "AI热榜日报 · 2026-12-03",
+ "generated_at": "2026-12-03T15:37:54+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 14,
+ "overview": "12月2日至3日AI资讯密集更新：OpenAI推出ChatGPT Dots agent，AWS首次支持Claude本地部署，DeepSeek开源昇腾推理代码，Perplexity发布GPT-6.2系列模型，Ora获7500万美元融资，NVIDIA推动AI工厂标准化交付，Google推进Gemini实时交互竞争，亚马逊重兵布局云+AI融合生态，英伟达黄仁勋赴国会作证引发合规担忧。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "OpenAI将Dots Agent接入ChatGPT Plus并更新移动端设计",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "source": "TechCrunch AI",
+     "one_liner": "OpenAI向Plus用户推送Dots智能体功能，同步更新移动端Tab入口，强化多模态Agent体验。",
+     "impact": "high"
+    },
+    {
+     "title": "AWS首次在自家AI Factory支持Anthropic Claude本地部署",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "source": "TechCrunch AI",
+     "one_liner": "在re:Invent大会上，AWS宣布Claude成为AI Factory可选项，企业可在自有数据中心部署。",
+     "impact": "high"
+    },
+    {
+     "title": "亚马逊联合Anthropic、OpenAI开放云端模型私有化部署",
+     "url": "https://www.ithome.com/1/036/266.htm",
+     "source": "IT之家",
+     "one_liner": "通过AWS AI Factory，客户可在数据中心直接运行Anthropic及OpenAI最新模型，降低部署门槛。",
+     "impact": "high"
+    },
+    {
+     "title": "Perplexity发布GPT-6.2 Astra与GPT-6.2 Sol，公布WANDR基准成绩",
+     "url": "https://new.nat6.net/en/categories/ai-models",
+     "source": "new.nat6.net",
+     "one_liner": "Perplexity推出两款新模型并公开WANDR评测结果，持续挑战主流模型性能上限。",
+     "impact": "medium"
+    },
+    {
+     "title": "谷歌拟推Gemini 4 Live与Live Translate，转向实时交互竞争",
+     "url": "https://www.tmtpost.com/8226895.html",
+     "source": "钛媒体",
+     "one_liner": "谷歌强调自然交互与跨设备协同能力，试图从模型智力竞赛转向AI使用场景竞争。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "DeepSeek开源昇腾生产级推理代码DeepInfer，已承接实际流量",
+     "url": "http://www.geekpark.net/news/374816",
+     "source": "极客公园",
+     "one_liner": "DeepSeek官方开源覆盖算子优化与通信改进的生产级推理代码，全面适配华为昇腾平台。",
+     "impact": "high"
+    },
+    {
+     "title": "『云计算一哥』发布万亿参数首个开源大模型，推理速度2200 Token/s",
+     "url": "https://www.qbitai.com/2026/12/514404.html",
+     "source": "量子位",
+     "one_liner": "知名云服务商推出自研万亿参数开源大模型，性能表现接近美版DeepSeek水平。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "Ora完成7500万美元融资，估值6个月飙升至4.35亿美元",
+     "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+     "source": "TechCrunch AI",
+     "one_liner": "红杉、Index、Bessemer联合领投，专注让网页与数字基础设施适配AI Agent需求。",
+     "impact": "medium"
+    },
+    {
+     "title": "OmAI联汇再获融资，加速物理AI基础模型落地",
+     "url": "https://www.qbitai.com/2026/12/514400.html",
+     "source": "量子位",
+     "one_liner": "公司以端侧原生多模态基础模型为核心，推动AI在真实物理世界的规模化应用。",
+     "impact": "low"
+    },
+    {
+     "title": "英伟达黄仁勋赴众议院闭门作证，出口合规风险陡升",
+     "url": "https://www.tmtpost.com/8226895.html",
+     "source": "钛媒体",
+     "one_liner": "英伟达面临客户尽调、创始人治理及出口管制等多重审查压力，股价走势受政策因素影响增大。",
+     "impact": "medium"
+    },
+    {
+     "title": "Andy Burnham警告AI迈入拐点，呼吁英国出台新监管框架",
+     "url": "https://www.bbc.com/news/articles/cmx28pdqp3r3o",
+     "source": "bbc.com",
+     "one_liner": "曼彻斯特市长援引AISI进展指出AI发展已至临界点，政府应尽快建立相应监管体系。",
+     "impact": "low"
+    },
+    {
+     "title": "亚马逊重金押注太空算力，芯片产能极限下寻求替代方案",
+     "url": "https://www.tmtpost.com/8227031.html",
+     "source": "钛媒体",
+     "one_liner": "地面数据中心扩张受限，太空建设被视为突破算力瓶颈的关键出路，成本虽高昂但前景引人瞩目。",
+     "impact": "medium"
+    },
+    {
+     "title": "NVIDIA希望AI工厂以集装箱形态快速交付，14天内就绪",
+     "url": "https://coolpowerindex.com/ai-news",
+     "source": "coolpowerindex.com",
+     "one_liner": "英伟达提出模块化AI基础设施方案，大幅缩短从采购到上线的时间周期。",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "LibTV APP手机AI视频创作实测：无限画布玩法令人惊喜",
+     "url": "http://www.geekpark.net/news/374751",
+     "source": "极客公园",
+     "one_liner": "作者第三次使用LibTV进行AI视频制作，借助多模型组合与创新功能实现高质量创作。",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 1702,
+  "prompt_tokens": 1993,
+  "total_tokens": 3695,
+  "completion_tokens_details": {
+   "reasoning_tokens": 429,
+   "text_tokens": 1273
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
