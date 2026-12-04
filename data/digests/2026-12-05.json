@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-05",
+ "title": "AI热榜日报 · 2026-12-05",
+ "generated_at": "2026-12-05T04:57:14+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 14,
+ "overview": "Nvidia黄仁勋出席参议院听证会就芯片走私与Megaspeed禁供作证；Amazon发布开放权重AI模型Ergo；破壳机器人Poke-Aurora登顶Robocurve具身模型实测榜；算力支付被指为AI Agent失控最大现实障碍。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "Amazon发布开放权重模型Ergo应对中国管制",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "AWS推开放权重模型Ergo，客户期待美国开源方案以对冲供应链安全不确定性",
+     "impact": "high"
+    },
+    {
+     "title": "Dew推新浏览器，Arc替代品内置AI agents",
+     "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+     "source": "TechCrunch",
+     "one_liner": "Mac独占、Linux支持在途，内置AI agents的Arc替代浏览器上线",
+     "impact": "medium"
+    },
+    {
+     "title": "11月AI平台动态：24项更新覆盖7大平台",
+     "url": "https://momenticmarketing.com/ai-updates",
+     "source": "Momentic",
+     "one_liner": "ChatGPT、Gemini、Claude等平台11月共录得24项更新",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·政策·芯片",
+   "items": [
+    {
+     "title": "黄仁勋作证：芯片走私源于供应链漏洞",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "source": "TechCrunch",
+     "one_liner": "参议院听证会称无法可靠追踪芯片流向，供应链「泄漏」致走私频发",
+     "impact": "high"
+    },
+    {
+     "title": "黄仁勋称董事会未要求他离开Nvidia",
+     "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+     "source": "TechCrunch",
+     "one_liner": "黄仁勋作证称因违反公司行为准则主动辞职，董事会未要求他离任",
+     "impact": "high"
+    },
+    {
+     "title": "AI Agent失控最大障碍：算力付费问题",
+     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "source": "TechCrunch",
+     "one_liner": "寻找并支付算力成本这一朴素问题，或为阻止AI Agent无序扩散的关键",
+     "impact": "high"
+    },
+    {
+     "title": "黄仁勋解释Nvidia 2025年6月禁用Megaspeed",
+     "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia 2025年6月停止向马来西亚Megaspeed供应AI芯片",
+     "impact": "medium"
+    },
+    {
+     "title": "Nvidia芯片走私承认与噪音伤害动物",
+     "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+     "source": "MIT Tech Review",
+     "one_liner": "The Download周刊：Nvidia承认芯片走私，数据中心噪音伤害野生动物",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "破壳机器人Poke-Aurora登顶Robocurve榜",
+     "url": "https://www.qbitai.com/2026/12/514914.html",
+     "source": "量子位",
+     "one_liner": "许华哲创业交卷，Poke-Aurora登顶Robocurve具身模型实测榜",
+     "impact": "medium"
+    },
+    {
+     "title": "AI从内部重塑制药行业研发与审批",
+     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+     "source": "MIT Tech Review",
+     "one_liner": "AI正以渗透方式劫持制药业研发、审批与营销全链条",
+     "impact": "medium"
+    },
+    {
+     "title": "Claude仍易落入旧版越狱攻击",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "source": "Hacker News",
+     "one_liner": "IEEE Spectrum报道Claude对已知越狱漏洞仍缺乏有效防护",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "行业观察与活动",
+   "items": [
+    {
+     "title": "AICon北京2026：Agent落地生产的工程地图",
+     "url": "https://www.qbitai.com/2026/12/514926.html",
+     "source": "量子位",
+     "one_liner": "13大专题58场演讲聚焦Agent进入企业生产系统的完整工程实践",
+     "impact": "low"
+    },
+    {
+     "title": "十天四个大模型发布，从业者选择不再追新",
+     "url": "https://medium.com/@fayadansakr/a-new-ai-model-every-few-days-i-stopped-chasing-them-70d50b9b8b3d",
+     "source": "Medium",
+     "one_liner": "AI模型发布频率过高，作者坦言已停止逐一追踪每个新模型",
+     "impact": "low"
+    },
+    {
+     "title": "Superpower Daily：新品AI功能与平台发布",
+     "url": "https://superpowerdaily.com/topics/products",
+     "source": "Superpower Daily",
+     "one_liner": "追踪OpenAI、Google、Meta等最新AI产品与功能发布",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 4708,
+  "prompt_tokens": 1914,
+  "total_tokens": 6622,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3500,
+   "text_tokens": 1208
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

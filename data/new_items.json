@@ -1,100 +1,100 @@
 [
  {
-  "title": "MiniMax  M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件； ChatGPT 周活用户超 12 亿｜极客早知道",
-  "url": "http://www.geekpark.net/news/374873",
-  "published": "Fri, 04 Dec 2026 08:48:00 +0800",
-  "summary": "\nMiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片\n12 月 3 日消息，MiniMax 今日正式发布其新一代原生多模态大模型 M4，并首发上线 MiniMax Code。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。该模型总参数达 2.74 万亿，单 Token 激活 660 亿参数，支持百万 Token 上下文，是其迄今训练过的最智能模型。\n据介绍，M4 现已经过大规模强化学习，M4 在长程编码任务上的表现得到提升，同时在专业知识、芯片设计、金融商业、3D 建模与视频制作以及电脑操作等任务上展现出国内",
-  "source": "极客公园",
-  "feed_weight": 8,
+  "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+  "url": "https://www.qbitai.com/2026/12/514914.html",
+  "published": "Fri, 04 Dec 2026 03:23:36 +0000",
+  "summary": "许华哲创业最新交卷",
+  "source": "量子位",
+  "feed_weight": 10,
   "region": "cn",
-  "score": 42.56
+  "score": 28.7
  },
  {
-  "title": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
-  "url": "https://www.oschina.net/news/504062",
-  "published": "Fri, 04 Dec 2026 14:23:02 +0800",
-  "summary": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
-  "source": "开源中国",
-  "feed_weight": 6,
+  "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+  "url": "https://www.qbitai.com/2026/12/514926.html",
+  "published": "Fri, 04 Dec 2026 03:57:24 +0000",
+  "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+  "source": "量子位",
+  "feed_weight": 10,
   "region": "cn",
-  "score": 23.1
+  "score": 23.8
  },
  {
-  "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-  "url": "http://www.geekpark.net/news/374731",
-  "published": "Tue, 01 Dec 2026 13:58:59 +0800",
-  "summary": "\n作者｜宇航猿\n编辑｜靖宇\n\n不久前，就在 ChatGPT 迎来四周岁生日的前夕，剑桥词典公布了 2026 年的年度词汇。最终当选的词令人有些意外，没有落在某个前沿技术术语上，直接给了一个最基础的单词：\n「human」（人类）。\n\n剑桥词典选出的年度词汇&mdash;&mdash;人类｜图片来源：Cambridge Dictionary\n词典编辑部给出的理由很扎实。随着人工智能深度渗透日常，人们在过去一年里开始高频使用「human-made」「human-generated」这类复合词。同时进入年度词汇短名单的，还有代表智能体的「agent」，和代表非数字模拟世界的「analogue」。\n当机",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 22.96
- },
- {
-  "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-  "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-  "published": "Thu, 03 Dec 2026 06:03:43 GMT",
-  "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-  "source": "Latent Space",
-  "feed_weight": 8,
-  "region": "global",
-  "score": 22.96
- },
- {
-  "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-  "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-  "published": "Tue, 01 Dec 2026 20:18:12 GMT",
-  "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
-  "source": "Latent Space",
-  "feed_weight": 8,
-  "region": "global",
-  "score": 22.96
- },
- {
-  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-  "published": "Wed, 02 Dec 2026 01:05:00 GMT",
-  "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-  "source": "OpenAI News",
-  "feed_weight": 8,
-  "region": "global",
-  "score": 22.96
- },
- {
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-  "source": "OpenAI News",
-  "feed_weight": 8,
-  "region": "global",
-  "score": 22.96
- },
- {
-  "title": "Momentic builds software tests that adapt as products change",
-  "url": "https://openai.com/business/customer-stories/momentic",
-  "published": "Wed, 02 Dec 2026 00:00:00 GMT",
-  "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-  "source": "OpenAI News",
-  "feed_weight": 8,
-  "region": "global",
-  "score": 22.96
- },
- {
-  "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  "published": "Fri, 04 Dec 2026 00:35:52 +0000",
-  "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+  "title": "The biggest obstacle to runaway AI is paying for compute",
+  "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+  "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+  "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
   "source": "TechCrunch AI",
   "feed_weight": 9,
   "region": "global",
   "score": 21.42
  },
  {
-  "title": "The most important indicator in AI hasn’t turned red yet",
-  "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-  "published": "Thu, 03 Dec 2026 19:59:55 +0000",
-  "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+  "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "published": "Thu, 03 Dec 2026 19:52:11 +0000",
+  "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
   "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+  "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+  "published": "Thu, 03 Dec 2026 17:36:34 +0000",
+  "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "published": "Thu, 03 Dec 2026 16:40:08 +0000",
+  "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "Dew’s new web browser is an Arc alternative with AI agents",
+  "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+  "published": "Thu, 03 Dec 2026 15:17:42 +0000",
+  "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "Claude still falls for old jailbreak exploits",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "published": "Fri, 04 Dec 2026 18:03:19 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "Here’s how AI is hijacking the drug industry from the inside",
+  "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+  "published": "Fri, 04 Dec 2026 10:00:00 +0000",
+  "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the ",
+  "source": "MIT Technology Review",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+  "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+  "published": "Wed, 02 Dec 2026 13:10:00 +0000",
+  "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+  "source": "MIT Technology Review",
   "feed_weight": 9,
   "region": "global",
   "score": 21.42
@@ -106,23 +106,6 @@
   "summary": "# AI platform updates\n\nIn November 2026, Momentic recorded 24 updates from 7 platforms. The newest is from : Search history and AI training setting in Gemini in Search.\n\nNew models in November 2026: Images 2.6 (), Claude Fable 5.2 (), Gemini 4 Carbon (), Gemini 4 Hydrogen (), GPT-6.2 () and Gemini 4 Neon ().\n\nLast checked by Momentic's team\n\n## Newest model or update on each platform\n\nChatGPTLatest model: GPT-6.2Released\n\nGemini appLatest model: Gemini 4 NeonReleased\n\nGemini in SearchLatest mode",
   "published_at": "Tue, 01 Dec 2026 07:00:00 GMT",
   "web_score": 0.7525585,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
-  "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
- },
- {
-  "source": "Web · blog.google",
-  "title": "Google AI announcements from November 2026",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-  "summary": "This month’s headline belongs to our expanding Gemini 4 series, as we introduced Gemini 4 Neon, Carbon, and Hydrogen. Engineered to balance rapid execution with deep reasoning, these models tackle everything from complex coding and autonomous security workflows to fast, everyday task completion. We also added new creative and spatial frontiers with real-time world generation in Genie 4 and extended video creation in Gemini Omni 1.2 Flash. Across our consumer ecosystem, Gemini is making daily rou",
-  "published_at": "Thu, 03 Dec 2026 17:00:00 GMT",
-  "web_score": 0.7268136,
   "score": 78,
   "heat": 78,
   "quality": 78,
@@ -151,12 +134,29 @@
   ]
  },
  {
-  "source": "Web · www.wsj.com",
-  "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them - WSJ",
-  "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
-  "summary": "Nearly a year ago, Amazon.com’s AI czar, Peter DeSantis, took the reins of its challenged artificial-intelligence business. Now, his strategy is coming into clearer focus.\n\nOn Tuesday, Amazon AMZN 0.21%increase; up pointing triangle announced a new open-weight model for coding and professional work. The model, called Ergo, is the first major release by the company’s AI unit since a December 2025 reorganization.\n\nCopyright ©2026 Dow Jones & Company, Inc. All Rights Reserved. 87990cbe856818d5eddac",
-  "published_at": "Tue, 01 Dec 2026 17:45:00 GMT",
-  "web_score": 0.661595,
+  "source": "Web · medium.com",
+  "title": "Medium",
+  "url": "https://medium.com/@fayadansakr/a-new-ai-model-every-few-days-i-stopped-chasing-them-70d50b9b8b3d",
+  "summary": "In just about ten days, for instance, there were no fewer than four major AI announcements. At least, there may have been others. On November 9, there was Anthropic’s Claude Fable 5.2. Three versions of Google’s Gemini 4, Carbon, Hydrogen, and Neon, followed: 10th, 12th, and 18th, respectively. On the 17th, there was OpenAI’s release of GPT-6.2 Astra and Sol, and Alibaba managed to squeeze in Qwen4-Max on the 16th. Just a year or two ago, a list like this would have dominated my whole week. I wo",
+  "published_at": "Sun, 29 Nov 2026 15:08:59 GMT",
+  "web_score": 0.7088176,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · www.cnbc.com",
+  "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+  "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+  "summary": "AWS customers are eager for open-weight models from the U.S., “given all the uncertainty around security and regulation and supply chain access,” said Peter DeSantis, a senior vice president leading the company’s artificial general intelligence unit. ”‘Will I even have access if I use a non-U.S. open-weight model in three months, six months?’ And so, certainly a bunch of angst with our customers.”\n\nNvidia, Meta, Google, and startups Thinking Machines Lab and Reflection AI have all released open-",
+  "published_at": "Tue, 01 Dec 2026 17:45:01 GMT",
+  "web_score": 0.7049733,
   "score": 78,
   "heat": 78,
   "quality": 78,

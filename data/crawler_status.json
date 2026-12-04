@@ -1,19 +1,19 @@
 {
-  "crawled_at": "2026-12-04T08:00:09.118788+00:00",
+  "crawled_at": "2026-12-04T20:56:42.196160+00:00",
   "feeds_total": 34,
-  "feeds_ok": 28,
+  "feeds_ok": 29,
   "feeds": [
     {
       "name": "量子位",
       "url": "https://www.qbitai.com/feed",
-      "status": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-      "items": 0
+      "status": "ok (10)",
+      "items": 10
     },
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (20)",
-      "items": 20
+      "status": "ok (17)",
+      "items": 17
     },
     {
       "name": "爱范儿",
@@ -138,14 +138,14 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1444)",
-      "items": 1444
+      "status": "ok (1445)",
+      "items": 1445
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "ok (927)",
-      "items": 927
+      "status": "ok (928)",
+      "items": 928
     },
     {
       "name": "Lilian Weng",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 4
+  "candidates": 2
 }
