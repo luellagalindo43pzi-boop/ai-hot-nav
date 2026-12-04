@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-04",
+ "title": "AI热榜日报 · 2026-12-04",
+ "generated_at": "2026-12-04T16:00:50+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 12,
+ "overview": "MiniMax正式发布M4多模态旗舰模型适配国产芯片；阿里开源Qwen4-35B-A3B支持百万上下文；Google Gemini 4系列扩展重塑前沿格局；NSA联合OpenAI等七家发布后量子密码学迁移声明；OpenAI与Salesforce扩大合作；Nvidia CEO黄仁勋参议院信誉受质询；ChatGPT周活突破12亿。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "MiniMax M4多模态旗舰发布，适配国产芯片",
+     "url": "http://www.geekpark.net/news/374873",
+     "source": "极客公园",
+     "one_liner": "长程编码性能明显提升，适配华为950DT及平头哥真武M890等国产芯片",
+     "impact": "high"
+    },
+    {
+     "title": "Gemini 4系列扩展，DeepMind重回前沿",
+     "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+     "source": "Latent Space",
+     "one_liner": "Google DeepMind公布Gemini 4 Neon等新品，重新确立前沿地位",
+     "impact": "high"
+    },
+    {
+     "title": "ChatGPT发布4周年：最陡峭技术加速",
+     "url": "http://www.geekpark.net/news/374731",
+     "source": "极客公园",
+     "one_liner": "剑桥词典2026年度词汇未选前沿术语，侧面反映AI已融入日常语言",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI与Salesforce扩大合作",
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+     "source": "OpenAI News",
+     "one_liner": "将销售、营销及营收运营工作流接入ChatGPT和dots平台",
+     "impact": "medium"
+    },
+    {
+     "title": "Amazon新AI配方：开放权重模型加专属芯片",
+     "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+     "source": "WSJ",
+     "one_liner": "AI负责人Peter DeSantis推动开放权重模型与专用芯片协同路线",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "Qwen4-35B-A3B开源：3B激活百万上下文",
+     "url": "https://www.oschina.net/news/504062",
+     "source": "开源中国",
+     "one_liner": "35B参数仅激活3B，原生多模态，支持百万上下文，可自托管部署",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek发布开源AI风险管控文件",
+     "url": "http://www.geekpark.net/news/374873",
+     "source": "极客公园",
+     "one_liner": "DeepSeek同步发布AI风险管控文件，推动行业安全治理",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·政策·安全",
+   "items": [
+    {
+     "title": "NSA联合OpenAI等发布后量子密码学声明",
+     "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "source": "Latent Space",
+     "one_liner": "Anthropic、Apple、Google、OpenAI等七家响应NSA最高级别警报",
+     "impact": "high"
+    },
+    {
+     "title": "Nvidia CEO黄仁勋参议院信誉受质询",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "source": "TechCrunch",
+     "one_liner": "两党参议员就芯片出口管制施压，黄仁勋陈述遭质疑",
+     "impact": "medium"
+    },
+    {
+     "title": "GPU租赁价格企稳，AI算力市场未现拐点",
+     "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+     "source": "TechCrunch",
+     "one_liner": "GPU租赁价格保持稳定，市场仍在评估Nvidia算力供需状态",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "ChatGPT周活用户突破12亿",
+     "url": "http://www.geekpark.net/news/374873",
+     "source": "极客公园",
+     "one_liner": "ChatGPT周活跃用户超12亿，AI工具渗透率持续攀升",
+     "impact": "medium"
+    },
+    {
+     "title": "Momentic：GPT-6.2驱动自适应软件测试",
+     "url": "https://openai.com/business/customer-stories/momentic",
+     "source": "OpenAI News",
+     "one_liner": "利用GPT-6.2 Sol和Luna构建随产品变化自适应的测试Agent",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 4423,
+  "prompt_tokens": 2015,
+  "total_tokens": 6438,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3411,
+   "text_tokens": 1012
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
