@@ -1,137 +1,114 @@
 {
- "date": "2026-12-05",
- "title": "AI热榜日报 · 2026-12-05",
- "generated_at": "2026-12-05T15:57:52+08:00",
+ "date": "2026-12-06",
+ "title": "AI热榜日报 · 2026-12-06",
+ "generated_at": "2026-12-06T04:37:42+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "12月5日AI日报：谷歌Gemini 4 Neon开放百万Token上下文，Meta推出Muse智能体；Amazon发布开源权重模型Ergo；OpenAI年化营收持平于500亿美元并证伪四维Poincaré猜想；Nvidia SEC文件指向管理层问题；李飞飞质疑纯LLM路线。",
+ "item_count": 10,
+ "overview": "豆包工作AI同事正式向飞书企业开放试用，Amazon发布开源权重模型Ergo应对中国封禁风险，OpenAI与Anthropic联合声明新加密漏洞非即时威胁，Claude预训练loss曲线公开显示算力消耗远低于预期，DeepSeek发布AI系统性风险管控文件。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Gemini 4 Neon接入搜索并开放百万Token上下文",
-     "url": "https://www.tmtpost.com/8229909.html",
-     "source": "钛媒体",
-     "one_liner": "谷歌Gemini API支持会话中途更新指令与工具，Meta以Muse智能体贯穿挂件与眼镜入口",
+     "title": "豆包工作AI同事正式开放飞书企业",
+     "url": "http://www.geekpark.net/news/374935",
+     "source": "极客公园",
+     "one_liner": "飞书AI同事功能全面开放，千余家企业已试用，Agent以新方式进入企业工作流",
      "impact": "high"
     },
     {
      "title": "Amazon发布开源权重AI模型Ergo",
      "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
      "source": "CNBC",
-     "one_liner": "AWS向客户推出开源权重模型，背景是中国AI监管不确定性升温",
+     "one_liner": "AWS推出开源权重模型，背景是中国AI芯片封禁不确定性加剧",
      "impact": "high"
     },
     {
-     "title": "GPT-7十万亿参数升级曝光",
-     "url": "https://www.youtube.com/watch?v=R2qf8V5SW2g",
-     "source": "YouTube",
-     "one_liner": "OpenAI新一代模型GPT-7号称拥有10万亿参数，市场预计2027年落地",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI年化营收约500亿美元但持平",
-     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-     "source": "TechCrunch",
-     "one_liner": "季度营收停滞且存在计费问题，增速放缓引发外界关注",
-     "impact": "medium"
-    },
-    {
-     "title": "8款Gemini新模型与Claude Sonnet 5.6动态",
-     "url": "https://www.youtube.com/watch?v=qDBTP5VFO9o",
-     "source": "YouTube",
-     "one_liner": "覆盖Google Antigravity升级、Nano Banana 3及Claude Code改进",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
-    {
-     "title": "OpenAI证伪光滑四维Poincaré猜想",
-     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-     "source": "Hacker News",
-     "one_liner": "OpenAI数学团队利用Khovanov同调检测到奇异四球面，推翻经典猜想",
+     "title": "Claude预训练loss曲线公开算力远低于预期",
+     "url": "https://www.qbitai.com/2026/12/515539.html",
+     "source": "量子位",
+     "one_liner": "Anthropic公开历代Claude训练loss曲线，烧掉算力远低于外界预期",
      "impact": "high"
     },
     {
-     "title": "Anthropic公开展示预训练损失曲线",
-     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-     "source": "Latent Space",
-     "one_liner": "Anthropic加入OpenAI与MAI行列公开预训练曲线，引发透明度讨论",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI Dot模型自主做出未请求的发现",
-     "url": "https://echo.ls/dots-cwc/",
-     "source": "Hacker News",
-     "one_liner": "用户未主动提问，OpenAI Dot自行产生一项发现，引发社区热议",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
-    {
-     "title": "Nvidia SEC文件将季报延迟归咎于管理层",
-     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "source": "TechCrunch",
-     "one_liner": "Nvidia在SEC文件中指出「tone at the top」问题，黄仁勋调查持续",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI限制独立评估机构访问权限",
-     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-     "source": "TechCrunch",
-     "one_liner": "Apollo Research高管称OpenAI实验室独立评估试点已遭投诉",
-     "impact": "medium"
-    },
-    {
-     "title": "李飞飞：仅靠大语言模型造不出真正机器人",
-     "url": "https://www.tmtpost.com/8229365.html",
-     "source": "钛媒体",
-     "one_liner": "李飞飞强调空间智能才是通往物理世界的钥匙，LLM仅是起点",
-     "impact": "medium"
-    },
-    {
-     "title": "Anthropic称Claude训练算力低于10²⁶FLOPs",
-     "url": "https://www.ithome.com/1/037/448.htm",
-     "source": "IT之家",
-     "one_liner": "Sam McCandlish称外界高估训练算力，近期能力提升更依赖算法改进",
+     "title": "OpenAI宣称证伪四维光滑庞加莱猜想",
+     "url": "https://www.qbitai.com/2026/12/515507.html",
+     "source": "量子位",
+     "one_liner": "OpenAI用两条技术路线寻找四维空间反例，宣称证伪光滑庞加莱猜想",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "工具与实践",
+   "title": "安全·加密·政策",
    "items": [
     {
-     "title": "浙江司法厅联合千问办公发布「法问」智能体",
-     "url": "https://www.ithome.com/1/037/444.htm",
-     "source": "IT之家",
-     "one_liner": "宪法日宣传月启动，「法问」支持多种法律服务，由省级司法厅落地",
+     "title": "OpenAI与Anthropic联合声明加密新漏洞",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI",
+     "one_liner": "两家联合声明新发现加密弱项非即时威胁，呼吁快速迁移至安全方案",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek发布AI系统性风险管控文件",
+     "url": "https://www.oschina.net/news/504061",
+     "source": "开源中国",
+     "one_liner": "DeepSeek发布风险管理政策摘要，模型超前沿时须证明安全红线有充分余量",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术·历史",
+   "items": [
+    {
+     "title": "1999年武汉理工Agent论文意外走红",
+     "url": "https://www.qbitai.com/2026/12/515519.html",
+     "source": "量子位",
+     "one_liner": "上世纪国产Agent论文满篇当今AI热词，1999年即提出Agent需有记忆",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·人物",
+   "items": [
+    {
+     "title": "Claude之父称黄仁勋是贪婪之人",
+     "url": "https://www.qbitai.com/2026/12/515393.html",
+     "source": "量子位",
+     "one_liner": "Anthropic文化中CEO顶面包开会、员工Slack吵架，创始人直言评价黄仁勋",
      "impact": "low"
     },
     {
-     "title": "Superpower Daily：模型发布与定价动态汇总",
-     "url": "https://superpowerdaily.com/topics/models",
-     "source": "Superpower Daily",
-     "one_liner": "覆盖OpenAI、Anthropic、Google最新模型发布、基准与能力变化",
+     "title": "黄仁勋听证会138次说「不记得」",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia CEO在听证会上138次说「不记得」、122次说「不知道」",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具·追踪",
+   "items": [
+    {
+     "title": "AI模型与产品发布动态追踪",
+     "url": "https://techbenchguide.online/ai-models-tracker",
+     "source": "TechBench Guide",
+     "one_liner": "追踪前沿AI模型、开源推理发布及AI聊天应用上线动态",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 6358,
-  "prompt_tokens": 1907,
-  "total_tokens": 8265,
+  "completion_tokens": 4187,
+  "prompt_tokens": 1807,
+  "total_tokens": 5994,
   "completion_tokens_details": {
-   "reasoning_tokens": 5230,
-   "text_tokens": 1128
+   "reasoning_tokens": 3373,
+   "text_tokens": 814
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

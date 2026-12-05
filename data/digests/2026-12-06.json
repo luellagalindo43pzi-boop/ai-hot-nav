@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-06",
+ "title": "AI热榜日报 · 2026-12-06",
+ "generated_at": "2026-12-06T04:37:42+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 10,
+ "overview": "豆包工作AI同事正式向飞书企业开放试用，Amazon发布开源权重模型Ergo应对中国封禁风险，OpenAI与Anthropic联合声明新加密漏洞非即时威胁，Claude预训练loss曲线公开显示算力消耗远低于预期，DeepSeek发布AI系统性风险管控文件。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "豆包工作AI同事正式开放飞书企业",
+     "url": "http://www.geekpark.net/news/374935",
+     "source": "极客公园",
+     "one_liner": "飞书AI同事功能全面开放，千余家企业已试用，Agent以新方式进入企业工作流",
+     "impact": "high"
+    },
+    {
+     "title": "Amazon发布开源权重AI模型Ergo",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "AWS推出开源权重模型，背景是中国AI芯片封禁不确定性加剧",
+     "impact": "high"
+    },
+    {
+     "title": "Claude预训练loss曲线公开算力远低于预期",
+     "url": "https://www.qbitai.com/2026/12/515539.html",
+     "source": "量子位",
+     "one_liner": "Anthropic公开历代Claude训练loss曲线，烧掉算力远低于外界预期",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI宣称证伪四维光滑庞加莱猜想",
+     "url": "https://www.qbitai.com/2026/12/515507.html",
+     "source": "量子位",
+     "one_liner": "OpenAI用两条技术路线寻找四维空间反例，宣称证伪光滑庞加莱猜想",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "安全·加密·政策",
+   "items": [
+    {
+     "title": "OpenAI与Anthropic联合声明加密新漏洞",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI",
+     "one_liner": "两家联合声明新发现加密弱项非即时威胁，呼吁快速迁移至安全方案",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek发布AI系统性风险管控文件",
+     "url": "https://www.oschina.net/news/504061",
+     "source": "开源中国",
+     "one_liner": "DeepSeek发布风险管理政策摘要，模型超前沿时须证明安全红线有充分余量",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术·历史",
+   "items": [
+    {
+     "title": "1999年武汉理工Agent论文意外走红",
+     "url": "https://www.qbitai.com/2026/12/515519.html",
+     "source": "量子位",
+     "one_liner": "上世纪国产Agent论文满篇当今AI热词，1999年即提出Agent需有记忆",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·人物",
+   "items": [
+    {
+     "title": "Claude之父称黄仁勋是贪婪之人",
+     "url": "https://www.qbitai.com/2026/12/515393.html",
+     "source": "量子位",
+     "one_liner": "Anthropic文化中CEO顶面包开会、员工Slack吵架，创始人直言评价黄仁勋",
+     "impact": "low"
+    },
+    {
+     "title": "黄仁勋听证会138次说「不记得」",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia CEO在听证会上138次说「不记得」、122次说「不知道」",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具·追踪",
+   "items": [
+    {
+     "title": "AI模型与产品发布动态追踪",
+     "url": "https://techbenchguide.online/ai-models-tracker",
+     "source": "TechBench Guide",
+     "one_liner": "追踪前沿AI模型、开源推理发布及AI聊天应用上线动态",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 4187,
+  "prompt_tokens": 1807,
+  "total_tokens": 5994,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3373,
+   "text_tokens": 814
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
