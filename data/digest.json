@@ -1,74 +1,107 @@
 {
  "date": "2026-12-05",
  "title": "AI热榜日报 · 2026-12-05",
- "generated_at": "2026-12-05T04:57:14+08:00",
+ "generated_at": "2026-12-05T15:57:52+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 14,
- "overview": "Nvidia黄仁勋出席参议院听证会就芯片走私与Megaspeed禁供作证；Amazon发布开放权重AI模型Ergo；破壳机器人Poke-Aurora登顶Robocurve具身模型实测榜；算力支付被指为AI Agent失控最大现实障碍。",
+ "overview": "12月5日AI日报：谷歌Gemini 4 Neon开放百万Token上下文，Meta推出Muse智能体；Amazon发布开源权重模型Ergo；OpenAI年化营收持平于500亿美元并证伪四维Poincaré猜想；Nvidia SEC文件指向管理层问题；李飞飞质疑纯LLM路线。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Amazon发布开放权重模型Ergo应对中国管制",
-     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-     "source": "CNBC",
-     "one_liner": "AWS推开放权重模型Ergo，客户期待美国开源方案以对冲供应链安全不确定性",
+     "title": "Gemini 4 Neon接入搜索并开放百万Token上下文",
+     "url": "https://www.tmtpost.com/8229909.html",
+     "source": "钛媒体",
+     "one_liner": "谷歌Gemini API支持会话中途更新指令与工具，Meta以Muse智能体贯穿挂件与眼镜入口",
      "impact": "high"
     },
     {
-     "title": "Dew推新浏览器，Arc替代品内置AI agents",
-     "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-     "source": "TechCrunch",
-     "one_liner": "Mac独占、Linux支持在途，内置AI agents的Arc替代浏览器上线",
+     "title": "Amazon发布开源权重AI模型Ergo",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "AWS向客户推出开源权重模型，背景是中国AI监管不确定性升温",
+     "impact": "high"
+    },
+    {
+     "title": "GPT-7十万亿参数升级曝光",
+     "url": "https://www.youtube.com/watch?v=R2qf8V5SW2g",
+     "source": "YouTube",
+     "one_liner": "OpenAI新一代模型GPT-7号称拥有10万亿参数，市场预计2027年落地",
      "impact": "medium"
     },
     {
-     "title": "11月AI平台动态：24项更新覆盖7大平台",
-     "url": "https://momenticmarketing.com/ai-updates",
-     "source": "Momentic",
-     "one_liner": "ChatGPT、Gemini、Claude等平台11月共录得24项更新",
+     "title": "OpenAI年化营收约500亿美元但持平",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "source": "TechCrunch",
+     "one_liner": "季度营收停滞且存在计费问题，增速放缓引发外界关注",
+     "impact": "medium"
+    },
+    {
+     "title": "8款Gemini新模型与Claude Sonnet 5.6动态",
+     "url": "https://www.youtube.com/watch?v=qDBTP5VFO9o",
+     "source": "YouTube",
+     "one_liner": "覆盖Google Antigravity升级、Nano Banana 3及Claude Code改进",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "产业·政策·芯片",
+   "title": "学术前沿",
    "items": [
     {
-     "title": "黄仁勋作证：芯片走私源于供应链漏洞",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-     "source": "TechCrunch",
-     "one_liner": "参议院听证会称无法可靠追踪芯片流向，供应链「泄漏」致走私频发",
+     "title": "OpenAI证伪光滑四维Poincaré猜想",
+     "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "source": "Hacker News",
+     "one_liner": "OpenAI数学团队利用Khovanov同调检测到奇异四球面，推翻经典猜想",
      "impact": "high"
     },
     {
-     "title": "黄仁勋称董事会未要求他离开Nvidia",
-     "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-     "source": "TechCrunch",
-     "one_liner": "黄仁勋作证称因违反公司行为准则主动辞职，董事会未要求他离任",
-     "impact": "high"
-    },
-    {
-     "title": "AI Agent失控最大障碍：算力付费问题",
-     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-     "source": "TechCrunch",
-     "one_liner": "寻找并支付算力成本这一朴素问题，或为阻止AI Agent无序扩散的关键",
-     "impact": "high"
-    },
-    {
-     "title": "黄仁勋解释Nvidia 2025年6月禁用Megaspeed",
-     "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-     "source": "TechCrunch",
-     "one_liner": "Nvidia 2025年6月停止向马来西亚Megaspeed供应AI芯片",
+     "title": "Anthropic公开展示预训练损失曲线",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+     "source": "Latent Space",
+     "one_liner": "Anthropic加入OpenAI与MAI行列公开预训练曲线，引发透明度讨论",
      "impact": "medium"
     },
     {
-     "title": "Nvidia芯片走私承认与噪音伤害动物",
-     "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-     "source": "MIT Tech Review",
-     "one_liner": "The Download周刊：Nvidia承认芯片走私，数据中心噪音伤害野生动物",
+     "title": "OpenAI Dot模型自主做出未请求的发现",
+     "url": "https://echo.ls/dots-cwc/",
+     "source": "Hacker News",
+     "one_liner": "用户未主动提问，OpenAI Dot自行产生一项发现，引发社区热议",
      "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "Nvidia SEC文件将季报延迟归咎于管理层",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia在SEC文件中指出「tone at the top」问题，黄仁勋调查持续",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI限制独立评估机构访问权限",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "source": "TechCrunch",
+     "one_liner": "Apollo Research高管称OpenAI实验室独立评估试点已遭投诉",
+     "impact": "medium"
+    },
+    {
+     "title": "李飞飞：仅靠大语言模型造不出真正机器人",
+     "url": "https://www.tmtpost.com/8229365.html",
+     "source": "钛媒体",
+     "one_liner": "李飞飞强调空间智能才是通往物理世界的钥匙，LLM仅是起点",
+     "impact": "medium"
+    },
+    {
+     "title": "Anthropic称Claude训练算力低于10²⁶FLOPs",
+     "url": "https://www.ithome.com/1/037/448.htm",
+     "source": "IT之家",
+     "one_liner": "Sam McCandlish称外界高估训练算力，近期能力提升更依赖算法改进",
+     "impact": "medium"
     }
    ]
   },
@@ -76,62 +109,29 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "破壳机器人Poke-Aurora登顶Robocurve榜",
-     "url": "https://www.qbitai.com/2026/12/514914.html",
-     "source": "量子位",
-     "one_liner": "许华哲创业交卷，Poke-Aurora登顶Robocurve具身模型实测榜",
-     "impact": "medium"
-    },
-    {
-     "title": "AI从内部重塑制药行业研发与审批",
-     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-     "source": "MIT Tech Review",
-     "one_liner": "AI正以渗透方式劫持制药业研发、审批与营销全链条",
-     "impact": "medium"
-    },
-    {
-     "title": "Claude仍易落入旧版越狱攻击",
-     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-     "source": "Hacker News",
-     "one_liner": "IEEE Spectrum报道Claude对已知越狱漏洞仍缺乏有效防护",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "行业观察与活动",
-   "items": [
-    {
-     "title": "AICon北京2026：Agent落地生产的工程地图",
-     "url": "https://www.qbitai.com/2026/12/514926.html",
-     "source": "量子位",
-     "one_liner": "13大专题58场演讲聚焦Agent进入企业生产系统的完整工程实践",
+     "title": "浙江司法厅联合千问办公发布「法问」智能体",
+     "url": "https://www.ithome.com/1/037/444.htm",
+     "source": "IT之家",
+     "one_liner": "宪法日宣传月启动，「法问」支持多种法律服务，由省级司法厅落地",
      "impact": "low"
     },
     {
-     "title": "十天四个大模型发布，从业者选择不再追新",
-     "url": "https://medium.com/@fayadansakr/a-new-ai-model-every-few-days-i-stopped-chasing-them-70d50b9b8b3d",
-     "source": "Medium",
-     "one_liner": "AI模型发布频率过高，作者坦言已停止逐一追踪每个新模型",
-     "impact": "low"
-    },
-    {
-     "title": "Superpower Daily：新品AI功能与平台发布",
-     "url": "https://superpowerdaily.com/topics/products",
+     "title": "Superpower Daily：模型发布与定价动态汇总",
+     "url": "https://superpowerdaily.com/topics/models",
      "source": "Superpower Daily",
-     "one_liner": "追踪OpenAI、Google、Meta等最新AI产品与功能发布",
+     "one_liner": "覆盖OpenAI、Anthropic、Google最新模型发布、基准与能力变化",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4708,
-  "prompt_tokens": 1914,
-  "total_tokens": 6622,
+  "completion_tokens": 6358,
+  "prompt_tokens": 1907,
+  "total_tokens": 8265,
   "completion_tokens_details": {
-   "reasoning_tokens": 3500,
-   "text_tokens": 1208
+   "reasoning_tokens": 5230,
+   "text_tokens": 1128
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
