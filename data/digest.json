@@ -1,54 +1,80 @@
 {
- "date": "2026-12-06",
- "title": "AI热榜日报 · 2026-12-06",
- "generated_at": "2026-12-06T15:43:17+08:00",
+ "date": "2026-12-07",
+ "title": "AI热榜日报 · 2026-12-07",
+ "generated_at": "2026-12-07T04:39:18+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "12月6日AI日报：OpenAI与Anthropic罕见联合声明AI发现互联网加密算法漏洞；DeepSeek开源华为昇腾推理代码，Anthropic因安全推迟下一代模型；OceanBase首轮融资超40亿元；美国大模型凭RSI递归自改进再度领先。",
+ "item_count": 14,
+ "overview": "Amazon发布Ergo开源模型，DeepSeek循环Transformer仅需4张GPU跑8轮，MiniMax CEO首谈M4工程路线，Anthropic获15亿美元AI服务注资，特斯拉FSD在华开推售价6.4万，MSRA开源Agent框架跑赢官方Harness。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI与Anthropic联手：AI发现互联网加密算法漏洞",
-     "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
-     "source": "AP News",
-     "one_liner": "两公司联合声明AI模型发现数据保护弱点，强烈支持加快转向后量子密码学",
+     "title": "亚马逊推出Ergo：快速低成本开源权重模型",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "source": "About Amazon",
+     "one_liner": "Amazon发布1.1万亿参数agentic推理模型Ergo，主打低成本开源",
      "impact": "high"
     },
     {
-     "title": "DeepSeek开源华为昇腾推理代码；Anthropic推迟下一代模型",
-     "url": "https://www.tmtpost.com/8230067.html",
-     "source": "钛媒体",
-     "one_liner": "DeepSeek发布昇腾平台生产级推理代码；Anthropic因安全推迟训练；ChatGPT付费破1亿",
-     "impact": "high"
-    },
-    {
-     "title": "美国大模型凭RSI递归自改进再度领先，中美竞争或入新阶段",
-     "url": "https://www.tmtpost.com/8230262.html",
-     "source": "钛媒体",
-     "one_liner": "复盘蒸馏追赶历程，剖析算力受限与RSI新逻辑，判断中国需搭建自主闭环研发体系",
-     "impact": "high"
-    },
-    {
-     "title": "谷歌Antigravity周活跃用户突破500万",
-     "url": "https://www.ithome.com/1/037/679.htm",
-     "source": "IT之家",
-     "one_liner": "DeepMind工程师宣布里程碑，官方将为所有用户重置Gemini额度以庆祝",
+     "title": "12月最佳AI模型排名与对比更新",
+     "url": "https://felloai.com/best-ai-models",
+     "source": "FelloAI",
+     "one_liner": "Fable 5.2夺WebDev榜首，OpenAI新模型跻身前列",
      "impact": "medium"
     },
     {
-     "title": "DeepMind推出Gemini Robotics 2.5机器人模型",
-     "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+     "title": "DeepSeek爆改循环Transformer 4张GPU循环8轮",
+     "url": "https://www.qbitai.com/2026/12/515552.html",
+     "source": "量子位",
+     "one_liner": "将循环机制嵌入编码器，验证循环架构在推理效率上的优势",
+     "impact": "high"
+    },
+    {
+     "title": "MiniMax CEO闫俊杰首谈M4技术路线与工程优化",
+     "url": "https://www.tmtpost.com/8230850.html",
+     "source": "钛媒体",
+     "one_liner": "国产大模型算力受限下，MiniMax与DeepSeek、Kimi走不同技术路线",
+     "impact": "medium"
+    },
+    {
+     "title": "奥数金牌进入15B模型时代 国产开源手机可跑",
+     "url": "https://www.qbitai.com/2026/12/515458.html",
+     "source": "量子位",
+     "one_liner": "MiniCPM5-15B-A2.5B发布，端侧即可运行奥数级别推理",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI扩大加州公共服务AI接入范围",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "source": "OpenAI News",
+     "one_liner": "加州州及地方政府可免月费使用ChatGPT Enterprise",
+     "impact": "low"
+    },
+    {
+     "title": "本周模型速览：Qwen4、Amazon Ergo、Gemini 4 Live",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live",
+     "source": "MLQ.ai",
+     "one_liner": "三大新模型同周发布，Ergo达1.1万亿参数，Qwen4与Gemini 4 Live齐亮相",
+     "impact": "high"
+    }
+   ]
+  },
+  {
+   "title": "开源与学术",
+   "items": [
+    {
+     "title": "前核心研究员揭秘OpenAI与Anthropic底层架构",
+     "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
      "source": "InfoQ中文",
-     "one_liner": "打造更安全、更灵巧、学习速度更快的机器人模型，面向工业场景升级",
+     "one_liner": "万字长文披露后训练靠30人熬夜打补丁，架构接近Kimi",
      "impact": "medium"
     },
     {
-     "title": "MiniMax M4发布，跑通国产算力训推全流程",
-     "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "MiniMax M4发布并验证国产算力训练推理链路；Meta被曝考虑重新做手机",
+     "title": "MSRA开源Agent框架 bash跑赢御三家官方Harness",
+     "url": "https://www.qbitai.com/2026/12/515599.html",
+     "source": "量子位",
+     "one_liner": "一个bash脚本实现Agent调度，性能超越三大厂商官方框架",
      "impact": "medium"
     }
    ]
@@ -57,51 +83,32 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "OceanBase首轮融资超40亿元，估值超240亿元",
-     "url": "https://www.tmtpost.com/8230067.html",
-     "source": "钛媒体",
-     "one_liner": "分布式数据库厂商OceanBase完成首轮融资，估值突破240亿元",
+     "title": "Anthropic 15亿美元AI服务投资内幕",
+     "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+     "source": "Latent Space",
+     "one_liner": "代码变便宜后如何选项目、保持小团队并定价，Eddie Siegel详解",
      "impact": "high"
     },
     {
-     "title": "Anthropic投资方呼吁全球AI监管，否则面临灭绝风险",
-     "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-     "source": "BBC",
-     "one_liner": "投资方公开呼吁建立全球性AI监管框架，警告不监管恐带来生存级威胁",
-     "impact": "medium"
-    },
-    {
-     "title": "八家巨头联合呼吁加速后量子密码学标准升级",
-     "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "防范量子计算与AI双重威胁，八家科技巨头联合推动加密标准提前升级",
-     "impact": "medium"
-    },
-    {
-     "title": "鸿蒙生态设备规模突破14.8亿台",
-     "url": "http://www.geekpark.net/news/374941",
+     "title": "极客公园2026年度InnoForce 50发布",
+     "url": "http://www.geekpark.net/news/374936",
      "source": "极客公园",
-     "one_liner": "华为何刚表示鸿蒙设备破亿是全新起点，生态规模已达14.8亿台",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
-    {
-     "title": "大模型后训练：AReno训推一体架构设计",
-     "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "AICon北京分享AReno架构，实现训练与推理一体化设计以提升后训练效率",
+     "one_liner": "用创新重估价值，AI不再仅是技术而是产品分工协作方式",
      "impact": "medium"
     },
     {
-     "title": "电商广告模型生成式演进与后训练实践",
-     "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "AICon北京探讨电商广告模型从判别式向生成式演进及后训练落地实践",
-     "impact": "low"
+     "title": "OpenAI宣言、Anthropic推迟预训练、Google逆转",
+     "url": "https://tldr.tech/ai/2026-12-01",
+     "source": "TLDR AI",
+     "one_liner": "三大厂商同步动作：OpenAI发宣言、Anthropic延后预训练、Google翻盘",
+     "impact": "medium"
+    },
+    {
+     "title": "特斯拉FSD在华开推售价6.4万 抖音上线CLI能力",
+     "url": "http://www.geekpark.net/news/374930",
+     "source": "极客公园",
+     "one_liner": "FSD覆盖10个车型版本，个人账号可接入AI智能体",
+     "impact": "medium"
     }
    ]
   },
@@ -109,22 +116,22 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "将「天生不确定」的大模型装入金融级生产系统",
-     "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "AI评判AI不可靠，探讨金融场景下如何管控大模型不确定性并保障系统可靠性",
+     "title": "2026年11月新发布AI模型全景概览",
+     "url": "https://www.youtube.com/watch?v=qpr-WidbYmI",
+     "source": "YouTube",
+     "one_liner": "GPT-6 Sol与Luna、Astra等模型密集发布，梳理当月核心更新",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4243,
-  "prompt_tokens": 2146,
-  "total_tokens": 6389,
+  "completion_tokens": 6403,
+  "prompt_tokens": 1933,
+  "total_tokens": 8336,
   "completion_tokens_details": {
-   "reasoning_tokens": 3140,
-   "text_tokens": 1103
+   "reasoning_tokens": 5292,
+   "text_tokens": 1111
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
