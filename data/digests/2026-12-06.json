@@ -1,114 +1,130 @@
 {
  "date": "2026-12-06",
  "title": "AI热榜日报 · 2026-12-06",
- "generated_at": "2026-12-06T04:37:42+08:00",
+ "generated_at": "2026-12-06T15:43:17+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 10,
- "overview": "豆包工作AI同事正式向飞书企业开放试用，Amazon发布开源权重模型Ergo应对中国封禁风险，OpenAI与Anthropic联合声明新加密漏洞非即时威胁，Claude预训练loss曲线公开显示算力消耗远低于预期，DeepSeek发布AI系统性风险管控文件。",
+ "item_count": 13,
+ "overview": "12月6日AI日报：OpenAI与Anthropic罕见联合声明AI发现互联网加密算法漏洞；DeepSeek开源华为昇腾推理代码，Anthropic因安全推迟下一代模型；OceanBase首轮融资超40亿元；美国大模型凭RSI递归自改进再度领先。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "豆包工作AI同事正式开放飞书企业",
-     "url": "http://www.geekpark.net/news/374935",
+     "title": "OpenAI与Anthropic联手：AI发现互联网加密算法漏洞",
+     "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
+     "source": "AP News",
+     "one_liner": "两公司联合声明AI模型发现数据保护弱点，强烈支持加快转向后量子密码学",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek开源华为昇腾推理代码；Anthropic推迟下一代模型",
+     "url": "https://www.tmtpost.com/8230067.html",
+     "source": "钛媒体",
+     "one_liner": "DeepSeek发布昇腾平台生产级推理代码；Anthropic因安全推迟训练；ChatGPT付费破1亿",
+     "impact": "high"
+    },
+    {
+     "title": "美国大模型凭RSI递归自改进再度领先，中美竞争或入新阶段",
+     "url": "https://www.tmtpost.com/8230262.html",
+     "source": "钛媒体",
+     "one_liner": "复盘蒸馏追赶历程，剖析算力受限与RSI新逻辑，判断中国需搭建自主闭环研发体系",
+     "impact": "high"
+    },
+    {
+     "title": "谷歌Antigravity周活跃用户突破500万",
+     "url": "https://www.ithome.com/1/037/679.htm",
+     "source": "IT之家",
+     "one_liner": "DeepMind工程师宣布里程碑，官方将为所有用户重置Gemini额度以庆祝",
+     "impact": "medium"
+    },
+    {
+     "title": "DeepMind推出Gemini Robotics 2.5机器人模型",
+     "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "打造更安全、更灵巧、学习速度更快的机器人模型，面向工业场景升级",
+     "impact": "medium"
+    },
+    {
+     "title": "MiniMax M4发布，跑通国产算力训推全流程",
+     "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "MiniMax M4发布并验证国产算力训练推理链路；Meta被曝考虑重新做手机",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "OceanBase首轮融资超40亿元，估值超240亿元",
+     "url": "https://www.tmtpost.com/8230067.html",
+     "source": "钛媒体",
+     "one_liner": "分布式数据库厂商OceanBase完成首轮融资，估值突破240亿元",
+     "impact": "high"
+    },
+    {
+     "title": "Anthropic投资方呼吁全球AI监管，否则面临灭绝风险",
+     "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+     "source": "BBC",
+     "one_liner": "投资方公开呼吁建立全球性AI监管框架，警告不监管恐带来生存级威胁",
+     "impact": "medium"
+    },
+    {
+     "title": "八家巨头联合呼吁加速后量子密码学标准升级",
+     "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "防范量子计算与AI双重威胁，八家科技巨头联合推动加密标准提前升级",
+     "impact": "medium"
+    },
+    {
+     "title": "鸿蒙生态设备规模突破14.8亿台",
+     "url": "http://www.geekpark.net/news/374941",
      "source": "极客公园",
-     "one_liner": "飞书AI同事功能全面开放，千余家企业已试用，Agent以新方式进入企业工作流",
-     "impact": "high"
-    },
+     "one_liner": "华为何刚表示鸿蒙设备破亿是全新起点，生态规模已达14.8亿台",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
     {
-     "title": "Amazon发布开源权重AI模型Ergo",
-     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-     "source": "CNBC",
-     "one_liner": "AWS推出开源权重模型，背景是中国AI芯片封禁不确定性加剧",
-     "impact": "high"
-    },
-    {
-     "title": "Claude预训练loss曲线公开算力远低于预期",
-     "url": "https://www.qbitai.com/2026/12/515539.html",
-     "source": "量子位",
-     "one_liner": "Anthropic公开历代Claude训练loss曲线，烧掉算力远低于外界预期",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI宣称证伪四维光滑庞加莱猜想",
-     "url": "https://www.qbitai.com/2026/12/515507.html",
-     "source": "量子位",
-     "one_liner": "OpenAI用两条技术路线寻找四维空间反例，宣称证伪光滑庞加莱猜想",
+     "title": "大模型后训练：AReno训推一体架构设计",
+     "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "AICon北京分享AReno架构，实现训练与推理一体化设计以提升后训练效率",
      "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "安全·加密·政策",
-   "items": [
-    {
-     "title": "OpenAI与Anthropic联合声明加密新漏洞",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "source": "OpenAI",
-     "one_liner": "两家联合声明新发现加密弱项非即时威胁，呼吁快速迁移至安全方案",
-     "impact": "high"
     },
     {
-     "title": "DeepSeek发布AI系统性风险管控文件",
-     "url": "https://www.oschina.net/news/504061",
-     "source": "开源中国",
-     "one_liner": "DeepSeek发布风险管理政策摘要，模型超前沿时须证明安全红线有充分余量",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "学术·历史",
-   "items": [
-    {
-     "title": "1999年武汉理工Agent论文意外走红",
-     "url": "https://www.qbitai.com/2026/12/515519.html",
-     "source": "量子位",
-     "one_liner": "上世纪国产Agent论文满篇当今AI热词，1999年即提出Agent需有记忆",
+     "title": "电商广告模型生成式演进与后训练实践",
+     "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "AICon北京探讨电商广告模型从判别式向生成式演进及后训练落地实践",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "产业·人物",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "Claude之父称黄仁勋是贪婪之人",
-     "url": "https://www.qbitai.com/2026/12/515393.html",
-     "source": "量子位",
-     "one_liner": "Anthropic文化中CEO顶面包开会、员工Slack吵架，创始人直言评价黄仁勋",
-     "impact": "low"
-    },
-    {
-     "title": "黄仁勋听证会138次说「不记得」",
-     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "source": "TechCrunch",
-     "one_liner": "Nvidia CEO在听证会上138次说「不记得」、122次说「不知道」",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "工具·追踪",
-   "items": [
-    {
-     "title": "AI模型与产品发布动态追踪",
-     "url": "https://techbenchguide.online/ai-models-tracker",
-     "source": "TechBench Guide",
-     "one_liner": "追踪前沿AI模型、开源推理发布及AI聊天应用上线动态",
+     "title": "将「天生不确定」的大模型装入金融级生产系统",
+     "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "AI评判AI不可靠，探讨金融场景下如何管控大模型不确定性并保障系统可靠性",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4187,
-  "prompt_tokens": 1807,
-  "total_tokens": 5994,
+  "completion_tokens": 4243,
+  "prompt_tokens": 2146,
+  "total_tokens": 6389,
   "completion_tokens_details": {
-   "reasoning_tokens": 3373,
-   "text_tokens": 814
+   "reasoning_tokens": 3140,
+   "text_tokens": 1103
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

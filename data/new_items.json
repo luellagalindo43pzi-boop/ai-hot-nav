@@ -1,111 +1,145 @@
 [
  {
-  "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
-  "url": "http://www.geekpark.net/news/374935",
-  "published": "Sat, 05 Dec 2026 16:38:28 +0800",
-  "summary": "\n作者｜万户\n\n12 月 3 日，豆包工作在飞书上把「AI 同事」功能正式开放给所有飞书企业客户。9 月 15 日小范围发布的时候，这款产品还叫「豆包工作伙伴」，过去两个多月里已有千余家企业参与试用，并陆续入职元气森林、韵达、名创优品、博世中国等企业。\n这也是在 Anthropic 推出团队智能体 Claude Tag、微软加码企业共用 Agent 之后，国内首个拥有独立身份的团队智能体。\n和今年流行的各类个人助理类 Agent、bot 不同，这次上线的 AI 同事，是一个有自己工牌、部门和直属上级的独立员工，入职需要企业管理员审批。在国内企业办公协作里，AI Agent 第一次有了自己的独立",
+  "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
+  "url": "https://www.tmtpost.com/8230067.html",
+  "published": "Sun, 06 Dec 2026 15:30:11 +0800",
+  "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……",
+  "source": "钛媒体",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 34.72
+ },
+ {
+  "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+  "url": "https://www.tmtpost.com/8230262.html",
+  "published": "Sun, 06 Dec 2026 09:25:38 +0800",
+  "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
+  "source": "钛媒体",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 26.88
+ },
+ {
+  "title": "AI 巨头联合声明：找到加密算法漏洞；华为何刚：鸿蒙设备破亿是全新起点；贾斯汀·比伯推有线耳机，25 美元",
+  "url": "http://www.geekpark.net/news/374941",
+  "published": "Sun, 06 Dec 2026 08:38:58 +0800",
+  "summary": "\nAnthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学\n12 月 6 日消息，Anthropic 和 OpenAI 两大 AI 公司于当地时间 12 月 5 日共同发布了一份声明，介绍了密码学领域的最新进展。\n声明称，在最近几个月里，Anthropic 和 OpenAI 的研究人员在测试一些尚未发布的模型时，分别发现一些用于保护互联网安全的加密算法中存在漏洞。这些漏洞存在于底层数学算法中，而且这些漏洞一直都存在。不过，这些发现并不会影响 NIST（美国国家标准与技术研究院）提出的后量子计算标准，也不会对公众造成直接的威胁。\nAnth",
   "source": "极客公园",
   "feed_weight": 8,
   "region": "cn",
-  "score": 30.8
+  "score": 26.88
  },
  {
-  "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-  "url": "https://www.qbitai.com/2026/12/515539.html",
-  "published": "Sat, 05 Dec 2026 09:19:34 +0000",
-  "summary": "Anthropic公开历代Claude训练底牌",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 28.7
- },
- {
-  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-  "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-  "published": "Sat, 05 Dec 2026 20:22:40 +0000",
-  "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-  "source": "TechCrunch AI",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 25.83
- },
- {
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-  "published": "Sat, 05 Dec 2026 17:22:31 +0000",
-  "summary": "Comments",
-  "source": "Hacker News",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 25.83
- },
- {
-  "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-  "url": "https://www.qbitai.com/2026/12/515519.html",
-  "published": "Sat, 05 Dec 2026 09:13:19 +0000",
-  "summary": "1999年，Agent就得有记忆了",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-  "url": "https://www.qbitai.com/2026/12/515507.html",
-  "published": "Sat, 05 Dec 2026 09:05:18 +0000",
-  "summary": "两条技术路线，寻找四维空间的反例",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "Claude之父：黄仁勋是个贪婪的人",
-  "url": "https://www.qbitai.com/2026/12/515393.html",
-  "published": "Sat, 05 Dec 2026 05:16:43 +0000",
-  "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-  "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-  "source": "OpenAI News",
-  "feed_weight": 8,
-  "region": "global",
-  "score": 22.96
- },
- {
-  "title": "Jensen Huang does not recall",
-  "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-  "published": "Sat, 05 Dec 2026 16:45:11 +0000",
-  "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-  "source": "TechCrunch AI",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 21.42
- },
- {
-  "title": "DeepSeek 发布开源 AI 风险管控文件",
-  "url": "https://www.oschina.net/news/504061",
-  "published": "Fri, 04 Dec 2026 14:11:38 +0800",
-  "summary": "DeepSeek 在官网发布了一份《Deepseek AI 系统性风险管理政策摘要》。这份文件不长，但有一处内容值得关注：当模型能力达到或超过全球前沿水平时，除非能证明剩余风险与安全红线之间有充分的安全裕度，否则不得公开模型权重。 DeepSeek 一直是开源阵营里最激进的那一家——MIT 协议、全套权重、连推理工具代码都放出来。...",
-  "source": "开源中国",
+  "title": "谷歌 Antigravity 周活跃用户突破 500 万，官方将为所有用户重置 Gemini 额度",
+  "url": "https://www.ithome.com/1/037/679.htm",
+  "published": "Sun, 06 Dec 2026 06:52:46 GMT",
+  "summary": "IT之家 12 月 6 日消息，谷歌 DeepMind 工程师瓦伦 · 莫汉今天在 X 平台宣布，Antigravity 的周活跃用户已突破 500 万。这名工程师表示，为了庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，用户们可以继续提供反馈。据IT之家此前报道，谷歌 Antigravity 现已支持香港特别行政区、澳门特别行政区用户使用，用户不必更改账号地区即可访问 Antigravity（AGY）平台。模型支持方面，Gemini 4 Hydrogen 面向免费版及 Google AI Plus 等套餐开放；Gemini 4 Carbon 和 Gemini 4 Neon 则需要 ",
+  "source": "IT之家",
   "feed_weight": 6,
   "region": "cn",
   "score": 20.16
  },
  {
-  "source": "Web · techbenchguide.online",
-  "title": "Latest AI Models & Newly Launched Chatbot Apps Tracker – TechBench Guide",
-  "url": "https://techbenchguide.online/ai-models-tracker",
-  "summary": "New frontier AI models, open-weight reasoning releases, and AI chatbot applications launch almost every week. Keeping up manually across separate vendor blogs, model registries, and release changelogs wastes valuable engineering time.\n\nThis live tracker automatically aggregates newly listed cloud AI models, trending open-weight models you can self-host locally, and official platform & chatbot releases from public model registries and vendor release feeds every six hours.\n\n## Latest Cloud & Front",
+  "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+  "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+  "published": "Sat, 05 Dec 2026 23:42:33 +0000",
+  "summary": "人类原本为量子计算时代准备的安全方案，如今也因为 AI 的到来，不得不提前启用。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+  "source": "爱范儿",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+  "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+  "published": "Fri, 04 Dec 2026 00:24:25 +0000",
+  "summary": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移\n· OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作\n· 全球 NAND 闪存营收单季创新高，出货容量环比只增 6%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+  "source": "爱范儿",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+  "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+  "published": "Sun, 06 Dec 2026 11:00:00 GMT",
+  "summary": "点击查看原文>",
+  "source": "InfoQ 中文",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+  "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+  "published": "Sun, 06 Dec 2026 10:00:00 GMT",
+  "summary": "点击查看原文>",
+  "source": "InfoQ 中文",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+  "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+  "published": "Sat, 05 Dec 2026 11:00:00 GMT",
+  "summary": "点击查看原文>",
+  "source": "InfoQ 中文",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+  "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+  "published": "Sat, 05 Dec 2026 10:00:00 GMT",
+  "summary": "点击查看原文>",
+  "source": "InfoQ 中文",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "source": "Web · apnews.com",
+  "title": "OpenAI and Anthropic's AI models found weaknesses in some of the ways data is protected online | AP News",
+  "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
+  "summary": "# AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online\n\nUnreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online.\n\nThe companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI said Saturday in a joint statement.\n\nThese vulnerabilities “are",
+  "published_at": "Sat, 05 Dec 2026 21:25:25 GMT",
+  "web_score": 0.4842276,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · www.bbc.com",
+  "title": "Anthropic investor calls for global AI regulations or risk extinction",
+  "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+  "summary": "Anthropic, in which Tallinn is an investor and which produces the AI model Claude, was first listed as a public company a fortnight ago.\n\nConcerns were raised over the summer when there was a string of high-profile resignations from Anthropic and OpenAI over apparent safety concerns.\n\nIn August, a group of 100 firms - including Google, Microsoft, Anthropic and OpenAI - signed an open letter calling on countries and organisations to increase their cyber defences alongside the proliferation of AI.",
+  "published_at": "Sat, 05 Dec 2026 06:01:17 GMT",
+  "web_score": 0.47301814,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · www.iberkshires.com",
+  "title": "Artificial Intelligence Evokes Fears — and Optimism / iBerkshires.com - The Berkshires online guide to events, news and Berkshire County community information.",
+  "url": "https://www.iberkshires.com/story/84634/Artificial-Intelligence-Evokes-Fears-mdash-and-Optimism.html",
+  "summary": "\"Businesses have been using earlier forms of AI since the 1990s,\" he said. \"It only became noticeable when major corporations like Amazon and Google started using it on a large scale. For example, the tools that give you product recommendations on Amazon, or the selection of shows you see when you open Netflix, are a form of AI based on your ordering and browsing patterns.\"\n\nSo how does AI compare to the earlier generations of digital technology that we now take for granted, such as databases, s",
   "published_at": "Thu, 03 Dec 2026 10:00:00 GMT",
-  "web_score": 0.72990495,
+  "web_score": 0.33263552,
   "score": 78,
   "heat": 78,
   "quality": 78,
@@ -117,46 +151,12 @@
   ]
  },
  {
-  "source": "Web · superpowerdaily.com",
-  "title": "Products AI News | Superpower Daily",
-  "url": "https://superpowerdaily.com/topics/products",
-  "summary": "Products\n\n3 min\n\nNew AI products, features, apps, and platform releases.\n\nOpenAI / Google / Meta / Anthropic / Perplexity / Adobe / Apple\n\nWhy it matters\n\nAI product launches, feature releases, and consumer or enterprise product changes.\n\nProduct releases show where AI is becoming usable.\n\nFeature launches reveal platform strategy and distribution leverage.\n\nConsumer adoption often previews enterprise demand.\n\nLatest coverage\n\nRelated topics\n\nOne concise briefing connects productsto the products",
-  "published_at": "Fri, 04 Dec 2026 21:00:00 GMT",
-  "web_score": 0.7148271,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
-  "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
- },
- {
-  "source": "Web · www.cnbc.com",
-  "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-  "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-  "summary": "AWS customers are eager for open-weight models from the U.S., “given all the uncertainty around security and regulation and supply chain access,” said Peter DeSantis, a senior vice president leading the company’s artificial general intelligence unit. ”‘Will I even have access if I use a non-U.S. open-weight model in three months, six months?’ And so, certainly a bunch of angst with our customers.”\n\nNvidia, Meta, Google, and startups Thinking Machines Lab and Reflection AI have all released open-",
-  "published_at": "Tue, 01 Dec 2026 17:45:01 GMT",
-  "web_score": 0.7049733,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
-  "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
- },
- {
-  "source": "Web · www.scriptbyai.com",
-  "title": "AI Model Release Calendar: Latest AI Model Releases by Date",
-  "url": "https://www.scriptbyai.com/ai-model-release-calendar",
-  "summary": "Track major AI model releases by date across OpenAI, Anthropic, Google, DeepSeek, Qwen, Mistral, Z.ai, Meta, and important open-weight model families.",
-  "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-  "web_score": 0.664758,
+  "source": "Web · www.youtube.com",
+  "title": "\"How Artificial Intelligence Is Improving American Lives and Advancing Discovery\"",
+  "url": "https://www.youtube.com/watch?v=UTthw2qxBRM",
+  "summary": "[2:35:32] the Office of Technology Assessment help Congress get that right?\n[2:35:37] Uh yes. So there there are um um uh so there is a field of machine interpretability um and AI safety. um\n[2:35:46] when you have access uh to not just the outputs of the AI but also the weights uh you can um you can stress test the\n[2:35:53] models to see to what extent um guardrails can be um can be can be worked around um the uh the um the field\n[2:36:01] is is way behind the state-of-the-art industry right n",
+  "published_at": "Tue, 01 Dec 2026 00:00:00 GMT",
+  "web_score": 0.31848517,
   "score": 78,
   "heat": 78,
   "quality": 78,
