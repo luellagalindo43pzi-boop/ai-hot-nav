@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-08",
+ "title": "AI热榜日报 · 2026-12-08",
+ "generated_at": "2026-12-08T10:12:42+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 14,
+ "overview": "MiniMax M4以2.7T参数刷新开源纪录，中国电信发布285B大模型，Qwen4与Gemini 4 Live同期亮相。英伟达与北京监管秘密协议曝光，腾讯阿里字节收紧外部模型使用。SpaceX特斯拉合并终止，评测成为端侧AI新产能。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "MiniMax M4以2.7T参数刷新开源模型纪录",
+     "url": "http://www.geekpark.net/news/375030",
+     "source": "极客公园",
+     "one_liner": "内部代号M78实测展现强项，前端与视觉编程方向有望冲击开源SOTA",
+     "impact": "high"
+    },
+    {
+     "title": "腾讯阿里字节收紧外部大模型使用",
+     "url": "https://www.tmtpost.com/8232003.html",
+     "source": "钛媒体",
+     "one_liner": "大厂将需求、算力与场景红利留给自家模型练兵，AI自由空间收窄",
+     "impact": "high"
+    },
+    {
+     "title": "中国电信发布285B参数大模型",
+     "url": "https://www.qbitai.com/2026/12/515753.html",
+     "source": "量子位",
+     "one_liner": "285B大模型正式发布，团队一口气实测7个场景验证能力",
+     "impact": "medium"
+    },
+    {
+     "title": "本周AI模型：Qwen4、Amazon Ergo与Gemini 4 Live",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live",
+     "source": "MLQ.ai",
+     "one_liner": "Amazon Ergo达1.1万亿参数，Qwen4与Gemini 4 Live同期亮相",
+     "impact": "medium"
+    },
+    {
+     "title": "国产大模型突破海外反蒸馏防线",
+     "url": "http://www.geekpark.net/news/375027",
+     "source": "极客公园",
+     "one_liner": "Anthropic升级防护后，中国团队在外部推理数据提取上取得进展",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "英伟达与北京监管秘密协议助中国AI追赶",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "source": "TechCrunch",
+     "one_liner": "DeepSeek披露其技术涉及英伟达与中国政府的秘密协议",
+     "impact": "high"
+    },
+    {
+     "title": "英伟达内控缺陷引发合规与治理重定价",
+     "url": "https://www.tmtpost.com/8232120.html",
+     "source": "钛媒体",
+     "one_liner": "延迟提交10-Q及出口管制追问，市场担忧转向合规与尽调闭环",
+     "impact": "medium"
+    },
+    {
+     "title": "SpaceX特斯拉合并终止，股价盘前跌超10%",
+     "url": "http://www.geekpark.net/news/375031",
+     "source": "极客公园",
+     "one_liner": "双方未就交易价格达成一致；另英伟达微软OpenAI建智能体互通联盟",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI寻求驳回校园枪击诉讼",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "source": "TechCrunch",
+     "one_liner": "法官拒绝封存ChatGPT对话记录，OpenAI否认法律责任",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "Amazon发布开放权重AI模型应对中国管制",
+     "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "AWS用户期待美国开放权重模型，以应对中国安全管制不确定性",
+     "impact": "medium"
+    },
+    {
+     "title": "GitHub发布开源AI资源指南",
+     "url": "https://github.com/resources/articles/what-is-open-source-ai",
+     "source": "GitHub",
+     "one_liner": "介绍开源AI概念，Vodafone用于构建多语言聊天机器人",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "评测成为端侧AI的最后一公里",
+     "url": "https://www.qbitai.com/2026/12/515814.html",
+     "source": "量子位",
+     "one_liner": "评测从研发末端工序升级为与算力、模型并列的第三种产能",
+     "impact": "medium"
+    },
+    {
+     "title": "Gemini增长、Anthropic与OpenAI加密动态",
+     "url": "https://tldr.tech/ai/2026-12-07",
+     "source": "TLDR AI",
+     "one_liner": "Gemini增长亮眼，Anthropic与OpenAI推进加密技术，harness苦教训",
+     "impact": "low"
+    },
+    {
+     "title": "AI营销新品：ZEPIC推出Neura对话式AI门店",
+     "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
+     "source": "Martech.org",
+     "one_liner": "Neura跨网页、短信、WhatsApp运营的对话式AI storefront上线",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 4009,
+  "prompt_tokens": 1965,
+  "total_tokens": 5974,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2918,
+   "text_tokens": 1091
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

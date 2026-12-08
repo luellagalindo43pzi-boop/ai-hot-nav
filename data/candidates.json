@@ -1,17 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-  "domain": "lesswrong.com",
-  "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+  "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "domain": "teamviewer.com",
+  "title": "Critical Vulnerability Chain in TeamViewer Clients",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-07T08:24:50.119990+00:00",
+  "discovered_at": "2026-12-08T02:12:10.407424+00:00",
   "status": "rejected",
-  "llm_score": 65,
-  "llm_cat": "community",
-  "llm_desc": "知名理性与AI安全社区，常发布高质量决策与对齐讨论",
-  "site_name": "LessWrong"
+  "llm_score": 15,
+  "llm_cat": "trending",
+  "llm_desc": "TeamViewer 官方站安全漏洞通告，非 AI 领域，摘要仅含 Comments，无实质内容",
+  "site_name": "TeamViewer"
  }
 ]
