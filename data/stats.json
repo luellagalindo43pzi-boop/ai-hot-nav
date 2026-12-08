@@ -1,5 +1,5 @@
 {
-  "total": 2463,
+  "total": 2464,
   "categories": {
     "github": 2154,
     "trending": 28,
@@ -10,11 +10,11 @@
     "nav": 38,
     "media": 37,
     "resource": 27,
-    "community": 25
+    "community": 26
   },
   "curated": 302,
   "github": 2154,
-  "auto": 7,
+  "auto": 8,
   "total_stars": 32279031,
-  "updated": "2026-12-06"
+  "updated": "2026-12-08"
 }

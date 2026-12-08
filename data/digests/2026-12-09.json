@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-09",
+ "title": "AI热榜日报 · 2026-12-09",
+ "generated_at": "2026-12-09T02:40:39+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 12,
+ "overview": "本周AI动态密集：Qwen4、Amazon Ergo、Gemini 4 Live前沿模型集中发布；OmAI推出端侧VLX-Decide决策模型；Millennium扩大OpenAI模型接入；NYT起诉SpaceXAI版权侵权；Inco AI融资4500万美元加速推理。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "本周前沿模型密集发布：Qwen4、Ergo、Gemini 4 Live",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
+     "source": "MLQ.ai",
+     "one_liner": "Amazon Ergo参数达1.1万亿，Qwen4与Gemini 4 Live同步上线，多模态与实时能力成竞争焦点",
+     "impact": "high"
+    },
+    {
+     "title": "OmAI发布端侧原生多模态模型VLX-Decide",
+     "url": "https://www.qbitai.com/2026/12/515914.html",
+     "source": "量子位",
+     "one_liner": "面向物理AI的通用决策底座，构建完整端侧「大脑」，覆盖多模态感知与推理",
+     "impact": "high"
+    },
+    {
+     "title": "开源AI持续繁荣：中美新模型并行发布",
+     "url": "https://www.techtarget.com/news/open-source-ai-blossoms-with-new-us-and-chinese-model-releases/876531",
+     "source": "TechTarget",
+     "one_liner": "Nvidia预告新架构，中美开源模型密集更新，生态竞争加剧",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI首席科学家提出AI「减速」计划",
+     "url": "https://www.technologyreview.com/2026-12-07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+     "source": "MIT Technology Review",
+     "one_liner": "OpenAI内部讨论阶段性放缓算力投入，转向效率与安全平衡",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "Millennium扩大OpenAI模型与专家团队接入",
+     "url": "https://openai.com/index/millennium-expands-openai-access",
+     "source": "OpenAI News",
+     "one_liner": "多年期协议下扩展ChatGPT与Codex使用，OpenAI工程师直接驻场支持",
+     "impact": "high"
+    },
+    {
+     "title": "Inco AI融资4500万美元，用AI加速AI推理",
+     "url": "https://techcrunch.com/2026-12-08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "source": "TechCrunch",
+     "one_liner": "成立仅六个月，以AI agent调度优化推理链路，显著降低延迟与成本",
+     "impact": "medium"
+    },
+    {
+     "title": "Bites融资600万美元，AI原生点餐冲击外卖市场",
+     "url": "https://techcrunch.com/2026-12-08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+     "source": "TechCrunch",
+     "one_liner": "Grubhub联创打造AI驱动点餐平台，连接消费者与本地商户",
+     "impact": "low"
+    },
+    {
+     "title": "NYT起诉SpaceXAI，指控Grok训练侵犯版权",
+     "url": "https://techcrunch.com/2026-12-08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "source": "TechCrunch",
+     "one_liner": "NYT已先后起诉OpenAI、Microsoft、Perplexity，版权诉讼版图持续扩大",
+     "impact": "high"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "Nori推出家庭AI管家，一站式管理日常生活",
+     "url": "https://techcrunch.com/2026-12-08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "source": "TechCrunch",
+     "one_liner": "SuperNori可规划餐单、代购、打电话、整理家庭文件，面向家庭场景",
+     "impact": "medium"
+    },
+    {
+     "title": "Instinct与DoorDash合作：AI agent主导配送",
+     "url": "https://techcrunch.com/2026-12-07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+     "source": "TechCrunch",
+     "one_liner": "AI agent代用户下单配送，「让AI帮你点墨西哥卷饼」",
+     "impact": "medium"
+    },
+    {
+     "title": "光合智能发布物理AI引擎，重构算力基础设施",
+     "url": "https://www.qbitai.com/2026/12/515936.html",
+     "source": "量子位",
+     "one_liner": "面向数据中心「算电热冷」统一调度，提升算力基础设施确定性",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "安全与法务",
+   "items": [
+    {
+     "title": "卡巴斯基：2026年日均新恶意文件52.2万，AI仿冒增3倍",
+     "url": "https://www.ithome.com/1/038/940.htm",
+     "source": "IT之家",
+     "one_liner": "AI仿冒攻击同比增长300%，恶意文件增速4.4%，AI安全威胁全面升级",
+     "impact": "medium"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 3648,
+  "prompt_tokens": 2072,
+  "total_tokens": 5720,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2523,
+   "text_tokens": 1125
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

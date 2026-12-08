@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-08T02:12:10.408761+00:00",
+  "crawled_at": "2026-12-08T18:39:53.132410+00:00",
   "feeds_total": 34,
-  "feeds_ok": 29,
+  "feeds_ok": 30,
   "feeds": [
     {
       "name": "量子位",
@@ -102,8 +102,8 @@
     {
       "name": "Import AI",
       "url": "https://importai.substack.com/feed",
-      "status": "HTTP 403",
-      "items": 0
+      "status": "ok (20)",
+      "items": 20
     },
     {
       "name": "TLDR AI",
@@ -138,14 +138,14 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1447)",
-      "items": 1447
+      "status": "ok (1449)",
+      "items": 1449
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "ok (929)",
-      "items": 929
+      "status": "ok (930)",
+      "items": 930
     },
     {
       "name": "Lilian Weng",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 1
+  "candidates": 3
 }
