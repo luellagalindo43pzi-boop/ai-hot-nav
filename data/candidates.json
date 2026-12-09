@@ -1,47 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-  "domain": "inkl.com",
-  "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "domain": "web.eecs.umich.edu",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-08T18:39:53.131304+00:00",
+  "discovered_at": "2026-12-09T11:35:21.633649+00:00",
   "status": "rejected",
-  "llm_score": 52,
-  "llm_cat": "daily",
-  "llm_desc": "综合科技新闻站，覆盖AI行业动态与政策，但非垂直AI资源，内容偏泛。",
-  "site_name": "inkl.com"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-  "domain": "lesswrong.com",
-  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-08T18:39:53.131334+00:00",
-  "status": "approved",
-  "llm_score": 85,
-  "llm_cat": "community",
-  "llm_desc": "知名理性思考与AI社区，内容深度高，长期价值强，适合跟踪前沿讨论。",
-  "site_name": "lesswrong.com"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-  "domain": "blog.github.com",
-  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-08T18:39:53.131346+00:00",
-  "status": "rejected",
-  "llm_score": 58,
-  "llm_cat": "llm",
-  "llm_desc": "GitHub官方博客，本篇为Copilot产品营销文，信源可靠但独立性弱。",
-  "site_name": "blog.github.com"
+  "llm_score": 40,
+  "llm_cat": "research",
+  "llm_desc": "密歇根大学EECS下个人博客，讨论LLM在密码学研究中的限制，但摘要仅'Comments'，内容信号极弱。",
+  "site_name": "web.eecs.umich.edu (个人博客)"
  }
 ]
