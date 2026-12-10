@@ -1,60 +1,41 @@
 {
- "date": "2026-12-09",
- "title": "AI热榜日报 · 2026-12-09",
- "generated_at": "2026-12-09T19:35:51+08:00",
+ "date": "2026-12-10",
+ "title": "AI热榜日报 · 2026-12-10",
+ "generated_at": "2026-12-10T11:14:23+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 10,
- "overview": "信通院12月评测Claude Fable 5.2登顶、MiniMax M4国模独苗；阿里首发HappyWan视频模型；昆仑万维推SkyAudio；Anthropic禁Claude研究加密漏洞；英伟达开源模型夺NeurIPS最佳论文；华为昇腾验证DeepSeek算力价值。",
+ "item_count": 12,
+ "overview": "字节CEO兼任大模型负责人；英伟达、微软、OpenAI结盟打通Agent上下文，Anthropic缺席；OpenAI测试dots代打电话、公开textGrain水印；ChatGPT登顶美国iOS免费榜；OPPO推9.8克AI硬件。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "信通院「方升」评测：Claude Fable 5.2登顶，MiniMax M4国模独苗",
-     "url": "https://www.ithome.com/1/039/458.htm",
-     "source": "IT之家",
-     "one_liner": "12月综合能力榜单Claude Fable 5.2居首，前十仅MiniMax M4来自国内，代码能力分化明显",
+     "title": "英伟达、微软、OpenAI结盟打通Agent上下文",
+     "url": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article",
+     "source": "InfoQ 中文",
+     "one_liner": "英伟达、微软、OpenAI联合打通Agent上下文标准，Anthropic缺席该联盟",
      "impact": "high"
     },
     {
-     "title": "千问创作首发HappyWan视频生成模型",
-     "url": "https://www.qbitai.com/2026/12/516091.html",
-     "source": "量子位",
-     "one_liner": "阿里新一代视频生成大模型HappyWan上线，首次生成限时免费",
-     "impact": "medium"
+     "title": "OpenAI测试dots智能体代用户打电话预约餐厅",
+     "url": "https://www.ithome.com/1/039/661.htm",
+     "source": "IT之家",
+     "one_liner": "OpenAI测试新智能体dots，可代用户拨打电话、预约餐厅等外呼服务",
+     "impact": "high"
     },
     {
-     "title": "昆仑万维推出SkyAudio全音频一体化模型",
-     "url": "https://www.qbitai.com/2026/12/516116.html",
-     "source": "量子位",
-     "one_liner": "Skywork AI发布SkyAudio，将声音理解、生成与编辑接入具体创作流程",
-     "impact": "medium"
-    },
-    {
-     "title": "Anthropic禁止用Claude研究主流加密漏洞",
-     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "title": "ChatGPT再度登顶美国App Store免费iPhone下载榜",
+     "url": "https://techcrunch.com/2026-12-09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
      "source": "TechCrunch AI",
-     "one_liner": "Anthropic新增护栏，阻止用户利用Claude研究广泛使用的加密协议漏洞",
-     "impact": "high"
+     "one_liner": "ChatGPT再度登顶美国iOS免费应用下载榜，Gemini、TikTok分列二三位",
+     "impact": "medium"
     },
     {
-     "title": "微软苏莱曼：AI无法真正感受痛苦",
-     "url": "https://www.ithome.com/1/039/455.htm",
-     "source": "IT之家",
-     "one_liner": "苏莱曼反对ChatGPT、Claude拥有意识的说法，强调表达情感不等于拥有感受",
+     "title": "即梦AI对话：500天后视频能像文字一样被编辑吗",
+     "url": "http://www.geekpark.net/news/375098",
+     "source": "极客公园",
+     "one_liner": "即梦AI团队对话：AI视频正从单镜头生成走向完整作品交付与可编辑",
      "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
-    {
-     "title": "英伟达开源模型获NeurIPS最佳论文",
-     "url": "https://www.qbitai.com/2026/12/516163.html",
-     "source": "量子位",
-     "one_liner": "浙大校友三年两夺NeurIPS最佳论文，英伟达开源模型再获学界最高认可",
-     "impact": "high"
     }
    ]
   },
@@ -62,53 +43,81 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "华为昇腾单卡时薪118元，DeepSeek打开算力新想象",
-     "url": "https://www.tmtpost.com/8234374.html",
-     "source": "钛媒体",
-     "one_liner": "华为昇腾实战验证，AI算力从性能比拼迈向价值竞争",
+     "title": "字节跳动CEO梁汝波兼任大模型负责人",
+     "url": "http://www.geekpark.net/news/375087",
+     "source": "极客公园",
+     "one_liner": "字节CEO兼任大模型负责人，组织向产品与技术职能化转型适应AI",
+     "impact": "high"
+    },
+    {
+     "title": "字节告别「APP工厂」模式",
+     "url": "http://www.geekpark.net/news/375150",
+     "source": "极客公园",
+     "one_liner": "字节打破「一产品一团队」移动互联网时代架构，组织架构重构",
      "impact": "medium"
     },
     {
-     "title": "阿里与荣耀战略合作384天始末",
-     "url": "http://www.geekpark.net/news/375142",
+     "title": "OPPO姜昱辰：为何跳出手机做9.8克AI硬件",
+     "url": "http://www.geekpark.net/news/375094",
      "source": "极客公园",
-     "one_liner": "从4月测试到Magic9发布，阿里与荣耀五个月深度协同全记录",
+     "one_liner": "OPPO姜昱辰解读9.8克AI硬件定位，聚焦Agent生产力而非手机形态",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI与英伟达支持贝索斯太空计划新构想",
+     "url": "https://www.therundown.ai/articles/openai-nvidia-back-bezos-wild-space-dream",
+     "source": "The Rundown AI",
+     "one_liner": "OpenAI与英伟达联合背书贝索斯最新太空计划构想",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "OpenAI公开textGrain文本水印研究",
+     "url": "https://www.ithome.com/1/039/655.htm",
+     "source": "IT之家",
+     "one_liner": "OpenAI联合宾大、耶鲁发布textGrain：改动20%单词识别率降至47.26%",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与GitHub",
+   "title": "开源与工具",
    "items": [
     {
-     "title": "中美开源AI新模型密集发布",
+     "title": "中美开源AI模型密集发布，英伟达预告新芯片",
      "url": "https://www.techtarget.com/news/open-source-ai-blossoms-with-new-us-and-chinese-model-releases/876531",
      "source": "TechTarget",
-     "one_liner": "Nvidia预览新开源模型，中美开源AI生态持续升温",
+     "one_liner": "中美开源AI模型密集发布，英伟达预告新一代N系列芯片",
      "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
+    },
     {
-     "title": "2026大模型基准、排名与API成本综合对比",
-     "url": "https://aiagentstore.ai/ai-models",
-     "source": "AI Agent Store",
-     "one_liner": "汇总各厂商模型基准分数、发布时间与API定价，辅助选型决策",
+     "title": "芒果AI更新Gemini号池与Banana 3上线",
+     "url": "https://www.v2ex.com/t/1263545",
+     "source": "V2EX",
+     "one_liner": "芒果AI更新Gemini号池与Banana 3，DeepSeek官Key降至0.25倍率",
+     "impact": "low"
+    },
+    {
+     "title": "sevenlab.ai推出开发者AI日报",
+     "url": "https://www.sevenlab.ai/ai-news",
+     "source": "sevenlab.ai",
+     "one_liner": "sevenlab.ai推出开发者AI日报，覆盖agent产出归属等前沿议题",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 2889,
-  "prompt_tokens": 1925,
-  "total_tokens": 4814,
+  "completion_tokens": 3254,
+  "prompt_tokens": 2102,
+  "total_tokens": 5356,
   "completion_tokens_details": {
-   "reasoning_tokens": 2038,
-   "text_tokens": 851
+   "reasoning_tokens": 2285,
+   "text_tokens": 969
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

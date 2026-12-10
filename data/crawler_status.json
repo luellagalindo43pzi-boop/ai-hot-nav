@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-09T11:35:21.635188+00:00",
+  "crawled_at": "2026-12-10T03:13:50.162327+00:00",
   "feeds_total": 34,
   "feeds_ok": 29,
   "feeds": [
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (18)",
-      "items": 18
+      "status": "ok (17)",
+      "items": 17
     },
     {
       "name": "爱范儿",
@@ -138,14 +138,14 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1450)",
-      "items": 1450
+      "status": "ok (1453)",
+      "items": 1453
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "ok (930)",
-      "items": 930
+      "status": "ok (932)",
+      "items": 932
     },
     {
       "name": "Lilian Weng",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 1
+  "candidates": 5
 }
