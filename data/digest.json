@@ -1,73 +1,61 @@
 {
  "date": "2026-12-11",
  "title": "AI热榜日报 · 2026-12-11",
- "generated_at": "2026-12-11T06:57:29+08:00",
+ "generated_at": "2026-12-11T23:18:25+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 13,
- "overview": "谷歌放开企业级Agent生态，将OpenAI与Claude纳入插件；国产触觉灵巧模型全栈开源登顶四榜；Kimi K3.1 Pro网安测试匹敌Claude Mythos 5；字节阿里Sand.ai掀起AI视频商业化战；Agent数据检索公司估值达70亿美元。",
+ "overview": "本期大模型密集更新：Claude Explore、Midjourney v9、Nano Banana 3集中亮相；OpenAI联手月之暗面强化暴力干预，GPT-6.2 Astra进军冷冻电镜；闲鱼出台AI商品新规，Mazda借Astra重塑汽车设计。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "谷歌全面放开企业级Agent，OpenAI与Claude变插件",
-     "url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
-     "source": "InfoQ 中文",
-     "one_liner": "谷歌将OpenAI与Claude纳入自家Agent插件生态，全面开放企业级Agent能力",
+     "title": "Claude Explore、Midjourney v9与Gemini agents周更新",
+     "url": "https://tldr.tech/ai/2026-12-10",
+     "source": "TLDR AI",
+     "one_liner": "TLDR AI周报汇总：Claude推Explore功能，Midjourney v9发布，Gemini agents生态扩展。",
      "impact": "high"
     },
     {
-     "title": "国产触觉灵巧操作模型全栈开源，登顶四大榜单",
-     "url": "https://www.qbitai.com/2026/12/516393.html",
-     "source": "量子位",
-     "one_liner": "全栈开源超越GPT-6 Astra与Fable 5.2，触觉训练数据暴涨近10倍",
+     "title": "Google发布Nano Banana 3精准图像生成模型",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "source": "Google AI Blog",
+     "one_liner": "Nano Banana 3带来更精准的图像创意控制，巩固Google在AI图像生成领域的产品矩阵。",
      "impact": "high"
     },
     {
-     "title": "Kimi K3.1 Pro在网安测试中匹敌Claude Mythos 5",
-     "url": "https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813",
-     "source": "Gizmodo",
-     "one_liner": "英国AI安全机构测试显示开源权重Kimi K3.1 Pro网络安全能力比肩Claude Mythos 5",
+     "title": "OpenAI与月之暗面合作强化ChatGPT暴力干预",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "source": "OpenAI News",
+     "one_liner": "双方引入聊天内警告与临时干预机制，提前识别并阻断暴力相关伤害。",
      "impact": "high"
     },
     {
-     "title": "字节、阿里、Sand.ai打响AI视频商业化战争",
-     "url": "http://www.geekpark.net/news/375235",
-     "source": "极客公园",
-     "one_liner": "国产视频模型出现「御三家」格局，新一轮商业化竞争正式开启",
+     "title": "Google AI Ultra方案接入多款编码代理",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "source": "Google AI Blog",
+     "one_liner": "Gemini 4的Ultra方案可在Amp、Vercel fx、Hermes Agent等编码代理中使用。",
      "impact": "medium"
     },
     {
-     "title": "AI机器人脑可处理超40项家务任务",
-     "url": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
-     "source": "Fox News",
-     "one_liner": "AI机器人脑实现多任务居家能力，覆盖超40种日常家务场景",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
-    {
-     "title": "70亿美元估值，这家公司要做Agent的「谷歌」",
-     "url": "http://www.geekpark.net/news/375233",
-     "source": "极客公园",
-     "one_liner": "一年半估值翻10倍，专注为Agent提供数据检索与知识服务",
-     "impact": "high"
-    },
-    {
-     "title": "OmAI联汇发布VLX-X1端侧多模态智算模组",
-     "url": "https://www.qbitai.com/2026/12/516326.html",
-     "source": "量子位",
-     "one_liner": "完善端侧AI通用大脑底座布局，推出多模态智算模组VLX-X1",
+     "title": "Amazon、MiniMax、Qwen同周发布新模型",
+     "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+     "source": "YouTube",
+     "one_liner": "三大厂商同周推出新模型，全球AI竞争进一步白热化。",
      "impact": "medium"
     },
     {
-     "title": "HP复活ElitePad，主打AI优先商务平板",
-     "url": "https://www.cnet.com/tech/computing/hp-resurrects-the-elitepad-as-an-ai-first-business-tablet/",
-     "source": "CNET",
-     "one_liner": "HP在Amplify大会上推出AI优先版ElitePad商务平板",
+     "title": "爱范儿早报：Kimi被曝将推首款Flash模型",
+     "url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Kimi首款Flash模型曝光；小米18标准版发布；三家出版商重提Anthropic侵权。",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI社区探讨消费级AI市场方向",
+     "url": "https://community.openai.com/t/productivity-and-entertainment-reflections-on-the-consumer-ai-market-and-future-directions/1427809",
+     "source": "OpenAI Community",
+     "one_liner": "开发者社区聚焦中国厂商娱乐场景布局与消费AI市场未来走向。",
      "impact": "low"
     }
    ]
@@ -76,24 +64,36 @@
    "title": "学术前沿",
    "items": [
     {
-     "title": "斯坦福联合出题VLA竞赛，清华系公司夺第一",
-     "url": "https://www.qbitai.com/2026/12/516244.html",
-     "source": "量子位",
-     "one_liner": "套Agentic架构后机器人表现质变，清华系公司拿下斯坦福联合评测第一",
+     "title": "GPT-6.2 Astra通过CryoAnalysisBench冷冻电镜任务",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+     "source": "OpenAI News",
+     "one_liner": "OpenAI联合Ligo Biosciences构建CryoAnalysisBench，GPT-6.2 Astra完成100项分子结构重建。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "闲鱼发布AI商品治理新规禁止境外大模型中转",
+     "url": "https://www.ithome.com/1/040/761.htm",
+     "source": "IT之家",
+     "one_liner": "闲鱼依据生成式AI暂行办法，明令禁止境外大模型账号、Token与API中转交易。",
      "impact": "medium"
     },
     {
-     "title": "21位AI一线大牛年度认知分享获300万人围观",
-     "url": "https://www.qbitai.com/2026/12/516410.html",
-     "source": "量子位",
-     "one_liner": "聚焦Agent时代激辩，21位一线研究者分享年度核心认知",
-     "impact": "low"
+     "title": "Mazda携手OpenAI用Astra重塑汽车设计",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+     "source": "OpenAI News",
+     "one_liner": "双方利用AI代理与碰撞模拟测试汽车设计，探索Astra在制造业的应用。",
+     "impact": "medium"
     },
     {
-     "title": "PPIO沙龙：沙箱不稳定成模型后训练噪声",
-     "url": "https://www.qbitai.com/2026/12/516318.html",
-     "source": "量子位",
-     "one_liner": "Agentic RL下半场：从模型训练场到真实世界的沙箱稳定性挑战",
+     "title": "AI陪伴硬件出海：跨越「三天新鲜感」",
+     "url": "https://www.tmtpost.com/8237373.html",
+     "source": "钛媒体",
+     "one_liner": "bibo与OraOrb分别以多模态交互和塔罗解梦切入，探索长期陪伴关系。",
      "impact": "low"
     }
    ]
@@ -102,29 +102,29 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "亚马逊押注DuckDB：让Agent自己查数据",
-     "url": "http://www.geekpark.net/news/375231",
-     "source": "极客公园",
-     "one_liner": "AWS re:Invent上DuckDB成明星，开源数据库助力Agent自主数据查询",
+     "title": "AI代理Instinct在WhatsApp下架前推出独立App",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "source": "TechCrunch",
+     "one_liner": "Instinct与Twin等AI代理因WhatsApp政策被迫迁移，独立App成趋势。",
      "impact": "medium"
     },
     {
-     "title": "TapNow上线新SOTA模型，1元手搓「西部世界」",
-     "url": "http://www.geekpark.net/news/375204",
-     "source": "极客公园",
-     "one_liner": "HappyWan Prime首发，15秒AI视频最低1元多，国产视频模型再破价格",
-     "impact": "medium"
+     "title": "Nvidia公布芯片反走私计划",
+     "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+     "source": "MIT Technology Review",
+     "one_liner": "Nvidia推出芯片防走私方案；同期探讨AI在体外受精领域的伦理争议。",
+     "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4306,
-  "prompt_tokens": 2026,
-  "total_tokens": 6332,
+  "completion_tokens": 4353,
+  "prompt_tokens": 1984,
+  "total_tokens": 6337,
   "completion_tokens_details": {
-   "reasoning_tokens": 3213,
-   "text_tokens": 1093
+   "reasoning_tokens": 3240,
+   "text_tokens": 1113
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

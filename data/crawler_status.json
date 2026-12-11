@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-10T22:56:56.108200+00:00",
+  "crawled_at": "2026-12-11T15:17:38.464017+00:00",
   "feeds_total": 34,
   "feeds_ok": 29,
   "feeds": [
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (19)",
-      "items": 19
+      "status": "ok (16)",
+      "items": 16
     },
     {
       "name": "爱范儿",
@@ -24,8 +24,8 @@
     {
       "name": "极客公园",
       "url": "https://www.geekpark.net/rss",
-      "status": "ok (30)",
-      "items": 30
+      "status": "TimeoutError: The read operation timed out",
+      "items": 0
     },
     {
       "name": "IT之家",
@@ -102,8 +102,8 @@
     {
       "name": "Import AI",
       "url": "https://importai.substack.com/feed",
-      "status": "HTTP 403",
-      "items": 0
+      "status": "ok (20)",
+      "items": 20
     },
     {
       "name": "TLDR AI",
@@ -144,8 +144,8 @@
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "ok (935)",
-      "items": 935
+      "status": "ok (937)",
+      "items": 937
     },
     {
       "name": "Lilian Weng",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 1
+  "candidates": 5
 }
