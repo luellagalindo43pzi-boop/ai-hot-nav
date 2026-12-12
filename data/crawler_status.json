@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-11T15:17:38.464017+00:00",
+  "crawled_at": "2026-12-12T09:42:37.177555+00:00",
   "feeds_total": 34,
-  "feeds_ok": 29,
+  "feeds_ok": 30,
   "feeds": [
     {
       "name": "量子位",
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (16)",
-      "items": 16
+      "status": "ok (19)",
+      "items": 19
     },
     {
       "name": "爱范儿",
@@ -24,8 +24,8 @@
     {
       "name": "极客公园",
       "url": "https://www.geekpark.net/rss",
-      "status": "TimeoutError: The read operation timed out",
-      "items": 0
+      "status": "ok (30)",
+      "items": 30
     },
     {
       "name": "IT之家",
@@ -138,8 +138,8 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1457)",
-      "items": 1457
+      "status": "ok (1459)",
+      "items": 1459
     },
     {
       "name": "Hugging Face Blog",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 5
+  "candidates": 1
 }
