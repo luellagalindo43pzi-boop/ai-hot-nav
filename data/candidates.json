@@ -1,17 +1,47 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://math.mit.edu/~drew/erh/",
-  "domain": "math.mit.edu",
-  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "domain": "mlq.ai",
+  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
   "summary": "Comments",
   "score": 21.42,
   "region": "global",
-  "discovered_at": "2026-12-13T04:35:24.145087+00:00",
+  "discovered_at": "2026-12-13T21:48:47.176582+00:00",
   "status": "rejected",
-  "llm_score": 30,
+  "llm_score": 62,
   "llm_cat": "research",
-  "llm_desc": "MIT数学系页面，但本条摘要仅\"Comments\"无实质内容，标题对LRH证明表述严重误导，信息量极低",
-  "site_name": "MIT Math (math.mit.edu)"
+  "llm_desc": "安全与AI交叉领域资讯站，聚焦AI驱动的安全攻防与加密协议分析",
+  "site_name": "mlq.ai"
+ },
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "domain": "sid.ai",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-13T21:48:47.176691+00:00",
+  "status": "rejected",
+  "llm_score": 68,
+  "llm_cat": "trending",
+  "llm_desc": "AI行业观点与趋势分析博客，关注AI对内容生态及互联网格局的冲击",
+  "site_name": "sid.ai"
+ },
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+  "domain": "jobs.ashbyhq.com",
+  "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-13T21:48:47.176698+00:00",
+  "status": "rejected",
+  "llm_score": 18,
+  "llm_cat": "resource",
+  "llm_desc": "Ashby招聘平台的AI初创公司岗位列表，非AI资讯内容，无长期参考价值",
+  "site_name": "jobs.ashbyhq.com"
  }
 ]

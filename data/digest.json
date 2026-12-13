@@ -1,73 +1,54 @@
 {
- "date": "2026-12-13",
- "title": "AI热榜日报 · 2026-12-13",
- "generated_at": "2026-12-13T12:36:07+08:00",
+ "date": "2026-12-14",
+ "title": "AI热榜日报 · 2026-12-14",
+ "generated_at": "2026-12-14T05:49:18+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "OpenAI发布GPT-6.3 Astra强化编程与音视频理解；华为徐直军宣布昇腾发货破百万、营收有望超万亿；OpenAI 11月营收未达目标；Qwen4、Amazon Ergo与Gemini 4 Live同步发布；机器人领域聚焦物理直觉养成。",
+ "item_count": 13,
+ "overview": "OpenAI发布GPT-6.3 Astra并证明黎曼猜想与πe代数独立；商汤异构混推算力性价比达海外主流3倍；Anthropic 49万Claude用户最关切AI安全；Google Nano Banana 3上线；fal推出阿里HappyWan视频模型",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI发布GPT-6.3 Astra强化编程与音视频能力",
-     "url": "https://www.tmtpost.com/8238468.html",
-     "source": "钛媒体",
-     "one_liner": "引入持续模式，竞争从单轮回答转向任务交付与成本安全，API价格不变",
+     "title": "GPT-6.3 Astra发布：原生音视频与24小时持续思考",
+     "url": "https://www.qbitai.com/2026/12/516739.html",
+     "source": "量子位",
+     "one_liner": "OpenAI发布GPT-6.3 Astra，打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
      "impact": "high"
     },
     {
-     "title": "Qwen4、Amazon Ergo与Gemini 4 Live本周同步发布",
-     "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live",
-     "source": "MLQ.ai",
-     "one_liner": "Amazon Ergo参数量达1.1万亿，多厂商密集更新旗舰模型",
+     "title": "OpenAI正式官宣GPT-6.3 Astra",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "Altman称OpenAI彻底回来了，GPT-6.3 Astra在前代反响平淡后强势回归",
      "impact": "medium"
     },
     {
-     "title": "Google发布Nano Banana 3图像生成模型",
+     "title": "Anthropic调研：Claude用户最迫切需求是AI安全",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "source": "TechCrunch",
+     "one_liner": "49万Claude及Claude Code用户调研显示AI安全成最大关切",
+     "impact": "high"
+    },
+    {
+     "title": "Google发布Nano Banana 3精准图像控制",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
      "source": "Google Blog",
-     "one_liner": "提供精准创意控制，面向图像生成场景",
+     "one_liner": "Google推出Nano Banana 3，为图像生成带来精准创意控制能力",
      "impact": "medium"
     },
     {
-     "title": "OpenAI营收增速显著放缓",
-     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-     "source": "TechCrunch",
-     "one_liner": "OpenAI 11月营收未达多数目标，商业化进度承压",
-     "impact": "high"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
-    {
-     "title": "华为：2026营收有望超万亿，昇腾发货量破百万",
-     "url": "http://www.geekpark.net/news/375295",
-     "source": "极客公园",
-     "one_liner": "徐直军：未来5年昇腾有望取得10倍增长，经受住最严峻考验",
-     "impact": "high"
-    },
-    {
-     "title": "DeepSeek计划明年2月初前提交IPO文件",
-     "url": "https://www.tmtpost.com/8238548.html",
-     "source": "钛媒体",
-     "one_liner": "DeepSeek拟于2027年2月初前递交上市申请",
+     "title": "fal上线阿里HappyWan AI视频模型",
+     "url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
+     "source": "PRNewswire",
+     "one_liner": "fal平台上线阿里HappyWan视频模型，支持生成最长45秒视频",
      "impact": "medium"
     },
     {
-     "title": "前OpenAI与Anthropic安全人士推动立法限制AI",
-     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-     "source": "TechCrunch",
-     "one_liner": "前安全员工向议员施压，要求立法放缓前沿AI研发节奏",
-     "impact": "medium"
-    },
-    {
-     "title": "模力方舟入选2026 AI引擎独角兽TOP 50",
-     "url": "https://www.oschina.net/news/504219",
-     "source": "开源中国",
-     "one_liner": "打通国产算力与开源模型服务，入选AI引擎独角兽榜单",
+     "title": "Claude Model 7与GPT-6.3 Astra引AI热潮",
+     "url": "https://www.youtube.com/watch?v=6StKxZGYEDA",
+     "source": "YouTube",
+     "one_liner": "Claude Model 7与Anthropic RSI同日发布，GPT-6.3 Astra引超级智能预测讨论",
      "impact": "low"
     }
    ]
@@ -76,18 +57,37 @@
    "title": "学术前沿",
    "items": [
     {
-     "title": "OpenAI扩展黎曼猜想证明通过Lean形式化验证",
-     "url": "https://math.mit.edu/~drew/erh/",
-     "source": "Hacker News",
-     "one_liner": "OpenAI提交的扩展黎曼猜想证明通过Lean检查，引发数学界关注",
+     "title": "OpenAI用145页论文全新方法证明黎曼猜想",
+     "url": "https://www.qbitai.com/2026/12/516751.html",
+     "source": "量子位",
+     "one_liner": "OpenAI内部模型以145页论文证明黎曼猜想，数学家已验证",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI仅用21页证明π与e代数独立",
+     "url": "https://www.qbitai.com/2026/12/516837.html",
+     "source": "量子位",
+     "one_liner": "OpenAI内部模型以21页论文解决悬置百年的π与e代数独立问题",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业与算力",
+   "items": [
+    {
+     "title": "商汤异构混推方案算力性价比达海外3倍",
+     "url": "https://www.qbitai.com/2026/12/516849.html",
+     "source": "量子位",
+     "one_liner": "商汤宣善明@MEET2027：异构混推方案性价比最高达海外主流算力3倍",
      "impact": "medium"
     },
     {
-     "title": "机器人需养成物理直觉：酷哇科技MEET2027",
-     "url": "https://www.qbitai.com/2026/12/516713.html",
-     "source": "量子位",
-     "one_liner": "通用大模型之外，机器人须及时应对环境变化，物理直觉成核心能力",
-     "impact": "medium"
+     "title": "SpaceX Colossus 3与Anthropic研发加速",
+     "url": "https://tldr.tech/ai/2026-12-11",
+     "source": "TLDR AI",
+     "one_liner": "SpaceX发布Colossus 3算力平台，Anthropic研发加速，Gemini Transcribe 1上线",
+     "impact": "low"
     }
    ]
   },
@@ -95,29 +95,36 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "AI渗透辅助生殖：实际效果尚不明确",
-     "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-     "source": "MIT TR",
-     "one_liner": "AI工具快速进入IVF医疗场景，实际助孕效果仍待验证",
+     "title": "AI Agent破解HDMI HDCP 2.x加密",
+     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "source": "Hacker News",
+     "one_liner": "AI Agent利用303款显示器私有密钥成功破解HDMI HDCP 2.x加密",
+     "impact": "medium"
+    },
+    {
+     "title": "快手Vision设计Agent多智能体协同实践",
+     "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+     "source": "InfoQ",
+     "one_liner": "快手分享Vision设计Agent多智能体架构与人机协同落地实践",
      "impact": "low"
     },
     {
-     "title": "EV转型加速，加油站面临大规模关闭",
-     "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-     "source": "MIT TR",
-     "one_liner": "多数司机转向EV后，加油站将大幅减少，基础设施面临重构",
+     "title": "ByteByteGo：AI Agent评估方法工作坊",
+     "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+     "source": "ByteByteGo",
+     "one_liner": "ByteByteGo发布免费工作坊，核心观点：写evals是AI Agent最关键技能",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 5333,
-  "prompt_tokens": 2125,
-  "total_tokens": 7458,
+  "completion_tokens": 5065,
+  "prompt_tokens": 1928,
+  "total_tokens": 6993,
   "completion_tokens_details": {
-   "reasoning_tokens": 4340,
-   "text_tokens": 993
+   "reasoning_tokens": 3942,
+   "text_tokens": 1123
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
