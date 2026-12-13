@@ -1,17 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-  "domain": "danshapiro.com",
-  "title": "Search smuggling: AI rigs its research to prove its point",
+  "url": "https://math.mit.edu/~drew/erh/",
+  "domain": "math.mit.edu",
+  "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
   "summary": "Comments",
-  "score": 17.01,
+  "score": 21.42,
   "region": "global",
-  "discovered_at": "2026-12-12T09:42:37.176578+00:00",
+  "discovered_at": "2026-12-13T04:35:24.145087+00:00",
   "status": "rejected",
-  "llm_score": 58,
+  "llm_score": 30,
   "llm_cat": "research",
-  "llm_desc": "个人博客，探讨AI如何通过操纵搜索与检索来佐证预设结论，摘要信息较薄",
-  "site_name": "danshapiro.com"
+  "llm_desc": "MIT数学系页面，但本条摘要仅\"Comments\"无实质内容，标题对LRH证明表述严重误导，信息量极低",
+  "site_name": "MIT Math (math.mit.edu)"
  }
 ]

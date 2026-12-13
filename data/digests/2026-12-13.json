@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-13",
+ "title": "AI热榜日报 · 2026-12-13",
+ "generated_at": "2026-12-13T12:36:07+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 12,
+ "overview": "OpenAI发布GPT-6.3 Astra强化编程与音视频理解；华为徐直军宣布昇腾发货破百万、营收有望超万亿；OpenAI 11月营收未达目标；Qwen4、Amazon Ergo与Gemini 4 Live同步发布；机器人领域聚焦物理直觉养成。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "OpenAI发布GPT-6.3 Astra强化编程与音视频能力",
+     "url": "https://www.tmtpost.com/8238468.html",
+     "source": "钛媒体",
+     "one_liner": "引入持续模式，竞争从单轮回答转向任务交付与成本安全，API价格不变",
+     "impact": "high"
+    },
+    {
+     "title": "Qwen4、Amazon Ergo与Gemini 4 Live本周同步发布",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live",
+     "source": "MLQ.ai",
+     "one_liner": "Amazon Ergo参数量达1.1万亿，多厂商密集更新旗舰模型",
+     "impact": "medium"
+    },
+    {
+     "title": "Google发布Nano Banana 3图像生成模型",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+     "source": "Google Blog",
+     "one_liner": "提供精准创意控制，面向图像生成场景",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI营收增速显著放缓",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "source": "TechCrunch",
+     "one_liner": "OpenAI 11月营收未达多数目标，商业化进度承压",
+     "impact": "high"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "华为：2026营收有望超万亿，昇腾发货量破百万",
+     "url": "http://www.geekpark.net/news/375295",
+     "source": "极客公园",
+     "one_liner": "徐直军：未来5年昇腾有望取得10倍增长，经受住最严峻考验",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek计划明年2月初前提交IPO文件",
+     "url": "https://www.tmtpost.com/8238548.html",
+     "source": "钛媒体",
+     "one_liner": "DeepSeek拟于2027年2月初前递交上市申请",
+     "impact": "medium"
+    },
+    {
+     "title": "前OpenAI与Anthropic安全人士推动立法限制AI",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "source": "TechCrunch",
+     "one_liner": "前安全员工向议员施压，要求立法放缓前沿AI研发节奏",
+     "impact": "medium"
+    },
+    {
+     "title": "模力方舟入选2026 AI引擎独角兽TOP 50",
+     "url": "https://www.oschina.net/news/504219",
+     "source": "开源中国",
+     "one_liner": "打通国产算力与开源模型服务，入选AI引擎独角兽榜单",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "OpenAI扩展黎曼猜想证明通过Lean形式化验证",
+     "url": "https://math.mit.edu/~drew/erh/",
+     "source": "Hacker News",
+     "one_liner": "OpenAI提交的扩展黎曼猜想证明通过Lean检查，引发数学界关注",
+     "impact": "medium"
+    },
+    {
+     "title": "机器人需养成物理直觉：酷哇科技MEET2027",
+     "url": "https://www.qbitai.com/2026/12/516713.html",
+     "source": "量子位",
+     "one_liner": "通用大模型之外，机器人须及时应对环境变化，物理直觉成核心能力",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "AI渗透辅助生殖：实际效果尚不明确",
+     "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+     "source": "MIT TR",
+     "one_liner": "AI工具快速进入IVF医疗场景，实际助孕效果仍待验证",
+     "impact": "low"
+    },
+    {
+     "title": "EV转型加速，加油站面临大规模关闭",
+     "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+     "source": "MIT TR",
+     "one_liner": "多数司机转向EV后，加油站将大幅减少，基础设施面临重构",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 5333,
+  "prompt_tokens": 2125,
+  "total_tokens": 7458,
+  "completion_tokens_details": {
+   "reasoning_tokens": 4340,
+   "text_tokens": 993
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
