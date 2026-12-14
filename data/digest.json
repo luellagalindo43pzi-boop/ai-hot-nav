@@ -1,54 +1,94 @@
 {
  "date": "2026-12-14",
  "title": "AI热榜日报 · 2026-12-14",
- "generated_at": "2026-12-14T05:49:18+08:00",
+ "generated_at": "2026-12-14T22:22:04+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "OpenAI发布GPT-6.3 Astra并证明黎曼猜想与πe代数独立；商汤异构混推算力性价比达海外主流3倍；Anthropic 49万Claude用户最关切AI安全；Google Nano Banana 3上线；fal推出阿里HappyWan视频模型",
+ "item_count": 14,
+ "overview": "OpenAI发布GPT-6.3 Astra支持原生音视频，月之暗面Kimi将推国产芯片推理的Flash模型，谷歌Nano Banana 3提供精确图像控制，AI编程赛道加速头部集中，多模态实时视频理解与语音交互拐点持续突破。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "GPT-6.3 Astra发布：原生音视频与24小时持续思考",
-     "url": "https://www.qbitai.com/2026/12/516739.html",
-     "source": "量子位",
-     "one_liner": "OpenAI发布GPT-6.3 Astra，打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+     "title": "OpenAI发布GPT-6.3 Astra原生音视频",
+     "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
+     "source": "开源中国",
+     "one_liner": "首次引入原生音视频感知与24小时持续模式，编程与视觉能力显著升级",
      "impact": "high"
     },
     {
-     "title": "OpenAI正式官宣GPT-6.3 Astra",
-     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-     "source": "CNBC",
-     "one_liner": "Altman称OpenAI彻底回来了，GPT-6.3 Astra在前代反响平淡后强势回归",
-     "impact": "medium"
-    },
-    {
-     "title": "Anthropic调研：Claude用户最迫切需求是AI安全",
-     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-     "source": "TechCrunch",
-     "one_liner": "49万Claude及Claude Code用户调研显示AI安全成最大关切",
+     "title": "Kimi将推Flash级模型支持国产芯片推理",
+     "url": "https://www.oschina.net/news/504285",
+     "source": "开源中国",
+     "one_liner": "月之暗面Flash模型已支持国产芯片推理，体验版上线，强化自主算力路线",
      "impact": "high"
     },
     {
-     "title": "Google发布Nano Banana 3精准图像控制",
+     "title": "谷歌发布Nano Banana 3精确创意控制",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
      "source": "Google Blog",
-     "one_liner": "Google推出Nano Banana 3，为图像生成带来精准创意控制能力",
+     "one_liner": "新图像模型提供精细编辑与生成控制，面向创意工作者",
+     "impact": "high"
+    },
+    {
+     "title": "Anthropic用纯洁度为人与AI打分",
+     "url": "https://www.tmtpost.com/8239840.html",
+     "source": "钛媒体",
+     "one_liner": "以使命遵从度定义纯洁度，对公司与个人进行分级评估",
      "impact": "medium"
     },
     {
-     "title": "fal上线阿里HappyWan AI视频模型",
-     "url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html",
-     "source": "PRNewswire",
-     "one_liner": "fal平台上线阿里HappyWan视频模型，支持生成最长45秒视频",
+     "title": "有道张艺：语音交互两三年内迎关键拐点",
+     "url": "https://www.qbitai.com/2026/12/517036.html",
+     "source": "量子位",
+     "one_liner": "AI产品竞争向意图入口前移，让Agent主动适应人的习惯",
      "impact": "medium"
     },
     {
-     "title": "Claude Model 7与GPT-6.3 Astra引AI热潮",
-     "url": "https://www.youtube.com/watch?v=6StKxZGYEDA",
+     "title": "本周模型：GPT-6.3 Astra与Midjourney V9",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-63-astra-nano-banana-3-and-midjourney-v9",
+     "source": "MLQ.ai",
+     "one_liner": "一周内GPT-6.3 Astra、Nano Banana 3与Midjourney V9密集发布",
+     "impact": "medium"
+    },
+    {
+     "title": "谷歌下一代Gemini模型泄露",
+     "url": "https://www.youtube.com/watch?v=6foGs_Kkl4c",
      "source": "YouTube",
-     "one_liner": "Claude Model 7与Anthropic RSI同日发布，GPT-6.3 Astra引超级智能预测讨论",
+     "one_liner": "BitBiasedAI频道曝光谷歌下一代Gemini，主打实时AI能力",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "AI编程赛道加速向头部集中",
+     "url": "https://www.tmtpost.com/8240108.html",
+     "source": "钛媒体",
+     "one_liner": "模型厂商每前进一步，中间层创业者空间收窄，格局重塑",
+     "impact": "high"
+    },
+    {
+     "title": "无问芯穹：算力底座从人优化走向系统优化",
+     "url": "https://www.qbitai.com/2026/12/517135.html",
+     "source": "量子位",
+     "one_liner": "Infra从GPU Maxxing转向Token Maxxing，系统自优化算力底座",
+     "impact": "medium"
+    },
+    {
+     "title": "苹果智能眼镜与四曲面iPhone或将亮相",
+     "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "苹果明年新品曝光；OiiOii推出视频模型「大众点评」；充电宝新规拟收紧",
+     "impact": "medium"
+    },
+    {
+     "title": "高盛预计中国银行股继续跑赢大盘",
+     "url": "https://www.tmtpost.com/8239986.html",
+     "source": "钛媒体",
+     "one_liner": "我国牵头制定全球首个法定数字货币ISO国际标准；15家支付机构被停新整改",
      "impact": "low"
     }
    ]
@@ -57,36 +97,17 @@
    "title": "学术前沿",
    "items": [
     {
-     "title": "OpenAI用145页论文全新方法证明黎曼猜想",
-     "url": "https://www.qbitai.com/2026/12/516751.html",
-     "source": "量子位",
-     "one_liner": "OpenAI内部模型以145页论文证明黎曼猜想，数学家已验证",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI仅用21页证明π与e代数独立",
-     "url": "https://www.qbitai.com/2026/12/516837.html",
-     "source": "量子位",
-     "one_liner": "OpenAI内部模型以21页论文解决悬置百年的π与e代数独立问题",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业与算力",
-   "items": [
-    {
-     "title": "商汤异构混推方案算力性价比达海外3倍",
-     "url": "https://www.qbitai.com/2026/12/516849.html",
-     "source": "量子位",
-     "one_liner": "商汤宣善明@MEET2027：异构混推方案性价比最高达海外主流算力3倍",
+     "title": "不抽帧不上云实现多模态实时视频理解",
+     "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "探索本地端侧方案，让多模态大模型实时看懂视频流",
      "impact": "medium"
     },
     {
-     "title": "SpaceX Colossus 3与Anthropic研发加速",
-     "url": "https://tldr.tech/ai/2026-12-11",
-     "source": "TLDR AI",
-     "one_liner": "SpaceX发布Colossus 3算力平台，Anthropic研发加速，Gemini Transcribe 1上线",
+     "title": "24小时AI突破：模型发布与开源项目汇总",
+     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic?tl=en",
+     "source": "LinkedIn",
+     "one_liner": "汇总近期AI模型发布、论文与开源项目动态",
      "impact": "low"
     }
    ]
@@ -95,36 +116,22 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "AI Agent破解HDMI HDCP 2.x加密",
-     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-     "source": "Hacker News",
-     "one_liner": "AI Agent利用303款显示器私有密钥成功破解HDMI HDCP 2.x加密",
-     "impact": "medium"
-    },
-    {
-     "title": "快手Vision设计Agent多智能体协同实践",
-     "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
-     "source": "InfoQ",
-     "one_liner": "快手分享Vision设计Agent多智能体架构与人机协同落地实践",
-     "impact": "low"
-    },
-    {
-     "title": "ByteByteGo：AI Agent评估方法工作坊",
-     "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
-     "source": "ByteByteGo",
-     "one_liner": "ByteByteGo发布免费工作坊，核心观点：写evals是AI Agent最关键技能",
+     "title": "LibTV Arena盲测8大AI视频模型",
+     "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "创作者盲测8款AI视频模型，打分结果出乎意料",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 5065,
-  "prompt_tokens": 1928,
-  "total_tokens": 6993,
+  "completion_tokens": 3582,
+  "prompt_tokens": 2052,
+  "total_tokens": 5634,
   "completion_tokens_details": {
-   "reasoning_tokens": 3942,
-   "text_tokens": 1123
+   "reasoning_tokens": 2505,
+   "text_tokens": 1077
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
