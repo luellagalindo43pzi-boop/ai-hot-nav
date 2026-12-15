@@ -1,62 +1,48 @@
 {
- "date": "2026-12-14",
- "title": "AI热榜日报 · 2026-12-14",
- "generated_at": "2026-12-14T22:22:04+08:00",
+ "date": "2026-12-15",
+ "title": "AI热榜日报 · 2026-12-15",
+ "generated_at": "2026-12-15T22:02:20+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "OpenAI发布GPT-6.3 Astra支持原生音视频，月之暗面Kimi将推国产芯片推理的Flash模型，谷歌Nano Banana 3提供精确图像控制，AI编程赛道加速头部集中，多模态实时视频理解与语音交互拐点持续突破。",
+ "item_count": 9,
+ "overview": "OpenAI发GPT-6.3 Astra及Skydive语音操控；Gemini Agent上线；DeepSeek V4.1 Flash昇腾参与训练；Perplexity 350亿估值获Nvidia参投；CMA令WhatsApp开放AI Agent",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI发布GPT-6.3 Astra原生音视频",
-     "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
+     "title": "OpenAI正式发布GPT-6.3 Astra模型",
+     "url": "https://releasebot.io/updates/openai",
+     "source": "releasebot.io",
+     "one_liner": "OpenAI发布GPT-6.3 Astra，新一代旗舰模型能力升级",
+     "impact": "high"
+    },
+    {
+     "title": "Google新Gemini Agent面向多国上线",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "source": "TechCrunch",
+     "one_liner": "Gemini Agent开放美加澳韩，对标Muse与Instinct智能体",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek V4.1 Flash更新，昇腾参与训练",
+     "url": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "华为昇腾参与训练，许愿式编程能力再进化",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI推出Skydive语音操控电脑",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "source": "TechCrunch",
+     "one_liner": "Skydive支持语音直接操控电脑，高速响应",
+     "impact": "medium"
+    },
+    {
+     "title": "国行Apple智能正式上线",
+     "url": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
      "source": "开源中国",
-     "one_liner": "首次引入原生音视频感知与24小时持续模式，编程与视觉能力显著升级",
-     "impact": "high"
-    },
-    {
-     "title": "Kimi将推Flash级模型支持国产芯片推理",
-     "url": "https://www.oschina.net/news/504285",
-     "source": "开源中国",
-     "one_liner": "月之暗面Flash模型已支持国产芯片推理，体验版上线，强化自主算力路线",
-     "impact": "high"
-    },
-    {
-     "title": "谷歌发布Nano Banana 3精确创意控制",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-     "source": "Google Blog",
-     "one_liner": "新图像模型提供精细编辑与生成控制，面向创意工作者",
-     "impact": "high"
-    },
-    {
-     "title": "Anthropic用纯洁度为人与AI打分",
-     "url": "https://www.tmtpost.com/8239840.html",
-     "source": "钛媒体",
-     "one_liner": "以使命遵从度定义纯洁度，对公司与个人进行分级评估",
+     "one_liner": "随iOS 27.3更新上线，覆盖iPhone、iPad和Mac",
      "impact": "medium"
-    },
-    {
-     "title": "有道张艺：语音交互两三年内迎关键拐点",
-     "url": "https://www.qbitai.com/2026/12/517036.html",
-     "source": "量子位",
-     "one_liner": "AI产品竞争向意图入口前移，让Agent主动适应人的习惯",
-     "impact": "medium"
-    },
-    {
-     "title": "本周模型：GPT-6.3 Astra与Midjourney V9",
-     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-63-astra-nano-banana-3-and-midjourney-v9",
-     "source": "MLQ.ai",
-     "one_liner": "一周内GPT-6.3 Astra、Nano Banana 3与Midjourney V9密集发布",
-     "impact": "medium"
-    },
-    {
-     "title": "谷歌下一代Gemini模型泄露",
-     "url": "https://www.youtube.com/watch?v=6foGs_Kkl4c",
-     "source": "YouTube",
-     "one_liner": "BitBiasedAI频道曝光谷歌下一代Gemini，主打实时AI能力",
-     "impact": "low"
     }
    ]
   },
@@ -64,77 +50,51 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "AI编程赛道加速向头部集中",
-     "url": "https://www.tmtpost.com/8240108.html",
-     "source": "钛媒体",
-     "one_liner": "模型厂商每前进一步，中间层创业者空间收窄，格局重塑",
+     "title": "Perplexity以350亿美元估值完成融资",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia参投，企业AI转型战略初见成效",
      "impact": "high"
     },
     {
-     "title": "无问芯穹：算力底座从人优化走向系统优化",
-     "url": "https://www.qbitai.com/2026/12/517135.html",
-     "source": "量子位",
-     "one_liner": "Infra从GPU Maxxing转向Token Maxxing，系统自优化算力底座",
+     "title": "英国CMA责令WhatsApp开放AI Agent接入",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "source": "TechCrunch",
+     "one_liner": "CMA要求Meta在调查中允许竞品Agent接入WhatsApp",
      "impact": "medium"
-    },
-    {
-     "title": "苹果智能眼镜与四曲面iPhone或将亮相",
-     "url": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "苹果明年新品曝光；OiiOii推出视频模型「大众点评」；充电宝新规拟收紧",
-     "impact": "medium"
-    },
-    {
-     "title": "高盛预计中国银行股继续跑赢大盘",
-     "url": "https://www.tmtpost.com/8239986.html",
-     "source": "钛媒体",
-     "one_liner": "我国牵头制定全球首个法定数字货币ISO国际标准；15家支付机构被停新整改",
-     "impact": "low"
     }
    ]
   },
   {
-   "title": "学术前沿",
+   "title": "开源与工具",
    "items": [
     {
-     "title": "不抽帧不上云实现多模态实时视频理解",
-     "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "探索本地端侧方案，让多模态大模型实时看懂视频流",
+     "title": "SmartCall v2.1.1发布智能IVR升级",
+     "url": "https://www.oschina.net/news/504294",
+     "source": "开源中国",
+     "one_liner": "基于大模型与Asterisk的AI语音通话框架，支持流程编排",
      "impact": "medium"
     },
     {
-     "title": "24小时AI突破：模型发布与开源项目汇总",
-     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic?tl=en",
-     "source": "LinkedIn",
-     "one_liner": "汇总近期AI模型发布、论文与开源项目动态",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
-    {
-     "title": "LibTV Arena盲测8大AI视频模型",
-     "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "创作者盲测8款AI视频模型，打分结果出乎意料",
+     "title": "pirouter开放GPT Astra系列免费使用",
+     "url": "https://www.v2ex.com/t/1264991",
+     "source": "V2EX",
+     "one_liner": "不限Tier，兼容OpenAI/Anthropic接口，全站5-7折",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3582,
-  "prompt_tokens": 2052,
-  "total_tokens": 5634,
+  "completion_tokens": 5070,
+  "prompt_tokens": 2013,
+  "total_tokens": 7083,
   "completion_tokens_details": {
-   "reasoning_tokens": 2505,
-   "text_tokens": 1077
+   "reasoning_tokens": 4343,
+   "text_tokens": 727
   },
   "prompt_tokens_details": {
-   "cached_tokens": 256
+   "cached_tokens": 0
   }
  }
 }

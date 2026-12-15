@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-15",
+ "title": "AI热榜日报 · 2026-12-15",
+ "generated_at": "2026-12-15T22:02:20+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 9,
+ "overview": "OpenAI发GPT-6.3 Astra及Skydive语音操控；Gemini Agent上线；DeepSeek V4.1 Flash昇腾参与训练；Perplexity 350亿估值获Nvidia参投；CMA令WhatsApp开放AI Agent",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "OpenAI正式发布GPT-6.3 Astra模型",
+     "url": "https://releasebot.io/updates/openai",
+     "source": "releasebot.io",
+     "one_liner": "OpenAI发布GPT-6.3 Astra，新一代旗舰模型能力升级",
+     "impact": "high"
+    },
+    {
+     "title": "Google新Gemini Agent面向多国上线",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "source": "TechCrunch",
+     "one_liner": "Gemini Agent开放美加澳韩，对标Muse与Instinct智能体",
+     "impact": "high"
+    },
+    {
+     "title": "DeepSeek V4.1 Flash更新，昇腾参与训练",
+     "url": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "华为昇腾参与训练，许愿式编程能力再进化",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI推出Skydive语音操控电脑",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "source": "TechCrunch",
+     "one_liner": "Skydive支持语音直接操控电脑，高速响应",
+     "impact": "medium"
+    },
+    {
+     "title": "国行Apple智能正式上线",
+     "url": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
+     "source": "开源中国",
+     "one_liner": "随iOS 27.3更新上线，覆盖iPhone、iPad和Mac",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "Perplexity以350亿美元估值完成融资",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia参投，企业AI转型战略初见成效",
+     "impact": "high"
+    },
+    {
+     "title": "英国CMA责令WhatsApp开放AI Agent接入",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "source": "TechCrunch",
+     "one_liner": "CMA要求Meta在调查中允许竞品Agent接入WhatsApp",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "开源与工具",
+   "items": [
+    {
+     "title": "SmartCall v2.1.1发布智能IVR升级",
+     "url": "https://www.oschina.net/news/504294",
+     "source": "开源中国",
+     "one_liner": "基于大模型与Asterisk的AI语音通话框架，支持流程编排",
+     "impact": "medium"
+    },
+    {
+     "title": "pirouter开放GPT Astra系列免费使用",
+     "url": "https://www.v2ex.com/t/1264991",
+     "source": "V2EX",
+     "one_liner": "不限Tier，兼容OpenAI/Anthropic接口，全站5-7折",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 5070,
+  "prompt_tokens": 2013,
+  "total_tokens": 7083,
+  "completion_tokens_details": {
+   "reasoning_tokens": 4343,
+   "text_tokens": 727
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ }
+}
