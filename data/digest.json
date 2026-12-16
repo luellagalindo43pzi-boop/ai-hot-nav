@@ -1,93 +1,86 @@
 {
- "date": "2026-12-16",
- "title": "AI热榜日报 · 2026-12-16",
- "generated_at": "2026-12-16T16:40:40+08:00",
+ "date": "2026-12-17",
+ "title": "AI热榜日报 · 2026-12-17",
+ "generated_at": "2026-12-17T05:10:21+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 13,
- "overview": "OpenAI发布GPT-6.3 Astra及GPT-6 Cyber动态编程研究；Nvidia暂停对华AI芯片出货；Goodfire获2亿美元融资估值21亿；商汤SenseNova 6.9 Flash重建卢浮宫；群核以机器狗+3D高斯推动物理AI数据流水线",
+ "overview": "12月16日，OpenAI自研芯片推理性能超英伟达、Skydive开源即被逆向；字节大模型ARR破500亿元；GPT-6.3 Astra、Midjourney V9等模型密集发布；Cyera融资10亿美元；Android 18拟向第三方AI助手开放系统级权限。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI发布GPT-6.3 Astra承接前代冷遇",
-     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-     "source": "CNBC",
-     "one_liner": "OpenAI在前代模型反响平淡后推出GPT-6.3 Astra，定位新一代旗舰",
+     "title": "OpenAI自研芯片推理性能超英伟达",
+     "url": "https://www.qbitai.com/2026/12/517511.html",
+     "source": "量子位",
+     "one_liner": "OpenAI自研芯片每瓦吞吐量超越英伟达，GPT深度参与芯片研发，「每瓦吞吐量就是收入」",
      "impact": "high"
     },
     {
-     "title": "OpenAI以GPT-6 Cyber探索动态机器编程",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming",
-     "source": "OpenAI News",
-     "one_liner": "OpenAI利用GPT-6 Cyber与动态异常机器编程评估NGINX HTTP/2漏洞",
+     "title": "字节大模型业务ARR突破500亿元",
+     "url": "https://www.tmtpost.com/8243543.html",
+     "source": "钛媒体",
+     "one_liner": "豆包工作日活破1200万，企业客户ARR超65亿元，字节AI业务全面提速",
      "impact": "high"
     },
     {
-     "title": "Google新一代Gemini模型泄露",
+     "title": "GPT-6.3 Astra、Midjourney V9等模型密集发布",
+     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-63-astra-nano-banana-3-and-midjourney-v9",
+     "source": "MLQ.ai",
+     "one_liner": "本周OpenAI发布GPT-6.3 Astra与Nano Banana 3，Midjourney推出V9",
+     "impact": "high"
+    },
+    {
+     "title": "谷歌Android 18拟向第三方AI助手开放系统权限",
+     "url": "https://www.ithome.com/1/043/166.htm",
+     "source": "IT之家",
+     "one_liner": "Android 18有望允许OpenAI、Anthropic等助手调用圈选搜索与应用控制功能",
+     "impact": "medium"
+    },
+    {
+     "title": "谷歌下一代Gemini模型疑似泄露",
      "url": "https://www.youtube.com/watch?v=6foGs_Kkl4c",
      "source": "YouTube",
-     "one_liner": "Gemini实时AI新一代模型信息外泄，社区聚焦实时能力升级",
-     "impact": "medium"
-    },
-    {
-     "title": "商汤SenseNova 6.9 Flash以代码重建卢浮宫",
-     "url": "https://www.qbitai.com/2026/12/517454.html",
-     "source": "量子位",
-     "one_liner": "国产Flash级模型SenseNova 6.9通过代码完整重建卢浮宫场景",
-     "impact": "medium"
-    },
-    {
-     "title": "Nvidia首个开放权重决策模型挑战Jev",
-     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-     "source": "TechCrunch",
-     "one_liner": "Nvidia推出首个开放权重决策模型，正式加入Jev生态竞争",
+     "one_liner": "YouTube曝光谷歌下一代Gemini实时AI模型架构与参数细节",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "产业·投融资·政策",
+   "title": "开源与GitHub",
    "items": [
     {
-     "title": "Nvidia暂停对华AI芯片出货",
-     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-     "source": "TechCrunch",
-     "one_liner": "Nvidia虽获技术许可仍暂停多型AI芯片对华发货，政策不确定性升级",
+     "title": "OpenAI Skydive发布即被逆向，GitHub六日破6.3k星",
+     "url": "https://www.qbitai.com/2026/12/517519.html",
+     "source": "量子位",
+     "one_liner": "Skydive刚发布即被社区逆向，GitHub六天获6.3k星，「没准你也能自己搓一个」",
      "impact": "high"
     },
     {
-     "title": "Goodfire获2亿美元融资估值达21亿",
-     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "source": "TechCrunch",
-     "one_liner": "OpenAI安全审计方Goodfire完成2亿美元融资，估值21亿美元",
-     "impact": "high"
-    },
-    {
-     "title": "TLDR AI日报：Skydive与Gemini智能体动态",
-     "url": "https://tldr.tech/ai/2026-12-15",
-     "source": "TLDR AI",
-     "one_liner": "涵盖OpenAI Skydive、Gemini智能体及DeepSeek Flash等多线动态",
+     "title": "开源项目Opensky复刻Skydive功能",
+     "url": "https://github.com/saadkamal/opensky",
+     "source": "Hacker News",
+     "one_liner": "Hacker News热议Opensky作为Skydive开源替代，降低使用门槛",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "学术前沿",
+   "title": "产业·投融资",
    "items": [
     {
-     "title": "群核以机器狗+3D高斯重构物理AI数据流水线",
-     "url": "https://www.qbitai.com/2026/12/517395.html",
-     "source": "量子位",
-     "one_liner": "群核批量生产机器人训练教材，硅谷巨头排队接入其数据方案",
+     "title": "Cyera获10亿美元融资，专注Agent安全",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "source": "TechCrunch",
+     "one_liner": "Agent安全公司Cyera完成10亿美元融资，产品监控并审批Agent行为",
      "impact": "medium"
     },
     {
-     "title": "六校联合发布Param3DBench三维生成评测",
-     "url": "https://www.qbitai.com/2026/12/517293.html",
-     "source": "量子位",
-     "one_liner": "清华北大同济等联合发布首个参数化三维资产生成编程智能体评测榜单",
-     "impact": "low"
+     "title": "Cognition收购Zellic，加码网络安全",
+     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "source": "TechCrunch",
+     "one_liner": "Devin开发商Cognition两月内第二起网络安全领域收购",
+     "impact": "medium"
     }
    ]
   },
@@ -95,36 +88,48 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "新型网络攻击瞄准AI编码智能体",
-     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-     "source": "TechCrunch",
-     "one_liner": "病毒篡改配置文件，每次AI智能体启动即触发，威胁编码代理安全",
+     "title": "本地Agent运行可不经意泄露大模型API Key",
+     "url": "https://www.oschina.net/news/504345",
+     "source": "开源中国",
+     "one_liner": "博主本地跑Agent时API Key被意外暴露，损失40美元，不再信任「很方便」说法",
      "impact": "medium"
     },
     {
-     "title": "AI智能体群陷入低效忙碌困境",
-     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-     "source": "TechCrunch",
-     "one_liner": "智能体群虽成果显著但难以衡量实际进展，陷入无效忙碌",
+     "title": "Canva推出AI创意助手Cora",
+     "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
+     "source": "martech.org",
+     "one_liner": "Canva发布AI创意助手Cora，赋能营销内容生成",
      "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "FaceMind钱金阳：大模型Scaling转向计算深度",
+     "url": "https://www.qbitai.com/2026/12/517503.html",
+     "source": "量子位",
+     "one_liner": "钱金阳主张Scaling从参数规模转向计算深度，重塑算力分配",
+     "impact": "medium"
     },
     {
-     "title": "Canva推出AI创作工具Cora",
-     "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
-     "source": "Martech",
-     "one_liner": "Canva发布Cora，将AI能力融入营销设计工作流",
+     "title": "MIT：AI时代将数据安全转化为竞争优势",
+     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+     "source": "MIT Technology Review",
+     "one_liner": "探讨AI时代如何将数据安全转化为分析加速与模型训练优势",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3823,
-  "prompt_tokens": 1873,
-  "total_tokens": 5696,
+  "completion_tokens": 3233,
+  "prompt_tokens": 1913,
+  "total_tokens": 5146,
   "completion_tokens_details": {
-   "reasoning_tokens": 2728,
-   "text_tokens": 1095
+   "reasoning_tokens": 2135,
+   "text_tokens": 1098
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
