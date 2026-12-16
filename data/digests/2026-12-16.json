@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-16",
+ "title": "AI热榜日报 · 2026-12-16",
+ "generated_at": "2026-12-16T16:40:40+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 13,
+ "overview": "OpenAI发布GPT-6.3 Astra及GPT-6 Cyber动态编程研究；Nvidia暂停对华AI芯片出货；Goodfire获2亿美元融资估值21亿；商汤SenseNova 6.9 Flash重建卢浮宫；群核以机器狗+3D高斯推动物理AI数据流水线",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "OpenAI发布GPT-6.3 Astra承接前代冷遇",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "OpenAI在前代模型反响平淡后推出GPT-6.3 Astra，定位新一代旗舰",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI以GPT-6 Cyber探索动态机器编程",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming",
+     "source": "OpenAI News",
+     "one_liner": "OpenAI利用GPT-6 Cyber与动态异常机器编程评估NGINX HTTP/2漏洞",
+     "impact": "high"
+    },
+    {
+     "title": "Google新一代Gemini模型泄露",
+     "url": "https://www.youtube.com/watch?v=6foGs_Kkl4c",
+     "source": "YouTube",
+     "one_liner": "Gemini实时AI新一代模型信息外泄，社区聚焦实时能力升级",
+     "impact": "medium"
+    },
+    {
+     "title": "商汤SenseNova 6.9 Flash以代码重建卢浮宫",
+     "url": "https://www.qbitai.com/2026/12/517454.html",
+     "source": "量子位",
+     "one_liner": "国产Flash级模型SenseNova 6.9通过代码完整重建卢浮宫场景",
+     "impact": "medium"
+    },
+    {
+     "title": "Nvidia首个开放权重决策模型挑战Jev",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia推出首个开放权重决策模型，正式加入Jev生态竞争",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "Nvidia暂停对华AI芯片出货",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "source": "TechCrunch",
+     "one_liner": "Nvidia虽获技术许可仍暂停多型AI芯片对华发货，政策不确定性升级",
+     "impact": "high"
+    },
+    {
+     "title": "Goodfire获2亿美元融资估值达21亿",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "source": "TechCrunch",
+     "one_liner": "OpenAI安全审计方Goodfire完成2亿美元融资，估值21亿美元",
+     "impact": "high"
+    },
+    {
+     "title": "TLDR AI日报：Skydive与Gemini智能体动态",
+     "url": "https://tldr.tech/ai/2026-12-15",
+     "source": "TLDR AI",
+     "one_liner": "涵盖OpenAI Skydive、Gemini智能体及DeepSeek Flash等多线动态",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "群核以机器狗+3D高斯重构物理AI数据流水线",
+     "url": "https://www.qbitai.com/2026/12/517395.html",
+     "source": "量子位",
+     "one_liner": "群核批量生产机器人训练教材，硅谷巨头排队接入其数据方案",
+     "impact": "medium"
+    },
+    {
+     "title": "六校联合发布Param3DBench三维生成评测",
+     "url": "https://www.qbitai.com/2026/12/517293.html",
+     "source": "量子位",
+     "one_liner": "清华北大同济等联合发布首个参数化三维资产生成编程智能体评测榜单",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "新型网络攻击瞄准AI编码智能体",
+     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+     "source": "TechCrunch",
+     "one_liner": "病毒篡改配置文件，每次AI智能体启动即触发，威胁编码代理安全",
+     "impact": "medium"
+    },
+    {
+     "title": "AI智能体群陷入低效忙碌困境",
+     "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+     "source": "TechCrunch",
+     "one_liner": "智能体群虽成果显著但难以衡量实际进展，陷入无效忙碌",
+     "impact": "low"
+    },
+    {
+     "title": "Canva推出AI创作工具Cora",
+     "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
+     "source": "Martech",
+     "one_liner": "Canva发布Cora，将AI能力融入营销设计工作流",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 3823,
+  "prompt_tokens": 1873,
+  "total_tokens": 5696,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2728,
+   "text_tokens": 1095
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

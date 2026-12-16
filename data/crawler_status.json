@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-15T14:01:44.055834+00:00",
+  "crawled_at": "2026-12-16T08:40:05.037525+00:00",
   "feeds_total": 34,
-  "feeds_ok": 29,
+  "feeds_ok": 28,
   "feeds": [
     {
       "name": "量子位",
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (17)",
-      "items": 17
+      "status": "ok (15)",
+      "items": 15
     },
     {
       "name": "爱范儿",
@@ -102,8 +102,8 @@
     {
       "name": "Import AI",
       "url": "https://importai.substack.com/feed",
-      "status": "ok (20)",
-      "items": 20
+      "status": "HTTP 403",
+      "items": 0
     },
     {
       "name": "TLDR AI",
@@ -138,14 +138,14 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1466)",
-      "items": 1466
+      "status": "ok (1470)",
+      "items": 1470
     },
     {
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/feed.xml",
-      "status": "ok (937)",
-      "items": 937
+      "status": "ok (939)",
+      "items": 939
     },
     {
       "name": "Lilian Weng",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 5
+  "candidates": 3
 }
