@@ -1,47 +1,73 @@
 {
  "date": "2026-12-17",
  "title": "AI热榜日报 · 2026-12-17",
- "generated_at": "2026-12-17T05:10:21+08:00",
+ "generated_at": "2026-12-17T14:00:39+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "12月16日，OpenAI自研芯片推理性能超英伟达、Skydive开源即被逆向；字节大模型ARR破500亿元；GPT-6.3 Astra、Midjourney V9等模型密集发布；Cyera融资10亿美元；Android 18拟向第三方AI助手开放系统级权限。",
+ "item_count": 11,
+ "overview": "OpenAI发布GPT-6.3 Astra，Google推Gemini新模型及决策型AI，Midjourney V9同周上线；Anthropic披露4.3万Agent规模化数据；前研究者指控OpenAI与Anthropic降低安全标准；Meta Muse新增图像视频生成。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI自研芯片推理性能超英伟达",
-     "url": "https://www.qbitai.com/2026/12/517511.html",
-     "source": "量子位",
-     "one_liner": "OpenAI自研芯片每瓦吞吐量超越英伟达，GPT深度参与芯片研发，「每瓦吞吐量就是收入」",
-     "impact": "high"
-    },
-    {
-     "title": "字节大模型业务ARR突破500亿元",
-     "url": "https://www.tmtpost.com/8243543.html",
-     "source": "钛媒体",
-     "one_liner": "豆包工作日活破1200万，企业客户ARR超65亿元，字节AI业务全面提速",
-     "impact": "high"
-    },
-    {
-     "title": "GPT-6.3 Astra、Midjourney V9等模型密集发布",
+     "title": "GPT-6.3 Astra、Nano Banana 3与Midjourney V9同周发布",
      "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-63-astra-nano-banana-3-and-midjourney-v9",
      "source": "MLQ.ai",
-     "one_liner": "本周OpenAI发布GPT-6.3 Astra与Nano Banana 3，Midjourney推出V9",
+     "one_liner": "OpenAI GPT-6.3 Astra主打长上下文，Nano Banana 3强化多模态，Midjourney V9提升写实风格。",
      "impact": "high"
     },
     {
-     "title": "谷歌Android 18拟向第三方AI助手开放系统权限",
-     "url": "https://www.ithome.com/1/043/166.htm",
-     "source": "IT之家",
-     "one_liner": "Android 18有望允许OpenAI、Anthropic等助手调用圈选搜索与应用控制功能",
+     "title": "Google Gemini新模型发布但暂不向公众开放",
+     "url": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Gemini新模型能力「强到不能公开」，成为AI厂商新营销话术，引发能力边界争议。",
+     "impact": "high"
+    },
+    {
+     "title": "Anthropic公布4.3万Agent同时运行的八个月定量数据",
+     "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "基于内部八个月数据给出智能体规模化第一份定量答案，揭示瓶颈与成本曲线。",
+     "impact": "high"
+    },
+    {
+     "title": "Google押注决策型AI模型",
+     "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "继OpenAI之后，Google将研发重心转向决策型AI，布局Agent基础设施。",
      "impact": "medium"
     },
     {
-     "title": "谷歌下一代Gemini模型疑似泄露",
-     "url": "https://www.youtube.com/watch?v=6foGs_Kkl4c",
-     "source": "YouTube",
-     "one_liner": "YouTube曝光谷歌下一代Gemini实时AI模型架构与参数细节",
+     "title": "Meta Muse新增图像与视频生成能力",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "source": "TechCrunch AI",
+     "one_liner": "Muse用户可生成图像视频并跨社交平台分享，假日AI垃圾内容预期激增。",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI做出苹果想要的Siri",
+     "url": "https://www.tmtpost.com/8244228.html",
+     "source": "钛媒体",
+     "one_liner": "OpenAI端侧Agent能力被认为超越了苹果多年未突破的Siri愿景。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·政策",
+   "items": [
+    {
+     "title": "前研究者指控OpenAI与Anthropic降低安全标准",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "source": "TechCrunch AI",
+     "one_liner": "前员工宣誓声明指两家为保持竞争力弯曲安全标准，引发行业伦理追问。",
+     "impact": "high"
+    },
+    {
+     "title": "国行iPhone支持地震预警、百度文心智能体停运等",
+     "url": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "国行iPhone可接收地震预警；蔡浩宇AI游戏《群星低语》停服退款；百度文心平台停运并入一镜。",
      "impact": "medium"
     }
    ]
@@ -50,37 +76,18 @@
    "title": "开源与GitHub",
    "items": [
     {
-     "title": "OpenAI Skydive发布即被逆向，GitHub六日破6.3k星",
-     "url": "https://www.qbitai.com/2026/12/517519.html",
-     "source": "量子位",
-     "one_liner": "Skydive刚发布即被社区逆向，GitHub六天获6.3k星，「没准你也能自己搓一个」",
-     "impact": "high"
-    },
-    {
-     "title": "开源项目Opensky复刻Skydive功能",
-     "url": "https://github.com/saadkamal/opensky",
-     "source": "Hacker News",
-     "one_liner": "Hacker News热议Opensky作为Skydive开源替代，降低使用门槛",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资",
-   "items": [
-    {
-     "title": "Cyera获10亿美元融资，专注Agent安全",
-     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-     "source": "TechCrunch",
-     "one_liner": "Agent安全公司Cyera完成10亿美元融资，产品监控并审批Agent行为",
+     "title": "DeepMind开源5.64亿细胞状态生物学大模型",
+     "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "覆盖5.64亿细胞状态的生物学大模型开源，专家质疑其幻觉问题难以解决。",
      "impact": "medium"
     },
     {
-     "title": "Cognition收购Zellic，加码网络安全",
-     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-     "source": "TechCrunch",
-     "one_liner": "Devin开发商Cognition两月内第二起网络安全领域收购",
-     "impact": "medium"
+     "title": "AI4Research科学发现工具集仓库",
+     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
+     "source": "GitHub",
+     "one_liner": "汇集AI驱动科研工具、论文与项目的精选仓库，覆盖科学发现全流程。",
+     "impact": "low"
     }
    ]
   },
@@ -88,48 +95,22 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "本地Agent运行可不经意泄露大模型API Key",
-     "url": "https://www.oschina.net/news/504345",
-     "source": "开源中国",
-     "one_liner": "博主本地跑Agent时API Key被意外暴露，损失40美元，不再信任「很方便」说法",
-     "impact": "medium"
-    },
-    {
-     "title": "Canva推出AI创意助手Cora",
-     "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
-     "source": "martech.org",
-     "one_liner": "Canva发布AI创意助手Cora，赋能营销内容生成",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
-    {
-     "title": "FaceMind钱金阳：大模型Scaling转向计算深度",
-     "url": "https://www.qbitai.com/2026/12/517503.html",
-     "source": "量子位",
-     "one_liner": "钱金阳主张Scaling从参数规模转向计算深度，重塑算力分配",
-     "impact": "medium"
-    },
-    {
-     "title": "MIT：AI时代将数据安全转化为竞争优势",
-     "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-     "source": "MIT Technology Review",
-     "one_liner": "探讨AI时代如何将数据安全转化为分析加速与模型训练优势",
+     "title": "办公Agent：一个主控调度Claude/GPT/Gemini/豆包",
+     "url": "https://www.v2ex.com/t/1265432",
+     "source": "V2EX",
+     "one_liner": "面向产品经理与运营的办公Agent，主控统一对话后自动分发多模型任务，消除窗口切换。",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3233,
-  "prompt_tokens": 1913,
-  "total_tokens": 5146,
+  "completion_tokens": 3243,
+  "prompt_tokens": 2009,
+  "total_tokens": 5252,
   "completion_tokens_details": {
-   "reasoning_tokens": 2135,
-   "text_tokens": 1098
+   "reasoning_tokens": 2222,
+   "text_tokens": 1021
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
