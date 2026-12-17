@@ -1,116 +1,116 @@
 {
- "date": "2026-12-17",
- "title": "AI热榜日报 · 2026-12-17",
- "generated_at": "2026-12-17T21:18:47+08:00",
+ "date": "2026-12-18",
+ "title": "AI热榜日报 · 2026-12-18",
+ "generated_at": "2026-12-18T06:12:28+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 11,
- "overview": "OpenAI发布GPT-6.3 Astra；Google推出Lyria 4音乐AI、免费开放Gemini Agent并借Gemini Titanium发现140个Chromium漏洞；多Agent协作层Mirabase开源，Harbor成为Agent评测标准；G20聚焦稀土供应链与AI芯片。",
+ "overview": "12月17日：DeepSeek开源昇腾推理代码助力国产算力生态；36B国产具身模型刷新榜单并免费开放API；Claude新增语音触发任务与实时翻译；Lutnick公开力挺黄仁勋；OpenAI发布大选信息报告；Qwen4-35B-A3B等开源模型密集上线。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI正式发布GPT-6.3 Astra",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "source": "OpenAI",
-     "one_liner": "面向专业工作场景，支持多模态推理与长上下文，定位企业级生产力工具",
+     "title": "Claude新增语音触发任务与实时翻译功能",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "source": "TechCrunch AI",
+     "one_liner": "Claude支持语音触发任务、写邮件，并新增与他人的实时翻译对话能力",
      "impact": "high"
     },
     {
-     "title": "Google发布Lyria 4音乐生成AI",
-     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "source": "Ars Technica",
-     "one_liner": "DeepMind推出，强调创作者对旋律、编曲、风格的更细粒度控制",
+     "title": "OpenAI发布全球大选信息报告",
+     "url": "https://openai.com/index/global-post-election-report",
+     "source": "OpenAI News",
+     "one_liner": "回顾ChatGPT在2026大选期间帮助选民获取可靠信息的举措与成效",
      "impact": "medium"
     },
     {
-     "title": "Gemini Agent免费向全平台开放",
-     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "source": "Ars Technica",
-     "one_liner": "跨移动、网页、macOS、Windows的连续对话Agent，零门槛使用",
-     "impact": "high"
-    },
-    {
-     "title": "Gemini Titanium发现140个Chromium未知漏洞",
-     "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-     "source": "Latent Space",
-     "one_liner": "Google红蓝对抗中AI自动挖掘浏览器安全漏洞，访问受限",
-     "impact": "high"
-    },
-    {
-     "title": "Claude Opus 5.6等多款前沿模型蓄势待发",
-     "url": "https://www.facebook.com/groups/artificialintelligenceforbusines/posts/1894398841916334",
-     "source": "Facebook",
-     "one_liner": "社区讨论Claude Opus 5.6、Sonnet 5.6及Gemini 4 Krypt即将上线",
+     "title": "Qwen4-35B-A3B等开源模型密集发布",
+     "url": "https://newaimodels.org",
+     "source": "newaimodels.org",
+     "one_liner": "阿里Qwen4代首个开放权重模型Qwen4-35B-A3B上线，Liquid AI发布LFM3-1.7B",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与GitHub",
+   "title": "具身智能与机器人",
    "items": [
     {
-     "title": "Mirabase：多Agent协作共享上下文层开源",
-     "url": "https://www.v2ex.com/t/1265538",
-     "source": "V2EX",
-     "one_liner": "提供版本化文件系统、知识库与长期记忆的Agentic Network基础设施",
+     "title": "36B国产具身模型推理成本不到7分钱并免费开放API",
+     "url": "https://www.qbitai.com/2026/12/517829.html",
+     "source": "量子位",
+     "one_liner": "36B国产具身模型刷新榜单，支持跨本体跨任务零样本泛化，现免费开放API",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI Skydive进军具身智能，宇树成「大睡理论」面壁人",
+     "url": "https://www.qbitai.com/2026/12/517765.html",
+     "source": "量子位",
+     "one_liner": "OpenAI Skydive一夜创建飞具身智能，宇树科技成为「大睡理论」面壁者",
      "impact": "medium"
     },
     {
-     "title": "Harbor成为AI Agent评测事实标准",
-     "url": "https://latent.space/p/harbor/",
-     "source": "Latent Space",
-     "one_liner": "Terminal-Bench团队打造，统一Agent能力评估方法论",
+     "title": "威云创达探索空间智能与算力协同支撑物理AI落地",
+     "url": "https://www.qbitai.com/2026/12/517786.html",
+     "source": "量子位",
+     "one_liner": "威云创达以空间智能与异构算力底座支撑物理AI时代落地",
+     "impact": "medium"
+    },
+    {
+     "title": "赛力斯旗下AIROB消费级四足机器人Brio首次亮相",
+     "url": "https://www.qbitai.com/2026/12/517780.html",
+     "source": "量子位",
+     "one_liner": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人Brio首次公开亮相",
+     "impact": "medium"
+    },
+    {
+     "title": "OmAI联汇发布OttoPlex御行F1智飞盒子",
+     "url": "https://www.qbitai.com/2026/12/517693.html",
+     "source": "量子位",
+     "one_liner": "OmAI联汇发布OttoPlex御行F1智飞盒子，构筑无人机具身智能通用大脑软硬一体",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "工具与实践",
+   "title": "开源与算力生态",
    "items": [
     {
-     "title": "PerfectTed用ChatGPT与Codex重构创意工作流",
-     "url": "https://openai.com/business/customer-stories/perfectted",
-     "source": "OpenAI",
-     "one_liner": "借助OpenAI API自动化创意生产，将AI能力转化为全员优势",
-     "impact": "low"
-    },
-    {
-     "title": "ChatGPT代理诉讼Airbnb恐遭法院制裁",
-     "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-     "source": "Ars Technica",
-     "one_liner": "堪萨斯男子用AI提交机密证据，法官裁定AI使用越界面临处罚",
-     "impact": "medium"
+     "title": "DeepSeek开源昇腾推理代码，国产大模型反向优化国产芯片",
+     "url": "https://www.qbitai.com/2026/12/517805.html",
+     "source": "量子位",
+     "one_liner": "DeepSeek开源昇腾推理代码后，国产大模型反过来优化国产芯片，算力生态迎新变量",
+     "impact": "high"
     }
    ]
   },
   {
-   "title": "产业·投融资·政策",
+   "title": "产业·政策",
    "items": [
     {
-     "title": "G20聚焦中国稀土控制与AI芯片供应链",
-     "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-     "source": "MIT Technology Review",
-     "one_liner": "主要经济体峰会讨论稀土主导地位对AI与国防产业的战略影响",
-     "impact": "medium"
+     "title": "商务部长Lutnick公开力挺遭争议的Nvidia CEO黄仁勋",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "source": "TechCrunch AI",
+     "one_liner": "参议员质疑后，商务部长Lutnick公开表态支持黄仁勋",
+     "impact": "high"
     },
     {
-     "title": "上汽智己LS9 2.0上市：全线控+三激光雷达",
-     "url": "https://www.ithome.com/1/043/724.htm",
-     "source": "IT之家",
-     "one_liner": "31.98万元起，标配高通8797、B&O音响与零重力悬浮座椅",
-     "impact": "low"
+     "title": "AI Insider群体呼吁用AI审计前沿实验室",
+     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+     "source": "Wired",
+     "one_liner": "含OpenAI和Anthropic员工的群体希望在实验室内部嵌入可信AI代理进行审计",
+     "impact": "medium"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4124,
-  "prompt_tokens": 2028,
-  "total_tokens": 6152,
+  "completion_tokens": 3940,
+  "prompt_tokens": 1800,
+  "total_tokens": 5740,
   "completion_tokens_details": {
-   "reasoning_tokens": 3209,
-   "text_tokens": 915
+   "reasoning_tokens": 2949,
+   "text_tokens": 991
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
