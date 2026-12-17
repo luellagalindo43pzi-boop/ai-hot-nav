@@ -1,73 +1,47 @@
 {
  "date": "2026-12-17",
  "title": "AI热榜日报 · 2026-12-17",
- "generated_at": "2026-12-17T14:00:39+08:00",
+ "generated_at": "2026-12-17T21:18:47+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 11,
- "overview": "OpenAI发布GPT-6.3 Astra，Google推Gemini新模型及决策型AI，Midjourney V9同周上线；Anthropic披露4.3万Agent规模化数据；前研究者指控OpenAI与Anthropic降低安全标准；Meta Muse新增图像视频生成。",
+ "overview": "OpenAI发布GPT-6.3 Astra；Google推出Lyria 4音乐AI、免费开放Gemini Agent并借Gemini Titanium发现140个Chromium漏洞；多Agent协作层Mirabase开源，Harbor成为Agent评测标准；G20聚焦稀土供应链与AI芯片。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "GPT-6.3 Astra、Nano Banana 3与Midjourney V9同周发布",
-     "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-63-astra-nano-banana-3-and-midjourney-v9",
-     "source": "MLQ.ai",
-     "one_liner": "OpenAI GPT-6.3 Astra主打长上下文，Nano Banana 3强化多模态，Midjourney V9提升写实风格。",
+     "title": "OpenAI正式发布GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "source": "OpenAI",
+     "one_liner": "面向专业工作场景，支持多模态推理与长上下文，定位企业级生产力工具",
      "impact": "high"
     },
     {
-     "title": "Google Gemini新模型发布但暂不向公众开放",
-     "url": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "Gemini新模型能力「强到不能公开」，成为AI厂商新营销话术，引发能力边界争议。",
-     "impact": "high"
-    },
-    {
-     "title": "Anthropic公布4.3万Agent同时运行的八个月定量数据",
-     "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "基于内部八个月数据给出智能体规模化第一份定量答案，揭示瓶颈与成本曲线。",
-     "impact": "high"
-    },
-    {
-     "title": "Google押注决策型AI模型",
-     "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "继OpenAI之后，Google将研发重心转向决策型AI，布局Agent基础设施。",
+     "title": "Google发布Lyria 4音乐生成AI",
+     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+     "source": "Ars Technica",
+     "one_liner": "DeepMind推出，强调创作者对旋律、编曲、风格的更细粒度控制",
      "impact": "medium"
     },
     {
-     "title": "Meta Muse新增图像与视频生成能力",
-     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "source": "TechCrunch AI",
-     "one_liner": "Muse用户可生成图像视频并跨社交平台分享，假日AI垃圾内容预期激增。",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI做出苹果想要的Siri",
-     "url": "https://www.tmtpost.com/8244228.html",
-     "source": "钛媒体",
-     "one_liner": "OpenAI端侧Agent能力被认为超越了苹果多年未突破的Siri愿景。",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·政策",
-   "items": [
-    {
-     "title": "前研究者指控OpenAI与Anthropic降低安全标准",
-     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "source": "TechCrunch AI",
-     "one_liner": "前员工宣誓声明指两家为保持竞争力弯曲安全标准，引发行业伦理追问。",
+     "title": "Gemini Agent免费向全平台开放",
+     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "source": "Ars Technica",
+     "one_liner": "跨移动、网页、macOS、Windows的连续对话Agent，零门槛使用",
      "impact": "high"
     },
     {
-     "title": "国行iPhone支持地震预警、百度文心智能体停运等",
-     "url": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "国行iPhone可接收地震预警；蔡浩宇AI游戏《群星低语》停服退款；百度文心平台停运并入一镜。",
+     "title": "Gemini Titanium发现140个Chromium未知漏洞",
+     "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+     "source": "Latent Space",
+     "one_liner": "Google红蓝对抗中AI自动挖掘浏览器安全漏洞，访问受限",
+     "impact": "high"
+    },
+    {
+     "title": "Claude Opus 5.6等多款前沿模型蓄势待发",
+     "url": "https://www.facebook.com/groups/artificialintelligenceforbusines/posts/1894398841916334",
+     "source": "Facebook",
+     "one_liner": "社区讨论Claude Opus 5.6、Sonnet 5.6及Gemini 4 Krypt即将上线",
      "impact": "medium"
     }
    ]
@@ -76,18 +50,18 @@
    "title": "开源与GitHub",
    "items": [
     {
-     "title": "DeepMind开源5.64亿细胞状态生物学大模型",
-     "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "覆盖5.64亿细胞状态的生物学大模型开源，专家质疑其幻觉问题难以解决。",
+     "title": "Mirabase：多Agent协作共享上下文层开源",
+     "url": "https://www.v2ex.com/t/1265538",
+     "source": "V2EX",
+     "one_liner": "提供版本化文件系统、知识库与长期记忆的Agentic Network基础设施",
      "impact": "medium"
     },
     {
-     "title": "AI4Research科学发现工具集仓库",
-     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
-     "source": "GitHub",
-     "one_liner": "汇集AI驱动科研工具、论文与项目的精选仓库，覆盖科学发现全流程。",
-     "impact": "low"
+     "title": "Harbor成为AI Agent评测事实标准",
+     "url": "https://latent.space/p/harbor/",
+     "source": "Latent Space",
+     "one_liner": "Terminal-Bench团队打造，统一Agent能力评估方法论",
+     "impact": "medium"
     }
    ]
   },
@@ -95,22 +69,48 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "办公Agent：一个主控调度Claude/GPT/Gemini/豆包",
-     "url": "https://www.v2ex.com/t/1265432",
-     "source": "V2EX",
-     "one_liner": "面向产品经理与运营的办公Agent，主控统一对话后自动分发多模型任务，消除窗口切换。",
+     "title": "PerfectTed用ChatGPT与Codex重构创意工作流",
+     "url": "https://openai.com/business/customer-stories/perfectted",
+     "source": "OpenAI",
+     "one_liner": "借助OpenAI API自动化创意生产，将AI能力转化为全员优势",
+     "impact": "low"
+    },
+    {
+     "title": "ChatGPT代理诉讼Airbnb恐遭法院制裁",
+     "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "source": "Ars Technica",
+     "one_liner": "堪萨斯男子用AI提交机密证据，法官裁定AI使用越界面临处罚",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "G20聚焦中国稀土控制与AI芯片供应链",
+     "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+     "source": "MIT Technology Review",
+     "one_liner": "主要经济体峰会讨论稀土主导地位对AI与国防产业的战略影响",
+     "impact": "medium"
+    },
+    {
+     "title": "上汽智己LS9 2.0上市：全线控+三激光雷达",
+     "url": "https://www.ithome.com/1/043/724.htm",
+     "source": "IT之家",
+     "one_liner": "31.98万元起，标配高通8797、B&O音响与零重力悬浮座椅",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3243,
-  "prompt_tokens": 2009,
-  "total_tokens": 5252,
+  "completion_tokens": 4124,
+  "prompt_tokens": 2028,
+  "total_tokens": 6152,
   "completion_tokens_details": {
-   "reasoning_tokens": 2222,
-   "text_tokens": 1021
+   "reasoning_tokens": 3209,
+   "text_tokens": 915
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
