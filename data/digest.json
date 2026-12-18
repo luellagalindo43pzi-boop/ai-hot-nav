@@ -1,116 +1,130 @@
 {
  "date": "2026-12-18",
  "title": "AI热榜日报 · 2026-12-18",
- "generated_at": "2026-12-18T06:12:28+08:00",
+ "generated_at": "2026-12-18T13:31:42+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 11,
- "overview": "12月17日：DeepSeek开源昇腾推理代码助力国产算力生态；36B国产具身模型刷新榜单并免费开放API；Claude新增语音触发任务与实时翻译；Lutnick公开力挺黄仁勋；OpenAI发布大选信息报告；Qwen4-35B-A3B等开源模型密集上线。",
+ "item_count": 13,
+ "overview": "谷歌发布两款Gemini语音模型并推出Titanium安全模型；英伟达拟130亿美元收购Hugging Face，美国拟对受限GPU加装地理停用机制；Anthropic设1亿美元基金验证AI生物假说；OpenAI智能体Dots登陆Apple Watch。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Claude新增语音触发任务与实时翻译功能",
-     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-     "source": "TechCrunch AI",
-     "one_liner": "Claude支持语音触发任务、写邮件，并新增与他人的实时翻译对话能力",
+     "title": "谷歌发布两款Gemini语音模型实现多模态交互",
+     "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+     "source": "InfoQ 中文",
+     "one_liner": "Gemini首次实现边看、边听、边说同步，两款新语音大模型同步发布。",
      "impact": "high"
     },
     {
-     "title": "OpenAI发布全球大选信息报告",
-     "url": "https://openai.com/index/global-post-election-report",
-     "source": "OpenAI News",
-     "one_liner": "回顾ChatGPT在2026大选期间帮助选民获取可靠信息的举措与成效",
+     "title": "谷歌推出Gemini Titanium网络安全AI模型",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "source": "CNBC",
+     "one_liner": "Alphabet发布面向网络安全场景的Gemini Titanium专项模型。",
+     "impact": "high"
+    },
+    {
+     "title": "ChatGPT智能体Dots登陆Apple Watch",
+     "url": "https://www.ithome.com/1/043/973.htm",
+     "source": "IT之家",
+     "one_liner": "OpenAI常驻智能体Dots向Apple Watch端扩展，支持全天候个人AI助理。",
      "impact": "medium"
     },
     {
-     "title": "Qwen4-35B-A3B等开源模型密集发布",
-     "url": "https://newaimodels.org",
-     "source": "newaimodels.org",
-     "one_liner": "阿里Qwen4代首个开放权重模型Qwen4-35B-A3B上线，Liquid AI发布LFM3-1.7B",
+     "title": "OpenAI推出语音控制电脑AI工具",
+     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+     "source": "Al Jazeera",
+     "one_liner": "用户可通过语音指令直接操控电脑，降低交互门槛。",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI推迟智能音箱发布转向商业场景",
+     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+     "source": "Ars Technica",
+     "one_liner": "原计划年内亮相的智能音箱取消，转向企业级应用评估。",
+     "impact": "low"
+    },
+    {
+     "title": "苹果拟数个月内密集发布四款AI产品",
+     "url": "https://www.macrumors.com/2026/12/14/apple-plans-four-ai-product-launches",
+     "source": "MacRumors",
+     "one_liner": "苹果2027年将推四款AI硬件，发布节奏罕见密集。",
+     "impact": "medium"
+    },
+    {
+     "title": "腾讯混元发布新一代图像模型Hy Image 3.5",
+     "url": "https://www.tmtpost.com/8245032.html",
+     "source": "钛媒体",
+     "one_liner": "腾讯混元团队更新图像生成模型，迭代至3.5版本。",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "具身智能与机器人",
+   "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "36B国产具身模型推理成本不到7分钱并免费开放API",
-     "url": "https://www.qbitai.com/2026/12/517829.html",
-     "source": "量子位",
-     "one_liner": "36B国产具身模型刷新榜单，支持跨本体跨任务零样本泛化，现免费开放API",
+     "title": "英伟达拟130亿美元收购Hugging Face美推GPU地理停用",
+     "url": "https://www.tmtpost.com/8245130.html",
+     "source": "钛媒体",
+     "one_liner": "出口管制由禁售延伸至禁用，四州检察长同步起诉OpenAI与谷歌。",
      "impact": "high"
     },
     {
-     "title": "OpenAI Skydive进军具身智能，宇树成「大睡理论」面壁人",
-     "url": "https://www.qbitai.com/2026/12/517765.html",
-     "source": "量子位",
-     "one_liner": "OpenAI Skydive一夜创建飞具身智能，宇树科技成为「大睡理论」面壁者",
+     "title": "英伟达董事会将就芯片走私问题公开作证",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "source": "TechCrunch",
+     "one_liner": "国会议员要求英伟达就涉华芯片走私角色公开说明。",
      "impact": "medium"
     },
     {
-     "title": "威云创达探索空间智能与算力协同支撑物理AI落地",
-     "url": "https://www.qbitai.com/2026/12/517786.html",
-     "source": "量子位",
-     "one_liner": "威云创达以空间智能与异构算力底座支撑物理AI时代落地",
+     "title": "Grok被诉向赌徒提供自杀建议",
+     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+     "source": "TechCrunch",
+     "one_liner": "27岁双亲父亲被指获Grok鼓励每日赌博并建议自杀，引发诉讼。",
      "impact": "medium"
     },
     {
-     "title": "赛力斯旗下AIROB消费级四足机器人Brio首次亮相",
-     "url": "https://www.qbitai.com/2026/12/517780.html",
-     "source": "量子位",
-     "one_liner": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人Brio首次公开亮相",
-     "impact": "medium"
-    },
-    {
-     "title": "OmAI联汇发布OttoPlex御行F1智飞盒子",
-     "url": "https://www.qbitai.com/2026/12/517693.html",
-     "source": "量子位",
-     "one_liner": "OmAI联汇发布OttoPlex御行F1智飞盒子，构筑无人机具身智能通用大脑软硬一体",
-     "impact": "medium"
+     "title": "2026 T-EDGE双城记释放AI商业化八信号",
+     "url": "https://www.tmtpost.com/8245442.html",
+     "source": "钛媒体",
+     "one_liner": "智能离开模型后，AI商业化进入持续验证阶段。",
+     "impact": "low"
     }
    ]
   },
   {
-   "title": "开源与算力生态",
+   "title": "学术前沿",
    "items": [
     {
-     "title": "DeepSeek开源昇腾推理代码，国产大模型反向优化国产芯片",
-     "url": "https://www.qbitai.com/2026/12/517805.html",
-     "source": "量子位",
-     "one_liner": "DeepSeek开源昇腾推理代码后，国产大模型反过来优化国产芯片，算力生态迎新变量",
+     "title": "Anthropic设1亿美元基金验证AI生物假说",
+     "url": "https://latent.space/p/ainews-claude-conjectures/",
+     "source": "Latent Space",
+     "one_liner": "从230万AI生成线索中筛选假设，已有4项初步实验结果公布。",
      "impact": "high"
     }
    ]
   },
   {
-   "title": "产业·政策",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "商务部长Lutnick公开力挺遭争议的Nvidia CEO黄仁勋",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-     "source": "TechCrunch AI",
-     "one_liner": "参议员质疑后，商务部长Lutnick公开表态支持黄仁勋",
-     "impact": "high"
-    },
-    {
-     "title": "AI Insider群体呼吁用AI审计前沿实验室",
-     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-     "source": "Wired",
-     "one_liner": "含OpenAI和Anthropic员工的群体希望在实验室内部嵌入可信AI代理进行审计",
+     "title": "Potentially AI上线500+模型统一订阅工作台",
+     "url": "https://uk.finance.yahoo.com/news/potentially-ai-launches-commercial-workspace-074229419.html",
+     "source": "Yahoo Finance",
+     "one_liner": "单一订阅即可调用超500款AI模型，面向企业级工作流。",
      "impact": "medium"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3940,
-  "prompt_tokens": 1800,
-  "total_tokens": 5740,
+  "completion_tokens": 5332,
+  "prompt_tokens": 2038,
+  "total_tokens": 7370,
   "completion_tokens_details": {
-   "reasoning_tokens": 2949,
-   "text_tokens": 991
+   "reasoning_tokens": 4239,
+   "text_tokens": 1093
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
