@@ -1,32 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://hamel.dev/blog/posts/benchmarks/",
-  "domain": "hamel.dev",
-  "title": "Lies, Damned Lies, and AI Benchmarks",
-  "summary": "Comments",
-  "score": 21.42,
-  "region": "global",
-  "discovered_at": "2026-12-18T12:55:37.486408+00:00",
-  "status": "rejected",
-  "llm_score": 65,
-  "llm_cat": "research",
-  "llm_desc": "AI研究者个人博客，本文批判性分析AI基准测试的局限性，有专业深度。",
-  "site_name": "hamel.dev"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://support.google.com/mail/answer/17101213?hl=en",
-  "domain": "support.google.com",
-  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+  "domain": "meidasplus.com",
+  "title": "The Issue with Nvidia No One Is Talking About",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-18T12:55:37.486590+00:00",
+  "discovered_at": "2026-12-18T22:06:17.471949+00:00",
   "status": "rejected",
-  "llm_score": 10,
-  "llm_cat": "resource",
-  "llm_desc": "Google产品支持文档，内容为Gmail功能说明，与AI领域无关。",
-  "site_name": "support.google.com"
+  "llm_score": 22,
+  "llm_cat": "daily",
+  "llm_desc": "摘要仅为\"Comments\"，内容极单薄，疑似评论区抓取或低质采集站，缺乏实质AI分析",
+  "site_name": "meidasplus.com"
  }
 ]

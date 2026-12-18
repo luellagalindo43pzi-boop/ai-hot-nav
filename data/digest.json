@@ -1,123 +1,123 @@
 {
- "date": "2026-12-18",
- "title": "AI热榜日报 · 2026-12-18",
- "generated_at": "2026-12-18T20:56:05+08:00",
+ "date": "2026-12-19",
+ "title": "AI热榜日报 · 2026-12-19",
+ "generated_at": "2026-12-19T06:06:43+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 12,
- "overview": "12月18日AI动态：谷歌发布Gemini Titanium网络安全模型；OpenAI推出语音操控电脑工具；加州伯克利分校开源FreeToken推理系统；美国四州联合起诉AI实验室；数据中心扩张引发甲烷排放争议。",
+ "overview": "OpenAI为ChatGPT上线实时视频通话并推出Intelligent UI；谷歌发布Gemini Helium与Titanium网络安全模型；美国多州就AI安全集体起诉OpenAI、Anthropic等；Anthropic斥资1亿美元邀科学家验证Claude生物学猜想；Databricks开源Unity Ontology。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "谷歌发布Gemini Titanium网络安全模型",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-     "source": "Google Blog",
-     "one_liner": "Alphabet推出Gemini Titanium，专攻前沿网络防御场景，提升AI安全能力",
+     "title": "OpenAI为ChatGPT上线实时视频通话",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "source": "TechCrunch",
+     "one_liner": "用户可通过手机摄像头向ChatGPT展示周围场景获取实时回答",
      "impact": "high"
     },
     {
-     "title": "OpenAI推出语音操控电脑AI工具",
+     "title": "谷歌发布Gemini Helium轻量模型",
+     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "source": "Ars Technica",
+     "one_liner": "Helium以更少token超越上月发布的Hydrogen，取代其成为轻量选项",
+     "impact": "medium"
+    },
+    {
+     "title": "谷歌推出Gemini Titanium网络安全模型",
+     "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity",
+     "source": "ZDNet",
+     "one_liner": "Alphabet发布面向网络安全场景的Titanium模型并设更严格访问分级",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI构建ChatGPT智能UI",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui",
+     "source": "OpenAI",
+     "one_liner": "采用新响应格式与服务端编译器实现动态界面自适应",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI推出语音控制电脑工具",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
      "source": "Al Jazeera",
-     "one_liner": "OpenAI发布语音界面工具，用户可通过自然语音指令操控电脑完成操作",
-     "impact": "high"
-    },
-    {
-     "title": "视频大模型一年跑进决赛圈",
-     "url": "https://www.tmtpost.com/8245860.html",
-     "source": "钛媒体",
-     "one_liner": "近两周至少六款AI视频模型上线，视频生成赛道进入白热化竞争",
-     "impact": "medium"
-    },
-    {
-     "title": "Potentially AI上线500余模型统一订阅工作区",
-     "url": "https://uk.finance.yahoo.com/news/potentially-ai-launches-commercial-workspace-074229419.html",
-     "source": "Yahoo Finance",
-     "one_liner": "Potentially AI推出商用工作区，单一订阅即可访问500余个AI模型",
+     "one_liner": "Sky平台允许用户通过语音指令操控电脑，降低使用门槛",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "产业·投融资·政策",
+   "title": "产业·政策·投融资",
    "items": [
     {
-     "title": "美国四州联合起诉AI实验室安全违规",
-     "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
-     "source": "The Rundown AI",
-     "one_liner": "四州以安全风险为由对AI实验室提起诉讼，州级监管压力持续升级",
+     "title": "美国多州就AI安全集体起诉头部实验室",
+     "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety",
+     "source": "Washington Post",
+     "one_liner": "指控OpenAI等压缩安全测试即上线，多州联合发起诉讼",
      "impact": "high"
     },
     {
-     "title": "数据中心扩张背后隐藏的甲烷排放问题",
-     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-     "source": "MIT Technology Review",
-     "one_liner": "争夺AI算力中，头部公司依赖的能源基础设施产生惊人甲烷排放量",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "开源与GitHub",
-   "items": [
+     "title": "Anthropic主张减速，华尔街押注加速",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "source": "TechCrunch",
+     "one_liner": "华尔街预测Anthropic收入达千亿美元，与安全研究节奏形成张力",
+     "impact": "high"
+    },
     {
-     "title": "伯克利开源FreeToken：单GPU跑350亿参数模型",
-     "url": "https://www.ithome.com/1/044/304.htm",
+     "title": "地平线Starry 6P舱驾融合芯片量产落地",
+     "url": "https://www.ithome.com/1/044/338.htm",
      "source": "IT之家",
-     "one_liner": "UC Berkeley开源推理系统，RTX 4060 8GB即可运行，5090达83 Token/s",
-     "impact": "high"
-    },
-    {
-     "title": "开源30MB Go语言替代OpenAI Skydive",
-     "url": "https://github.com/web-casa/divemakeup",
-     "source": "GitHub",
-     "one_liner": "轻量级Go语言开源项目，仅30MB体积即可实现Skydive核心功能",
-     "impact": "low"
+     "one_liner": "风云T9L全球首搭Starry 6P，舱驾融合方案进入量产阶段",
+     "impact": "medium"
     }
    ]
   },
   {
-   "title": "工具与实践",
+   "title": "学术与前沿",
    "items": [
     {
-     "title": "LangChain详解2026年Agent工程现状",
-     "url": "https://latent.space/p/langchain-agents/",
+     "title": "Anthropic邀科学家验证Claude生物学猜想",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "source": "The Verge",
+     "one_liner": "Claude已生成数万条生物学假设，最高1亿美元资助实验验证",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI量化AI研究中的人类监督",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "source": "OpenAI",
+     "one_liner": "追踪Codex设计实验时的人类决策节点，建立监督度量体系",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "开源与工具",
+   "items": [
+    {
+     "title": "HaroMemory：无向量库单文件SQLite记忆引擎",
+     "url": "https://www.v2ex.com/t/1265833",
+     "source": "V2EX",
+     "one_liner": "Rust编写，支持iCloud多机同步，解决Agent跨会话失忆痛点",
+     "impact": "medium"
+    },
+    {
+     "title": "Databricks开源Unity Ontology上下文层",
+     "url": "https://latent.space/p/databricks-unity-ontology/",
      "source": "Latent Space",
-     "one_liner": "Harrison Chase与Julia Schottenstein探讨Agent工程核心挑战与实践",
+     "one_liner": "将「数据+AI」平台上下文能力开源，构建统一语义本体",
      "impact": "medium"
-    },
-    {
-     "title": "2026年AI软件开发五大趋势",
-     "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-     "source": "Latent Space",
-     "one_liner": "涵盖dim factories、token-maxxing等定义AI工程方向的关键趋势",
-     "impact": "medium"
-    },
-    {
-     "title": "Stratechery：视频新计算机与物理世界护城河",
-     "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
-     "source": "Stratechery",
-     "one_liner": "Sharp Tech视频版上线，探讨新计算机构建、Skydive与Claude Widgets",
-     "impact": "medium"
-    },
-    {
-     "title": "AI基准测试的谎言与迷雾",
-     "url": "https://hamel.dev/blog/posts/benchmarks/",
-     "source": "Hacker News",
-     "one_liner": "Hamel Husain剖析AI基准测试的方法论缺陷与行业数据误导问题",
-     "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3754,
-  "prompt_tokens": 1852,
-  "total_tokens": 5606,
+  "completion_tokens": 3958,
+  "prompt_tokens": 1972,
+  "total_tokens": 5930,
   "completion_tokens_details": {
-   "reasoning_tokens": 2795,
-   "text_tokens": 959
+   "reasoning_tokens": 2995,
+   "text_tokens": 963
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
