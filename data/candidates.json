@@ -1,17 +1,1 @@
-[
- {
-  "name": "Hacker News · 外链",
-  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-  "domain": "modulovalue.com",
-  "title": "Three bugs in Anthropic's verified Rattle parser",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-19T05:22:35.623719+00:00",
-  "status": "rejected",
-  "llm_score": 25,
-  "llm_cat": "daily",
-  "llm_desc": "摘要仅一词，无实质AI内容，疑似低质聚合/采集站",
-  "site_name": "modulovalue.com"
- }
-]
+[]

@@ -1,95 +1,41 @@
 {
  "date": "2026-12-19",
  "title": "AI热榜日报 · 2026-12-19",
- "generated_at": "2026-12-19T13:23:12+08:00",
+ "generated_at": "2026-12-19T20:22:46+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "12月19日：谷歌Gemini Helium全球推送百万Token上下文，OpenAI发布GPT-Live-1.2全双工视频并剧透首款硬件，腾讯WorkBuddy接入Qwen4-Max；豆包座舱搭AIVA ME7具身智能体；卑诗大学研究揭示AI写稿提速但信源减少。",
+ "item_count": 11,
+ "overview": "OpenAI GPT-6.3 Astra以5倍估值优势领跑Vending-Bench 3新基准；OpenAI、Google与Thinking Machines联发Live Duplex AI实时交互模型；Google推出Gemini Titanium网络安全专用模型；Amazon CEO Jassy公开谈AI投资与代理商务战略。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Gemini Helium百万Token上下文与GPT-Live-1.2全双工视频齐发",
-     "url": "https://www.tmtpost.com/8246327.html",
-     "source": "钛媒体",
-     "one_liner": "Gemini Helium主打可预测单位任务成本，GPT-Live-1.2支持全双工实时视频与API",
+     "title": "GPT-6.3 Astra领跑Vending-Bench 3商业评测",
+     "url": "https://www.ithome.com/1/044/589.htm",
+     "source": "IT之家",
+     "one_liner": "Andon Labs推出Vending-Bench 3，GPT-6.3 Astra以逾5倍估值优势超越Claude Fable 5.2",
      "impact": "high"
     },
     {
-     "title": "OpenAI官方发布GPT-Live-1.2全双工实时视频",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2",
-     "source": "OpenAI News",
-     "one_liner": "GPT-Live-1.2在ChatGPT与API中实现全双工视频交互，可实时观看用户分享画面",
+     "title": "三家联发Live Duplex AI实时交互模型",
+     "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+     "source": "Latent Space",
+     "one_liner": "OpenAI、Google与Thinking Machines同日发布低延迟实时对话模型，定价低于最低工资门槛",
      "impact": "high"
     },
     {
-     "title": "ChatGPT「打电话」功能大升级，OpenAI剧透首款硬件",
-     "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "AI拥有眼睛和耳朵后屏幕不再是交流必需品，OpenAI首款硬件轮廓浮现",
-     "impact": "high"
-    },
-    {
-     "title": "Gemini新模型刷新AI「斩杀线」，速度与价格再卷",
-     "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "新模型在智商及格线之上追求极致速度与价格，成为各厂商共同竞争方向",
-     "impact": "high"
-    },
-    {
-     "title": "谷歌发布Gemini Titanium网络安全AI模型",
+     "title": "Google发布Gemini Titanium网络安全AI模型",
      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
      "source": "CNBC",
-     "one_liner": "Alphabet推出面向网络安全场景的Gemini Titanium专用模型",
-     "impact": "medium"
+     "one_liner": "Alphabet推出专为网络安全场景设计的Gemini Titanium模型，与Wiz合作落地",
+     "impact": "high"
     },
     {
-     "title": "腾讯WorkBuddy接入阿里Qwen4-Max，面向所有用户开放",
-     "url": "https://www.ithome.com/1/044/423.htm",
-     "source": "IT之家",
-     "one_liner": "Qwen4-Max拥有2.4万亿参数、原生视觉能力，未来将对所有用户开放",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI推出语音控制电脑AI工具",
+     "title": "OpenAI上线语音控制电脑新工具",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
      "source": "Al Jazeera",
-     "one_liner": "ChatGPT创作者发布Sky工具，允许用户通过语音指令控制电脑操作",
+     "one_liner": "OpenAI推出语音驱动界面，用户可用自然语言直接操控桌面应用与系统操作",
      "impact": "medium"
-    },
-    {
-     "title": "Thinking Machines实时AI模型限量预览",
-     "url": "https://www.facebook.com/techcrunch/posts/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven/1518285676831961",
-     "source": "TechCrunch",
-     "one_liner": "距首次亮相约七个月后，Thinking Machines推出实时AI模型限量预览",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
-    {
-     "title": "V2EX用户实测GPT6.3用量与速度表现",
-     "url": "https://www.v2ex.com/t/1265880",
-     "source": "V2EX",
-     "one_liner": "GPT Pro 100账号周用量约55%，用量超Claude5x，远超Gemini 99美元档",
-     "impact": "medium"
-    },
-    {
-     "title": "卑诗大学研究：AI写稿提速7.6%但信源减少6%",
-     "url": "https://www.ithome.com/1/044/412.htm",
-     "source": "IT之家",
-     "one_liner": "107万篇新闻显示LLM辅助发稿提效但降低信息多样性与读者互动热度",
-     "impact": "medium"
-    },
-    {
-     "title": "小型财富公司用ChatGPT与Codex自动化文书与定制工具",
-     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-     "source": "OpenAI News",
-     "one_liner": "Abundance Wealth Counselors借助AI自动处理文书、构建工具并捕捉问题",
-     "impact": "low"
     }
    ]
   },
@@ -97,46 +43,69 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "豆包座舱双擎版首搭AIVA ME7具身智能体落地",
-     "url": "https://www.tmtpost.com/8246158.html",
+     "title": "Amazon CEO Jassy谈AI投资与代理商务",
+     "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+     "source": "Stratechery",
+     "one_liner": "Jassy称AI是Amazon最大机遇，重点押注AWS与代理式商务生态构建",
+     "impact": "high"
+    },
+    {
+     "title": "具身智能公司面临大模型冲击之争",
+     "url": "https://www.tmtpost.com/8246190.html",
      "source": "钛媒体",
-     "one_liner": "AI汽车新答案：豆包座舱助手接入AIVA ME7具身智能体，服务生活场景",
+     "one_liner": "钛媒体探讨大模型能力外溢是否会冲垮具身智能公司护城河，行业提前进入「大逃杀」",
+     "impact": "medium"
+    },
+    {
+     "title": "MiniMax发布金融AI终极考卷",
+     "url": "https://www.qbitai.com/2026/12/517972.html",
+     "source": "量子位",
+     "one_liner": "MiniMax联合40位金融专家共创评测基准，检验大模型在金融场景的推理边界",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "学术前沿",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "Claude挖掘生物学隐藏秘密",
-     "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
-     "source": "The Rundown AI",
-     "one_liner": "Claude在生物研究中发现隐藏规律，附五问技巧提升AI草稿质量",
+     "title": "Qodo用GPT-6将代码审查提速1.5倍",
+     "url": "https://openai.com/business/customer-stories/qodo",
+     "source": "OpenAI News",
+     "one_liner": "GPT-6使Qodo代码审查速度提升1.5倍且token消耗降50%，超越GPT-5.5",
+     "impact": "medium"
+    },
+    {
+     "title": "ChatGPT Marketing功能正式上线",
+     "url": "https://openai.com/index/market-beyond-your-means",
+     "source": "OpenAI News",
+     "one_liner": "将客户调研自动转化为品牌邮件、广告文案与营销简报，降低营销门槛",
      "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "开源与GitHub",
-   "items": [
+    },
     {
-     "title": "GitHub收录AI4Research科学发现工具集",
-     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
-     "source": "GitHub",
-     "one_liner": "Awesome-AI4Research汇集AI驱动的研究工具、论文与科学发现项目",
+     "title": "Etched芯片加速OpenAI模型推理",
+     "url": "https://openai.com/index/faster-inference-with-etched",
+     "source": "OpenAI News",
+     "one_liner": "28小时内完成Kimi-K3内核优化，OpenAI模型在Etched专用芯片上推理显著提速",
+     "impact": "medium"
+    },
+    {
+     "title": "Stratechery周报：Widgets与Workbenches",
+     "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+     "source": "Stratechery",
+     "one_liner": "探讨AI时代设备形态演变，从独立应用向嵌入式Widget与工作台范式迁移",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3590,
-  "prompt_tokens": 2066,
-  "total_tokens": 5656,
+  "completion_tokens": 2232,
+  "prompt_tokens": 1882,
+  "total_tokens": 4114,
   "completion_tokens_details": {
-   "reasoning_tokens": 2382,
-   "text_tokens": 1208
+   "reasoning_tokens": 1325,
+   "text_tokens": 907
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
