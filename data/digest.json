@@ -1,123 +1,142 @@
 {
  "date": "2026-12-19",
  "title": "AI热榜日报 · 2026-12-19",
- "generated_at": "2026-12-19T06:06:43+08:00",
+ "generated_at": "2026-12-19T13:23:12+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "OpenAI为ChatGPT上线实时视频通话并推出Intelligent UI；谷歌发布Gemini Helium与Titanium网络安全模型；美国多州就AI安全集体起诉OpenAI、Anthropic等；Anthropic斥资1亿美元邀科学家验证Claude生物学猜想；Databricks开源Unity Ontology。",
+ "item_count": 14,
+ "overview": "12月19日：谷歌Gemini Helium全球推送百万Token上下文，OpenAI发布GPT-Live-1.2全双工视频并剧透首款硬件，腾讯WorkBuddy接入Qwen4-Max；豆包座舱搭AIVA ME7具身智能体；卑诗大学研究揭示AI写稿提速但信源减少。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI为ChatGPT上线实时视频通话",
-     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "source": "TechCrunch",
-     "one_liner": "用户可通过手机摄像头向ChatGPT展示周围场景获取实时回答",
+     "title": "Gemini Helium百万Token上下文与GPT-Live-1.2全双工视频齐发",
+     "url": "https://www.tmtpost.com/8246327.html",
+     "source": "钛媒体",
+     "one_liner": "Gemini Helium主打可预测单位任务成本，GPT-Live-1.2支持全双工实时视频与API",
      "impact": "high"
     },
     {
-     "title": "谷歌发布Gemini Helium轻量模型",
-     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-     "source": "Ars Technica",
-     "one_liner": "Helium以更少token超越上月发布的Hydrogen，取代其成为轻量选项",
+     "title": "OpenAI官方发布GPT-Live-1.2全双工实时视频",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "source": "OpenAI News",
+     "one_liner": "GPT-Live-1.2在ChatGPT与API中实现全双工视频交互，可实时观看用户分享画面",
+     "impact": "high"
+    },
+    {
+     "title": "ChatGPT「打电话」功能大升级，OpenAI剧透首款硬件",
+     "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "AI拥有眼睛和耳朵后屏幕不再是交流必需品，OpenAI首款硬件轮廓浮现",
+     "impact": "high"
+    },
+    {
+     "title": "Gemini新模型刷新AI「斩杀线」，速度与价格再卷",
+     "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "新模型在智商及格线之上追求极致速度与价格，成为各厂商共同竞争方向",
+     "impact": "high"
+    },
+    {
+     "title": "谷歌发布Gemini Titanium网络安全AI模型",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "source": "CNBC",
+     "one_liner": "Alphabet推出面向网络安全场景的Gemini Titanium专用模型",
      "impact": "medium"
     },
     {
-     "title": "谷歌推出Gemini Titanium网络安全模型",
-     "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity",
-     "source": "ZDNet",
-     "one_liner": "Alphabet发布面向网络安全场景的Titanium模型并设更严格访问分级",
+     "title": "腾讯WorkBuddy接入阿里Qwen4-Max，面向所有用户开放",
+     "url": "https://www.ithome.com/1/044/423.htm",
+     "source": "IT之家",
+     "one_liner": "Qwen4-Max拥有2.4万亿参数、原生视觉能力，未来将对所有用户开放",
      "impact": "medium"
     },
     {
-     "title": "OpenAI构建ChatGPT智能UI",
-     "url": "https://openai.com/index/how-we-built-intelligent-ui",
-     "source": "OpenAI",
-     "one_liner": "采用新响应格式与服务端编译器实现动态界面自适应",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI推出语音控制电脑工具",
+     "title": "OpenAI推出语音控制电脑AI工具",
      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
      "source": "Al Jazeera",
-     "one_liner": "Sky平台允许用户通过语音指令操控电脑，降低使用门槛",
+     "one_liner": "ChatGPT创作者发布Sky工具，允许用户通过语音指令控制电脑操作",
      "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·政策·投融资",
-   "items": [
-    {
-     "title": "美国多州就AI安全集体起诉头部实验室",
-     "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety",
-     "source": "Washington Post",
-     "one_liner": "指控OpenAI等压缩安全测试即上线，多州联合发起诉讼",
-     "impact": "high"
     },
     {
-     "title": "Anthropic主张减速，华尔街押注加速",
-     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "title": "Thinking Machines实时AI模型限量预览",
+     "url": "https://www.facebook.com/techcrunch/posts/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven/1518285676831961",
      "source": "TechCrunch",
-     "one_liner": "华尔街预测Anthropic收入达千亿美元，与安全研究节奏形成张力",
-     "impact": "high"
-    },
-    {
-     "title": "地平线Starry 6P舱驾融合芯片量产落地",
-     "url": "https://www.ithome.com/1/044/338.htm",
-     "source": "IT之家",
-     "one_liner": "风云T9L全球首搭Starry 6P，舱驾融合方案进入量产阶段",
-     "impact": "medium"
+     "one_liner": "距首次亮相约七个月后，Thinking Machines推出实时AI模型限量预览",
+     "impact": "low"
     }
    ]
   },
   {
-   "title": "学术与前沿",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "Anthropic邀科学家验证Claude生物学猜想",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-     "source": "The Verge",
-     "one_liner": "Claude已生成数万条生物学假设，最高1亿美元资助实验验证",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI量化AI研究中的人类监督",
-     "url": "https://openai.com/index/human-oversight-of-ai-research",
-     "source": "OpenAI",
-     "one_liner": "追踪Codex设计实验时的人类决策节点，建立监督度量体系",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "开源与工具",
-   "items": [
-    {
-     "title": "HaroMemory：无向量库单文件SQLite记忆引擎",
-     "url": "https://www.v2ex.com/t/1265833",
+     "title": "V2EX用户实测GPT6.3用量与速度表现",
+     "url": "https://www.v2ex.com/t/1265880",
      "source": "V2EX",
-     "one_liner": "Rust编写，支持iCloud多机同步，解决Agent跨会话失忆痛点",
+     "one_liner": "GPT Pro 100账号周用量约55%，用量超Claude5x，远超Gemini 99美元档",
      "impact": "medium"
     },
     {
-     "title": "Databricks开源Unity Ontology上下文层",
-     "url": "https://latent.space/p/databricks-unity-ontology/",
-     "source": "Latent Space",
-     "one_liner": "将「数据+AI」平台上下文能力开源，构建统一语义本体",
+     "title": "卑诗大学研究：AI写稿提速7.6%但信源减少6%",
+     "url": "https://www.ithome.com/1/044/412.htm",
+     "source": "IT之家",
+     "one_liner": "107万篇新闻显示LLM辅助发稿提效但降低信息多样性与读者互动热度",
      "impact": "medium"
+    },
+    {
+     "title": "小型财富公司用ChatGPT与Codex自动化文书与定制工具",
+     "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+     "source": "OpenAI News",
+     "one_liner": "Abundance Wealth Counselors借助AI自动处理文书、构建工具并捕捉问题",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "豆包座舱双擎版首搭AIVA ME7具身智能体落地",
+     "url": "https://www.tmtpost.com/8246158.html",
+     "source": "钛媒体",
+     "one_liner": "AI汽车新答案：豆包座舱助手接入AIVA ME7具身智能体，服务生活场景",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "Claude挖掘生物学隐藏秘密",
+     "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+     "source": "The Rundown AI",
+     "one_liner": "Claude在生物研究中发现隐藏规律，附五问技巧提升AI草稿质量",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "GitHub收录AI4Research科学发现工具集",
+     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
+     "source": "GitHub",
+     "one_liner": "Awesome-AI4Research汇集AI驱动的研究工具、论文与科学发现项目",
+     "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3958,
-  "prompt_tokens": 1972,
-  "total_tokens": 5930,
+  "completion_tokens": 3590,
+  "prompt_tokens": 2066,
+  "total_tokens": 5656,
   "completion_tokens_details": {
-   "reasoning_tokens": 2995,
-   "text_tokens": 963
+   "reasoning_tokens": 2382,
+   "text_tokens": 1208
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

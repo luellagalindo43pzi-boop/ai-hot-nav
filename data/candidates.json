@@ -1,17 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-  "domain": "meidasplus.com",
-  "title": "The Issue with Nvidia No One Is Talking About",
+  "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+  "domain": "modulovalue.com",
+  "title": "Three bugs in Anthropic's verified Rattle parser",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-18T22:06:17.471949+00:00",
+  "discovered_at": "2026-12-19T05:22:35.623719+00:00",
   "status": "rejected",
-  "llm_score": 22,
+  "llm_score": 25,
   "llm_cat": "daily",
-  "llm_desc": "摘要仅为\"Comments\"，内容极单薄，疑似评论区抓取或低质采集站，缺乏实质AI分析",
-  "site_name": "meidasplus.com"
+  "llm_desc": "摘要仅一词，无实质AI内容，疑似低质聚合/采集站",
+  "site_name": "modulovalue.com"
  }
 ]
