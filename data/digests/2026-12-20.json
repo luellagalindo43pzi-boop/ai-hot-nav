@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-20",
+ "title": "AI热榜日报 · 2026-12-20",
+ "generated_at": "2026-12-20T05:26:25+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 13,
+ "overview": "谷歌发布并行开发版Gemini，编程成本降30%；GPT-6.3 Astra凭汽车异响完成故障诊断；Anthropic开源类Rust语言Rattle并以安全为由限制AI研究；陶哲轩用AI一天连发3篇论文；Meta拟2027推企业版Muse助手。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "谷歌发布新一代Gemini：为并行开发而生",
+     "url": "https://www.qbitai.com/2026/12/517989.html",
+     "source": "量子位",
+     "one_liner": "谷歌推出新一代Gemini，面向并行开发场景，编程成本暴降30%",
+     "impact": "high"
+    },
+    {
+     "title": "GPT-6.3 Astra学会汽修，听声即可诊断故障",
+     "url": "https://www.qbitai.com/2026/12/518009.html",
+     "source": "量子位",
+     "one_liner": "海外网友将汽车异响录音交给GPT-6.3 Astra，AI凭声音完成故障诊断",
+     "impact": "high"
+    },
+    {
+     "title": "Meta华人大牛仿真RSI创业，机器人演奏获上万赞",
+     "url": "https://www.qbitai.com/2026/12/517873.html",
+     "source": "量子位",
+     "one_liner": "两位Meta华人研究员创办仿真RSI公司，机器人演奏《献给爱丽丝》获上万点赞",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "Anthropic开源类Rust语言Rattle",
+     "url": "https://www.ithome.com/1/044/616.htm",
+     "source": "IT之家",
+     "one_liner": "Anthropic开源Rattle语言，含AnTT定理证明器与x86形式化模型，为AI Coding设计",
+     "impact": "high"
+    },
+    {
+     "title": "Awesome-AI4Research：AI科研工具精选集",
+     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
+     "source": "GitHub",
+     "one_liner": "AI驱动科研工具、论文与项目精选集，覆盖科学发现全链路",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "陶哲轩用AI一天连发3篇论文",
+     "url": "https://www.qbitai.com/2026/12/517995.html",
+     "source": "量子位",
+     "one_liner": "菲尔兹奖得主陶哲轩用35页解释AI五页证明，未来数学论文价值更多在叙事",
+     "impact": "medium"
+    },
+    {
+     "title": "AI推动生物工程走向可编程时代",
+     "url": "https://www.qbitai.com/2026/12/517993.html",
+     "source": "量子位",
+     "one_liner": "分子之心张德强：从预测结构到设计功能，AI让生命科学迎来关键跃迁",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "Anthropic限制AI研究：安全还是制敌？",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "source": "TechCrunch",
+     "one_liner": "Anthropic称此举「预计不受欢迎」，外界质疑其以安全之名制衡竞品",
+     "impact": "high"
+    },
+    {
+     "title": "AI末日恐惧2026年走向主流",
+     "url": "https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697",
+     "source": "AP News",
+     "one_liner": "AI末日论从硅谷蔓延至主流，生产力提升与存在性威胁并存引发广泛讨论",
+     "impact": "medium"
+    },
+    {
+     "title": "Meta拟2027上半年推企业版Muse助手",
+     "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+     "source": "The Information",
+     "one_liner": "Meta规划企业端Muse助手，Apollo与Goldman为5000亿美元Nvidia芯片计划设计新结构",
+     "impact": "medium"
+    },
+    {
+     "title": "Anthropic CEO：本可血洗AI圈但我忍住了",
+     "url": "https://www.qbitai.com/2026/12/517999.html",
+     "source": "量子位",
+     "one_liner": "CEO坦言少赚数十亿美元，选择克制而非全面扩张",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "CometAPI：多模型API聚合平台",
+     "url": "https://www.v2ex.com/t/1265994",
+     "source": "V2EX",
+     "one_liner": "聚合GPT、Claude、Gemini及DeepSeek、Qwen，统一管理Key与分散账单",
+     "impact": "low"
+    },
+    {
+     "title": "AI前沿24小时速报：模型·论文·开源项目",
+     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic",
+     "source": "LinkedIn",
+     "one_liner": "汇总24小时内重要模型发布、论文与开源项目动态",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 4459,
+  "prompt_tokens": 1975,
+  "total_tokens": 6434,
+  "completion_tokens_details": {
+   "reasoning_tokens": 3340,
+   "text_tokens": 1119
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

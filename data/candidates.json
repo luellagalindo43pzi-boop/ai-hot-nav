@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "domain": "twitter.com",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-19T21:25:52.178406+00:00",
+  "status": "rejected",
+  "llm_score": 15,
+  "llm_cat": "community",
+  "llm_desc": "仅一条关于Anthropic的争议性评论链接，无持续内容价值，非AI资讯源",
+  "site_name": "twitter.com"
+ },
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+  "domain": "weirdgloop.org",
+  "title": "City Wikis could make the internet kinda fun again",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-19T21:25:52.178421+00:00",
+  "status": "rejected",
+  "llm_score": 30,
+  "llm_cat": "community",
+  "llm_desc": "个人博客，讨论城市Wiki与互联网体验，与AI领域无直接关联",
+  "site_name": "weirdgloop.org"
+ }
+]
