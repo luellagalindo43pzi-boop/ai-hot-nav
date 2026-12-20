@@ -1,137 +1,135 @@
 {
  "date": "2026-12-20",
  "title": "AI热榜日报 · 2026-12-20",
- "generated_at": "2026-12-20T13:12:47+08:00",
+ "generated_at": "2026-12-20T20:29:17+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "12月20日：美国芯片管制延伸至远程算力核验，英伟达H20对华许可未转化为收入；赛迪顾问预测2027年中国AI核心产业规模达2.1万亿元；Thinking Machines推出实时AI模型；Mistral发布5 Nano与Flash；地平线反思算力标注口径；FAA空管员抱怨AI仓促部署；EFF推出移除AI搜索摘要扩展。",
+ "item_count": 13,
+ "overview": "OpenAI宣称攻克BSD秩猜想，Skydive桌面智能体上线iPhone；谷歌发布低价编码模型Gemini Helium；OpenAI融资贷款期限缩至3年；宁德时代跨界AI算力与具身智能；AI商业转向按结果计费。",
  "sections": [
-  {
-   "title": "产业·政策·芯片",
-   "items": [
-    {
-     "title": "美国芯片管制延伸至远程算力核验",
-     "url": "https://www.tmtpost.com/8246828.html",
-     "source": "钛媒体",
-     "one_liner": "英伟达H20对华许可未转化为收入，45亿美元费用与6000万美元营收反差显著，合规决定GPU商用",
-     "impact": "high"
-    },
-    {
-     "title": "赛迪顾问：中国AI核心产业规模将达2.1万亿",
-     "url": "https://www.ithome.com/1/044/694.htm",
-     "source": "IT之家",
-     "one_liner": "工信部旗下赛迪顾问在「2027年IT趋势」发布会上给出研判，2027年中国AI核心产业规模将达2.1万亿元",
-     "impact": "high"
-    },
-    {
-     "title": "地平线反思算力崇拜，调整芯片标注口径",
-     "url": "https://www.tmtpost.com/8246814.html",
-     "source": "钛媒体",
-     "one_liner": "地平线调整芯片算力标注口径，余凯试图在反思行业过度营销中寻找新的评价标准",
-     "impact": "medium"
-    },
-    {
-     "title": "印度深科技雄心与VC风险偏好冲突",
-     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-     "source": "TechCrunch",
-     "one_liner": "Copperhead融资困难折射印度深科技创业者与风投之间的风险认知鸿沟",
-     "impact": "medium"
-    }
-   ]
-  },
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Thinking Machines推出实时AI模型",
-     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-     "source": "TechCrunch",
-     "one_liner": "Murati创立的Thinking Machines在首秀七个月后交付实时AI模型限量预览",
+     "title": "OpenAI Skydive桌面智能体登陆iPhone",
+     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "source": "Wired",
+     "one_liner": "OpenAI桌面Agent自动玩Candy Crush、回TikTok私信、砍价购物，用户直呼跟不上",
      "impact": "high"
     },
     {
-     "title": "Mistral发布5 Nano与Flash新模型",
-     "url": "https://www.chipin.com/mistral-new-ai-models",
-     "source": "ChipIn",
-     "one_liner": "Mistral同时发布面向轻量场景的5 Nano与高性能Flash两款新模型",
+     "title": "谷歌发布Gemini Helium低价编码模型",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "谷歌推出面向Agent的低成本模型，大幅降低编码场景推理费用",
+     "impact": "high"
+    },
+    {
+     "title": "Claude API定价引社区争议",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "source": "Hacker News",
+     "one_liner": "社区开发者呼吁寻找替代方案，认为Claude API定价过高",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "OpenAI融资条件收紧贷款期限缩至3年",
+     "url": "https://www.ithome.com/1/044/808.htm",
+     "source": "IT之家",
+     "one_liner": "因亏损膨胀，OpenAI贷款期限从5年缩至3年，融资环境趋紧",
+     "impact": "high"
+    },
+    {
+     "title": "曾毓群：电池之外再造千亿帝国",
+     "url": "https://www.tmtpost.com/8246981.html",
+     "source": "钛媒体",
+     "one_liner": "宁德时代布局矿业、设备、AI算力、具身智能、核电等多元业务",
      "impact": "medium"
     },
     {
-     "title": "陈安妮：搞破产了都要做仿生Agent",
-     "url": "https://www.qbitai.com/2026/12/517876.html",
-     "source": "量子位",
-     "one_liner": "Livo团队专注仿生大脑研发，陈安妮称「搞破产了都要做」",
+     "title": "AI商业告别按token转向按结果成交",
+     "url": "https://www.tmtpost.com/8246993.html",
+     "source": "钛媒体",
+     "one_liner": "企业智能体争夺焦点从调用量转向工作流长期卡位权",
      "impact": "medium"
     },
+    {
+     "title": "TCL展示AI for All战略",
+     "url": "https://www.prnewswire.com/news-releases/latest-news-topics/artificial-intelligence",
+     "source": "PR Newswire",
+     "one_liner": "TCL在AI领域发布最新战略与产品信息",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "OpenAI宣称攻克BSD秩猜想",
+     "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "千禧年难题解法被AI触及，数学进入新纪元",
+     "impact": "high"
+    },
+    {
+     "title": "MIT探讨AI改写好莱坞长寿叙事",
+     "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+     "source": "MIT Technology Review",
+     "one_liner": "MIT Tech Review探讨AI如何重塑衰老与生物学的公众认知",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "XXL-AI v2.1.0发布支持多模态",
+     "url": "https://www.oschina.net/news/504409",
+     "source": "开源中国",
+     "one_liner": "本地桌面端新增多模态图片直传LLM、Token压缩与工具整合",
+     "impact": "medium"
+    },
+    {
+     "title": "Awesome-AI4Research资源合集更新",
+     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
+     "source": "GitHub",
+     "one_liner": "汇集AI驱动科研发现工具、论文与项目的开源资源列表",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
     {
      "title": "AI使用方式或将发生重大转变",
      "url": "https://www.youtube.com/watch?v=nTwsphzog1I",
      "source": "YouTube",
-     "one_liner": "用户指挥AI Agent的交互指令方式正在快速演变，使用范式面临重构",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "安全与治理",
-   "items": [
-    {
-     "title": "FAA空管员抱怨AI仓促部署致混乱",
-     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-     "source": "TechCrunch",
-     "one_liner": "吹哨人称FAA「仓促整合」AI系统，空管员陷入困惑与沮丧",
-     "impact": "high"
-    },
-    {
-     "title": "Mercor安全事件致客户暂停项目",
-     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-     "source": "TechCrunch",
-     "one_liner": "Mercor CEO回应中国业务指控，承认客户因安全事件暂停了项目",
+     "one_liner": "AI Agent指令交互方式正在快速演变，或将重塑用户习惯",
      "impact": "medium"
     },
     {
-     "title": "a16z投资人：AI安全无需渲染恐慌",
-     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-     "source": "TechCrunch",
-     "one_liner": "Martin Casado认为当前AI安全挑战可管理，无需渲染末日恐慌",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "开源与工具",
-   "items": [
-    {
-     "title": "EFF推出移除AI搜索摘要的浏览器扩展",
-     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-     "source": "TechCrunch",
-     "one_liner": "EFF呼吁谷歌允许用户关闭搜索中AI功能，并推出免费移除AI摘要的扩展",
-     "impact": "medium"
-    },
-    {
-     "title": "GitHub开源AI科研工具与论文集",
-     "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
-     "source": "GitHub",
-     "one_liner": "汇集AI驱动科研工具、论文与项目的开源精选集",
-     "impact": "low"
-    },
-    {
-     "title": "24小时AI模型与开源项目速递",
-     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic",
-     "source": "LinkedIn",
-     "one_liner": "汇总过去24小时内发布的AI模型、论文与开源项目",
+     "title": "AI助理让我们更自由了吗",
+     "url": "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "2026明日产品年度对话探讨Agent时代如何守护人的意义",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3970,
-  "prompt_tokens": 2005,
-  "total_tokens": 5975,
+  "completion_tokens": 2841,
+  "prompt_tokens": 1991,
+  "total_tokens": 4832,
   "completion_tokens_details": {
-   "reasoning_tokens": 2756,
-   "text_tokens": 1214
+   "reasoning_tokens": 1873,
+   "text_tokens": 968
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
