@@ -1,135 +1,137 @@
 {
  "date": "2026-12-20",
  "title": "AI热榜日报 · 2026-12-20",
- "generated_at": "2026-12-20T05:26:25+08:00",
+ "generated_at": "2026-12-20T13:12:47+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "谷歌发布并行开发版Gemini，编程成本降30%；GPT-6.3 Astra凭汽车异响完成故障诊断；Anthropic开源类Rust语言Rattle并以安全为由限制AI研究；陶哲轩用AI一天连发3篇论文；Meta拟2027推企业版Muse助手。",
+ "item_count": 14,
+ "overview": "12月20日：美国芯片管制延伸至远程算力核验，英伟达H20对华许可未转化为收入；赛迪顾问预测2027年中国AI核心产业规模达2.1万亿元；Thinking Machines推出实时AI模型；Mistral发布5 Nano与Flash；地平线反思算力标注口径；FAA空管员抱怨AI仓促部署；EFF推出移除AI搜索摘要扩展。",
  "sections": [
+  {
+   "title": "产业·政策·芯片",
+   "items": [
+    {
+     "title": "美国芯片管制延伸至远程算力核验",
+     "url": "https://www.tmtpost.com/8246828.html",
+     "source": "钛媒体",
+     "one_liner": "英伟达H20对华许可未转化为收入，45亿美元费用与6000万美元营收反差显著，合规决定GPU商用",
+     "impact": "high"
+    },
+    {
+     "title": "赛迪顾问：中国AI核心产业规模将达2.1万亿",
+     "url": "https://www.ithome.com/1/044/694.htm",
+     "source": "IT之家",
+     "one_liner": "工信部旗下赛迪顾问在「2027年IT趋势」发布会上给出研判，2027年中国AI核心产业规模将达2.1万亿元",
+     "impact": "high"
+    },
+    {
+     "title": "地平线反思算力崇拜，调整芯片标注口径",
+     "url": "https://www.tmtpost.com/8246814.html",
+     "source": "钛媒体",
+     "one_liner": "地平线调整芯片算力标注口径，余凯试图在反思行业过度营销中寻找新的评价标准",
+     "impact": "medium"
+    },
+    {
+     "title": "印度深科技雄心与VC风险偏好冲突",
+     "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+     "source": "TechCrunch",
+     "one_liner": "Copperhead融资困难折射印度深科技创业者与风投之间的风险认知鸿沟",
+     "impact": "medium"
+    }
+   ]
+  },
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "谷歌发布新一代Gemini：为并行开发而生",
-     "url": "https://www.qbitai.com/2026/12/517989.html",
-     "source": "量子位",
-     "one_liner": "谷歌推出新一代Gemini，面向并行开发场景，编程成本暴降30%",
+     "title": "Thinking Machines推出实时AI模型",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+     "source": "TechCrunch",
+     "one_liner": "Murati创立的Thinking Machines在首秀七个月后交付实时AI模型限量预览",
      "impact": "high"
     },
     {
-     "title": "GPT-6.3 Astra学会汽修，听声即可诊断故障",
-     "url": "https://www.qbitai.com/2026/12/518009.html",
-     "source": "量子位",
-     "one_liner": "海外网友将汽车异响录音交给GPT-6.3 Astra，AI凭声音完成故障诊断",
-     "impact": "high"
+     "title": "Mistral发布5 Nano与Flash新模型",
+     "url": "https://www.chipin.com/mistral-new-ai-models",
+     "source": "ChipIn",
+     "one_liner": "Mistral同时发布面向轻量场景的5 Nano与高性能Flash两款新模型",
+     "impact": "medium"
     },
     {
-     "title": "Meta华人大牛仿真RSI创业，机器人演奏获上万赞",
-     "url": "https://www.qbitai.com/2026/12/517873.html",
+     "title": "陈安妮：搞破产了都要做仿生Agent",
+     "url": "https://www.qbitai.com/2026/12/517876.html",
      "source": "量子位",
-     "one_liner": "两位Meta华人研究员创办仿真RSI公司，机器人演奏《献给爱丽丝》获上万点赞",
+     "one_liner": "Livo团队专注仿生大脑研发，陈安妮称「搞破产了都要做」",
+     "impact": "medium"
+    },
+    {
+     "title": "AI使用方式或将发生重大转变",
+     "url": "https://www.youtube.com/watch?v=nTwsphzog1I",
+     "source": "YouTube",
+     "one_liner": "用户指挥AI Agent的交互指令方式正在快速演变，使用范式面临重构",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与GitHub",
+   "title": "安全与治理",
    "items": [
     {
-     "title": "Anthropic开源类Rust语言Rattle",
-     "url": "https://www.ithome.com/1/044/616.htm",
-     "source": "IT之家",
-     "one_liner": "Anthropic开源Rattle语言，含AnTT定理证明器与x86形式化模型，为AI Coding设计",
+     "title": "FAA空管员抱怨AI仓促部署致混乱",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "source": "TechCrunch",
+     "one_liner": "吹哨人称FAA「仓促整合」AI系统，空管员陷入困惑与沮丧",
      "impact": "high"
     },
     {
-     "title": "Awesome-AI4Research：AI科研工具精选集",
+     "title": "Mercor安全事件致客户暂停项目",
+     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+     "source": "TechCrunch",
+     "one_liner": "Mercor CEO回应中国业务指控，承认客户因安全事件暂停了项目",
+     "impact": "medium"
+    },
+    {
+     "title": "a16z投资人：AI安全无需渲染恐慌",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+     "source": "TechCrunch",
+     "one_liner": "Martin Casado认为当前AI安全挑战可管理，无需渲染末日恐慌",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与工具",
+   "items": [
+    {
+     "title": "EFF推出移除AI搜索摘要的浏览器扩展",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "source": "TechCrunch",
+     "one_liner": "EFF呼吁谷歌允许用户关闭搜索中AI功能，并推出免费移除AI摘要的扩展",
+     "impact": "medium"
+    },
+    {
+     "title": "GitHub开源AI科研工具与论文集",
      "url": "https://github.com/harrytju/Awesome-AI4Research-Scientific-Discovery",
      "source": "GitHub",
-     "one_liner": "AI驱动科研工具、论文与项目精选集，覆盖科学发现全链路",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
-    {
-     "title": "陶哲轩用AI一天连发3篇论文",
-     "url": "https://www.qbitai.com/2026/12/517995.html",
-     "source": "量子位",
-     "one_liner": "菲尔兹奖得主陶哲轩用35页解释AI五页证明，未来数学论文价值更多在叙事",
-     "impact": "medium"
-    },
-    {
-     "title": "AI推动生物工程走向可编程时代",
-     "url": "https://www.qbitai.com/2026/12/517993.html",
-     "source": "量子位",
-     "one_liner": "分子之心张德强：从预测结构到设计功能，AI让生命科学迎来关键跃迁",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
-    {
-     "title": "Anthropic限制AI研究：安全还是制敌？",
-     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "source": "TechCrunch",
-     "one_liner": "Anthropic称此举「预计不受欢迎」，外界质疑其以安全之名制衡竞品",
-     "impact": "high"
-    },
-    {
-     "title": "AI末日恐惧2026年走向主流",
-     "url": "https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697",
-     "source": "AP News",
-     "one_liner": "AI末日论从硅谷蔓延至主流，生产力提升与存在性威胁并存引发广泛讨论",
-     "impact": "medium"
-    },
-    {
-     "title": "Meta拟2027上半年推企业版Muse助手",
-     "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
-     "source": "The Information",
-     "one_liner": "Meta规划企业端Muse助手，Apollo与Goldman为5000亿美元Nvidia芯片计划设计新结构",
-     "impact": "medium"
-    },
-    {
-     "title": "Anthropic CEO：本可血洗AI圈但我忍住了",
-     "url": "https://www.qbitai.com/2026/12/517999.html",
-     "source": "量子位",
-     "one_liner": "CEO坦言少赚数十亿美元，选择克制而非全面扩张",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
-    {
-     "title": "CometAPI：多模型API聚合平台",
-     "url": "https://www.v2ex.com/t/1265994",
-     "source": "V2EX",
-     "one_liner": "聚合GPT、Claude、Gemini及DeepSeek、Qwen，统一管理Key与分散账单",
+     "one_liner": "汇集AI驱动科研工具、论文与项目的开源精选集",
      "impact": "low"
     },
     {
-     "title": "AI前沿24小时速报：模型·论文·开源项目",
+     "title": "24小时AI模型与开源项目速递",
      "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic",
      "source": "LinkedIn",
-     "one_liner": "汇总24小时内重要模型发布、论文与开源项目动态",
+     "one_liner": "汇总过去24小时内发布的AI模型、论文与开源项目",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4459,
-  "prompt_tokens": 1975,
-  "total_tokens": 6434,
+  "completion_tokens": 3970,
+  "prompt_tokens": 2005,
+  "total_tokens": 5975,
   "completion_tokens_details": {
-   "reasoning_tokens": 3340,
-   "text_tokens": 1119
+   "reasoning_tokens": 2756,
+   "text_tokens": 1214
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
