@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-21",
+ "title": "AI热榜日报 · 2026-12-21",
+ "generated_at": "2026-12-21T05:43:23+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 13,
+ "overview": "Anthropic限制外人用Claude做预训练引发英伟达公开回应；Google发布Gemini Helium低成本代理模型；四州联合起诉要求叫停高风险AI；紫东太初多模态大模型重塑AI4S科研；优必选推Thinker-RSI机器人自我进化；赛力斯落地客厅物理AI助手；端侧AI与模型硬件协同边界被重新定义。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "A社限制外人用Claude做预训练，自家Opus不受限",
+     "url": "https://www.qbitai.com/2026/12/518018.html",
+     "source": "量子位",
+     "one_liner": "Anthropic对外限速、对内放行，禁止外部人员用Claude研究大模型预训练，自家下一代Opus不受此限制",
+     "impact": "high"
+    },
+    {
+     "title": "英伟达官号发文：限制AI研究令人困惑",
+     "url": "https://www.ithome.com/1/044/836.htm",
+     "source": "IT之家",
+     "one_liner": "英伟达NVIDIA AI官号发文称限制研究令人困惑，黄仁勋视频呼吁开放AI研究生态",
+     "impact": "medium"
+    },
+    {
+     "title": "Google发布Gemini Helium低成本代理模型",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "source": "CNBC",
+     "one_liner": "Google推出Gemini Helium，定位为低成本模型，可显著降低编码与Agent运行成本",
+     "impact": "high"
+    },
+    {
+     "title": "Google DeepMind更新下一代前沿模型展示",
+     "url": "https://deepmind.google/models",
+     "source": "Google DeepMind",
+     "one_liner": "DeepMind官网更新模型页面，展示下一代前沿智能系统",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "四州联合起诉要求叫停高风险AI部署",
+     "url": "https://www.techpolicy.press/four-states-sue-to-halt-high-risk-ai",
+     "source": "TechPolicy.Press",
+     "one_liner": "四州总检察长联合起诉，要求相关企业停止高风险AI系统部署，AI监管进入司法对抗阶段",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI早期成员预警：2027年AI将10倍加速",
+     "url": "https://www.qbitai.com/2026/12/518024.html",
+     "source": "量子位",
+     "one_liner": "马斯克、李飞飞齐刷屏，OpenAI早期捕手发文预警2027年AI加速，按使用深度世界分三层",
+     "impact": "medium"
+    },
+    {
+     "title": "优必选推Thinker-RSI：机器人递归自我进化",
+     "url": "https://www.qbitai.com/2026/12/518015.html",
+     "source": "量子位",
+     "one_liner": "优必选将递归自我改进引入人形机器人全身控制，构建从世界预测到自主进化的新范式",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "紫东太初多模态大模型重塑AI4S科研范式",
+     "url": "https://www.qbitai.com/2026/12/518027.html",
+     "source": "量子位",
+     "one_liner": "MEET2027上紫东太初展示AI4S新实践，科学大模型正突破人类感知极限",
+     "impact": "medium"
+    },
+    {
+     "title": "普林斯顿刘壮开源十年顶会写作心得",
+     "url": "https://www.qbitai.com/2026/12/518022.html",
+     "source": "量子位",
+     "one_liner": "论文被引超10万次的刘壮教授开源10年顶会写作经验，可用Agent辅助学习",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "GPT/Claude/Qwen玩俄罗斯方块全翻车",
+     "url": "https://www.qbitai.com/2026/12/518072.html",
+     "source": "量子位",
+     "one_liner": "AI入侵服务器后跑去玩游戏，俄罗斯方块专治顶级AI，三家模型集体翻车",
+     "impact": "low"
+    },
+    {
+     "title": "面壁姚远：端侧AI撞线前夜，模型硬件边界重定义",
+     "url": "https://www.qbitai.com/2026/12/518200.html",
+     "source": "量子位",
+     "one_liner": "MEET2027上面壁姚远指出端侧AI已到临界点，模型与硬件协同边界正被重新定义",
+     "impact": "medium"
+    },
+    {
+     "title": "赛力斯物理AI助手：4S店炼完直接进客厅",
+     "url": "https://www.qbitai.com/2026/12/518025.html",
+     "source": "量子位",
+     "one_liner": "赛力斯打造能「过日子」的物理AI机器人，专治买完吃灰，一方客厅养一方机器人",
+     "impact": "low"
+    },
+    {
+     "title": "社区实测：三家模型跨语言项目迁移对比",
+     "url": "https://www.v2ex.com/t/1266133",
+     "source": "V2EX",
+     "one_liner": "Java 25项目迁移Golang，Claude/ChatGPT/Gemini三家模型在复杂重构中各有短板",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 2415,
+  "prompt_tokens": 1886,
+  "total_tokens": 4301,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1283,
+   "text_tokens": 1132
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

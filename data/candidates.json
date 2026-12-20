@@ -1,17 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-  "domain": "lukasschwab.me",
-  "title": "Don't pay Claude API rates",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "domain": "paul.koeck.dev",
+  "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-20T12:28:46.604369+00:00",
+  "discovered_at": "2026-12-20T21:42:53.346956+00:00",
   "status": "rejected",
-  "llm_score": 58,
-  "llm_cat": "llm",
-  "llm_desc": "Lukas Schwab 个人博客，本条为讨论 Claude API 成本优化的文章，作者为知名数据科学家。",
-  "site_name": "lukasschwab.me"
+  "llm_score": 52,
+  "llm_cat": "trending",
+  "llm_desc": "个人开发者博客，展示 Gemini 实时聊天标题聚合的创意项目，非持续AI资讯源。",
+  "site_name": "paul.koeck.dev"
  }
 ]
