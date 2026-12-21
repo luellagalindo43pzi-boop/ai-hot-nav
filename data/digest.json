@@ -1,48 +1,41 @@
 {
  "date": "2026-12-21",
  "title": "AI热榜日报 · 2026-12-21",
- "generated_at": "2026-12-21T13:49:21+08:00",
+ "generated_at": "2026-12-21T23:37:38+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "谷歌发布Gemini Helium低成本编码模型，Anthropic宣布拦截Claude用于预训练，OpenAI融资谈判承压，美国四州联合起诉暂停高风险AI，美团上线「小美」个人智能体App。",
+ "item_count": 11,
+ "overview": "OpenAI 发布 Voyager 计划披露 GPT-Ada 芯片设计成果并推出全双工 GPT-Live-1.2 语音模型；Google 上线低成本 Gemini Helium 编码模型；Anthropic 悬赏一亿美元验证 Claude 生成的数万条生物学猜想，12 月 21 日 AI 密集发布。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "谷歌发布Gemini Helium低成本编码模型",
+     "title": "OpenAI 公布 GPT-Ada 芯片设计：90% 达标，吞吐达参考核 5 倍",
+     "url": "https://www.ithome.com/1/045/399.htm",
+     "source": "IT之家",
+     "one_liner": "OpenAI 发布 Voyager 计划，披露 GPT-Ada 芯片设计与 GPU 内核优化早期内部成果",
+     "impact": "high"
+    },
+    {
+     "title": "GPT-Live-1.2 上线：全双工视频语音，能同时听说看",
+     "url": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+     "source": "开源中国",
+     "one_liner": "摄像头常开，GPT 边看你边回答，从「边听边说」升级到「边听说看」",
+     "impact": "high"
+    },
+    {
+     "title": "Google 发布 Gemini Helium：低成本模型重塑编码成本",
      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
      "source": "CNBC",
-     "one_liner": "谷歌推出Gemini Helium，主打低成本运行AI智能体，可显著削减编码成本。",
+     "one_liner": "Google 发布低成本 Gemini Helium 模型，面向 Agent 运行场景降低编码成本",
      "impact": "high"
     },
     {
-     "title": "Anthropic宣布拦截Claude预训练新模型",
-     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-     "source": "CNBC",
-     "one_liner": "Anthropic将限制Claude被用于预训练其他大模型，引发行业对模型复用边界的讨论。",
-     "impact": "high"
-    },
-    {
-     "title": "谷歌AI内部分裂：Gemini技术负责人集体出走",
-     "url": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article",
-     "source": "InfoQ",
-     "one_liner": "布林主导算力分配会议，Gemini三位技术负责人缺席后相继离职，谷歌AI动荡。",
+     "title": "OpenAI 用 GPT-Ada 两周构建两款游戏",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "source": "OpenAI News",
+     "one_liner": "OpenAI 用 GPT-Ada 两周开发两款游戏，与电影团队改编 CRITTERZ",
      "impact": "medium"
-    },
-    {
-     "title": "美团推「小美」个人智能体App上线AI钱包",
-     "url": "https://www.ithome.com/1/044/998.htm",
-     "source": "IT之家",
-     "one_liner": "美团基于Personal Agent架构推出「小美」App，打通比价、下单、履约全流程。",
-     "impact": "medium"
-    },
-    {
-     "title": "《沙丘》导演称影片未使用AI",
-     "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-     "source": "TechCrunch",
-     "one_liner": "导演表示若AI取代人类创造力则「有问题」，《沙丘3》同步取消中国首映礼。",
-     "impact": "low"
     }
    ]
   },
@@ -50,69 +43,74 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "OpenAI融资谈判承压贷款期限遭压缩",
-     "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "OpenAI贷款机构要求将期限从5年缩至3年，融资环境趋紧。",
-     "impact": "high"
-    },
-    {
-     "title": "美国四州联合起诉要求暂停高风险AI",
-     "url": "https://www.techpolicy.press/four-states-sue-to-halt-high-risk-ai",
-     "source": "TechPolicy.Press",
-     "one_liner": "四州总检察长联名起诉，要求企业停止部署所谓「高风险AI」系统。",
-     "impact": "high"
-    },
-    {
-     "title": "Anthropic探索法律强制加密码学验证的AI护栏",
-     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-     "source": "Hacker News",
-     "one_liner": "Anthropic提出以法律强制AI护栏并用密码学验证执行，被视为其终局策略。",
+     "title": "低价长上下文模型正在吃掉批量任务市场",
+     "url": "https://www.tmtpost.com/8247605.html",
+     "source": "钛媒体",
+     "one_liner": "不再比拼最强，低价长上下文模型正在重塑企业 AI 采购逻辑",
      "impact": "medium"
     },
     {
-     "title": "印度占星App下载量超恋爱App获AI助推",
-     "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-     "source": "TechCrunch",
-     "one_liner": "印度占星类App下载量同比增超100%，AI功能成为关键增长引擎。",
+     "title": "AI 智能体 Instinct 接入 Amazon，结账仍需 Alexa",
+     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+     "source": "TechCrunch AI",
+     "one_liner": "Amazon 与 Instinct 合作 agentic commerce，但结账环节保留 Alexa",
+     "impact": "medium"
+    },
+    {
+     "title": "Anthropic 悬赏一亿美元验证 Claude 生物学猜想",
+     "url": "https://www.oschina.net/news/504432/anthropic-conjectures",
+     "source": "开源中国",
+     "one_liner": "Claude agent 提出可能生物读八字母一组编码等数万条猜想，Anthropic 悬赏验证",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "开源与工具",
+   "items": [
+    {
+     "title": "Apache Doris 4.2 发布：增强 AI 搜索与 Agent 可观测性",
+     "url": "https://www.oschina.net/news/504437",
+     "source": "开源中国",
+     "one_liner": "面向 AI 搜索、Agent 可观测性与多模态湖仓分析，拓展统一 SQL 引擎",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI 提出 perplexity 度量，为前沿 AI 设限速",
+     "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "source": "TechCrunch AI",
+     "one_liner": "Perplexity 提供度量前沿 AI 能力的方法，但研究者指出存在盲区",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "工具与实践",
+   "title": "学术前沿与观察",
    "items": [
     {
-     "title": "EY调查：58%员工称核查AI输出更费力",
-     "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-     "source": "EY",
-     "one_liner": "EY研究发现AI已渗透各处，但未被重新设计的岗位因核查AI输出反而效率下降。",
-     "impact": "medium"
+     "title": "GPT-6.3 复刻红楼梦，揭示大模型能力边界",
+     "url": "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "AI 正让越来越多人参与三维世界创造，GPT-6.3 复刻红楼梦展现边界",
+     "impact": "low"
     },
     {
-     "title": "通用大模型加速吞噬世界模型赛道",
-     "url": "https://www.tmtpost.com/8247606.html",
-     "source": "钛媒体",
-     "one_liner": "通用大模型能力外溢，世界模型独立赛道面临被整合的「产业黄昏」。",
-     "impact": "medium"
-    },
-    {
-     "title": "AI智能体使用方式或将发生范式级转变",
-     "url": "https://www.youtube.com/watch?v=nTwsphzog1I",
+     "title": "YouTube 盘点 12 月 AI 十五大高光时刻",
+     "url": "https://www.youtube.com/watch?v=YK_x7YLa9xg",
      "source": "YouTube",
-     "one_liner": "人们指挥AI智能体的方式正快速演变，或带来使用范式的重大迁移。",
+     "one_liner": "12 月被盘点为 AI 史上最大月份，汇集十五大高光时刻",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4430,
-  "prompt_tokens": 1863,
-  "total_tokens": 6293,
+  "completion_tokens": 3368,
+  "prompt_tokens": 1980,
+  "total_tokens": 5348,
   "completion_tokens_details": {
-   "reasoning_tokens": 3422,
-   "text_tokens": 1008
+   "reasoning_tokens": 2370,
+   "text_tokens": 998
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
