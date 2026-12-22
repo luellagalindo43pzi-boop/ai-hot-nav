@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-22T14:13:20.555781+00:00",
+  "crawled_at": "2026-12-22T23:14:23.233024+00:00",
   "feeds_total": 34,
-  "feeds_ok": 28,
+  "feeds_ok": 29,
   "feeds": [
     {
       "name": "量子位",
@@ -102,8 +102,8 @@
     {
       "name": "Import AI",
       "url": "https://importai.substack.com/feed",
-      "status": "HTTP 403",
-      "items": 0
+      "status": "ok (20)",
+      "items": 20
     },
     {
       "name": "TLDR AI",
@@ -138,8 +138,8 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1487)",
-      "items": 1487
+      "status": "ok (1490)",
+      "items": 1490
     },
     {
       "name": "Hugging Face Blog",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 3
+  "candidates": 1
 }
