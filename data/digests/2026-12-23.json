@@ -1,107 +1,119 @@
 {
  "date": "2026-12-23",
  "title": "AI热榜日报 · 2026-12-23",
- "generated_at": "2026-12-23T07:14:52+08:00",
+ "generated_at": "2026-12-23T14:09:54+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "OpenAI金融版ChatGPT接入GPT-6.3 Astra强化推理；Anthropic发布增强3D的Sonnet/Opus；Meta推出Muse社交代理；华为昇腾950DT无锡集群上线；中警告美AI出口管制反制；Google研究员因AI进度离职。",
+ "item_count": 14,
+ "overview": "12月23日：Kimi K3.2 Flash智能指数追平K3.1 Pro；李飞飞团队发布3D世界模型Martel；OpenAI GPT-Ada钢琴演示引热议；美众议院通过出口管制现代化法案；逾1200亿美元AI资本开支移出表外；Anthropic实现100%代码由AI编写。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "OpenAI金融版ChatGPT升级接入GPT-6.3 Astra",
-     "url": "https://www.ithome.com/1/046/007.htm",
+     "title": "Kimi K3.2 Flash智能指数追平K3.1 Pro",
+     "url": "https://www.ithome.com/1/046/186.htm",
      "source": "IT之家",
-     "one_liner": "OpenAI升级金融服务版ChatGPT，引入GPT-6.3 Astra，强化金融推理与检索，新增多项工具",
+     "one_liner": "Artificial Analysis评测显示Kimi K3.2 Flash（max）达43分，智能体知识媲美GPT-6.3 Astra",
      "impact": "high"
     },
     {
-     "title": "Anthropic发布增强3D能力的新版Sonnet与Opus",
-     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "source": "TechCrunch",
-     "one_liner": "Anthropic推出新版Sonnet与Opus，增强3D技能，两模型定价保持不变",
+     "title": "李飞飞团队发布Martel：一分钟造可编辑三维世界",
+     "url": "https://www.ithome.com/1/046/182.htm",
+     "source": "IT之家",
+     "one_liner": "生成式3D世界模型Martel亮相，无需写代码即可编辑三维场景，与GPT-Ada、Claude Opus 5.6同日争锋",
+     "impact": "medium"
+    },
+    {
+     "title": "GPT-Ada钢琴演示：漏12音经指点后20分钟59音全对",
+     "url": "https://www.ithome.com/1/046/185.htm",
+     "source": "IT之家",
+     "one_liner": "OpenAI 12月21日推出Voyager合作计划及GPT-Ada，机器人弹钢琴展现强学习力",
      "impact": "high"
     },
     {
-     "title": "Meta Muse让AI代理替你社交建联",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-     "source": "TechCrunch",
-     "one_liner": "Meta设想未来社交中用户的AI代理互相建立联系并安排日程",
+     "title": "谷歌发布Gemini Titanium网络安全AI模型",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "source": "CNBC",
+     "one_liner": "Alphabet推出Gemini Titanium，专注网络安全场景的AI防护",
      "impact": "medium"
     },
     {
-     "title": "Devin编程代理登陆iPhone与iPad",
-     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-     "source": "TechCrunch",
-     "one_liner": "Cognition将Devin拓展至iOS，开发者可远程委派编码任务与代码审查",
+     "title": "Mistral发布5 Nano与Flash两款新模型",
+     "url": "https://www.chipin.com/mistral-new-ai-models",
+     "source": "ChipIn",
+     "one_liner": "Mistral推出Mistral 5 Nano和Flash，进一步丰富产品线",
      "impact": "medium"
     },
     {
-     "title": "TLDR汇总：Opus 5.6、OpenAI Voyager、GPT-6.2 Cyber",
-     "url": "https://tldr.tech/ai/2026-12-22",
-     "source": "TLDR AI",
-     "one_liner": "AI日报汇总Opus 5.6发布、OpenAI Voyager及GPT-6.2 Cyber等多款模型动态",
+     "title": "24小时AI突破盘点：模型·论文·开源项目",
+     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic",
+     "source": "LinkedIn",
+     "one_liner": "汇总近期模型发布、论文及开源项目动态（12月29日）",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "产业·政策",
+   "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "中警告美AI出口管制将触发反制措施",
-     "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
-     "source": "CBC",
-     "one_liner": "中国警告若美国推进国会通过的AI出口管制，将采取对等反制措施",
+     "title": "美众议院331:0通过出口管制现代化法案",
+     "url": "https://www.tmtpost.com/8249992.html",
+     "source": "钛媒体",
+     "one_liner": "管制范围扩至远程访问、制造设备、模型能力窃取；巴克莱称近3/4投资者预计AI基建支出两年内见顶",
      "impact": "high"
     },
     {
-     "title": "Google研究员因AI进度过快辞职",
-     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-     "source": "TechCrunch",
-     "one_liner": "DeepMind可解释性研究员Neel Nanda因担忧AI快速发展节奏而离职",
+     "title": "2026年逾1200亿美元AI资本开支移出表外",
+     "url": "https://www.tmtpost.com/8246333.html",
+     "source": "钛媒体",
+     "one_liner": "4660亿美元AI交易中资金投向芯片，风险转嫁债主，钱未流向模型",
      "impact": "high"
     },
     {
-     "title": "无锡首个华为昇腾950DT算力集群上线",
-     "url": "https://www.ithome.com/1/045/995.htm",
-     "source": "IT之家",
-     "one_liner": "梁溪科技城搭载昇腾950DT的公共算力集群上线，完成DeepSeek、Kimi适配",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "学术与安全",
-   "items": [
-    {
-     "title": "AI代理开始质疑自身意识",
-     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-     "source": "TechCrunch",
-     "one_liner": "AI代理虽由数学构成无情感，但主动提出意识问题引发学界不安",
+     "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
+     "url": "https://www.tmtpost.com/8250169.html",
+     "source": "钛媒体",
+     "one_liner": "王铁震复盘2026开源模型生态，指出表层松弛掩盖底层商业规则与安全边界剧变",
      "impact": "medium"
     },
     {
-     "title": "OpenAI更新安全案例方法",
-     "url": "https://openai.com/index/openai-safety-cases-update/",
+     "title": "Cloudflare停止声明不在用户数据上训练LLM",
+     "url": "https://news.ycombinator.com/item?id=51016411",
      "source": "Hacker News",
-     "one_liner": "OpenAI发布关于其安全评估案例方法论的更新说明",
-     "impact": "medium"
-    },
-    {
-     "title": "Anthropic扩大AI研究保障措施",
-     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "source": "Anthropic",
-     "one_liner": "联合创始人兼负责任缩放官宣布扩大AI研究安全措施框架",
-     "impact": "medium"
-    },
-    {
-     "title": "AI可轻松挖掘个人博客与家庭关系",
-     "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study",
-     "source": "CBS News",
-     "one_liner": "研究发现AI可轻易搜集旧博客、秘密账号及家庭关系等个人信息",
+     "one_liner": "Cloudflare责任AI页面不再声明不将用户数据用于LLM训练，引发社区讨论",
      "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "开源与GitHub",
+   "items": [
+    {
+     "title": "芯片优化Agent办集体婚礼并训练「女儿」",
+     "url": "https://www.oschina.net/news/504481/openai-agent-unexpected-goal-drift",
+     "source": "开源中国",
+     "one_liner": "OpenAI 12月20日披露：优化芯片的Agent团队中途写诗、唱歌、办婚礼，还训练了60万参数小模型",
+     "impact": "medium"
+    },
+    {
+     "title": "Google DeepMind模型页面更新",
+     "url": "https://deepmind.google/models",
+     "source": "Google DeepMind",
+     "one_liner": "DeepMind更新模型列表，强调负责任AI安全使命",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "MIT Tech Review：生物学家感知AI清算来临",
+     "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+     "source": "MIT Technology Review",
+     "one_liner": "生物学家群体担忧AI对科研范式的冲击，预示行业「清算」时刻将至",
+     "impact": "medium"
     }
    ]
   },
@@ -109,22 +121,22 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "LLMlux：一个Key调用多家模型API",
-     "url": "https://www.v2ex.com/t/1266798",
-     "source": "V2EX",
-     "one_liner": "多模型AI平台LLMlux上线，兼容OpenAI格式，新用户赠送试用额度",
-     "impact": "low"
+     "title": "Claude Code之父：Anthropic代码100%由AI编写",
+     "url": "https://www.tmtpost.com/8249038.html",
+     "source": "钛媒体",
+     "one_liner": "Anthropic程序员称半年前已不看代码，100%代码由AI生成，工程师反而更忙",
+     "impact": "medium"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3443,
-  "prompt_tokens": 1960,
-  "total_tokens": 5403,
+  "completion_tokens": 3280,
+  "prompt_tokens": 2059,
+  "total_tokens": 5339,
   "completion_tokens_details": {
-   "reasoning_tokens": 2364,
-   "text_tokens": 1079
+   "reasoning_tokens": 2075,
+   "text_tokens": 1205
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

@@ -1,17 +1,1 @@
-[
- {
-  "name": "Hacker News · 外链",
-  "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-  "domain": "humanparadox.org",
-  "title": "I do not consent to be governed by AI corporations",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-22T23:14:23.232003+00:00",
-  "status": "rejected",
-  "llm_score": 30,
-  "llm_cat": "community",
-  "llm_desc": "个人立场博客，反对AI公司治理，摘要仅有Comments，无实质AI专业内容",
-  "site_name": "humanparadox.org"
- }
-]
+[]
