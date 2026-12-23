@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+  "domain": "endorlabs.com",
+  "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-23T13:56:57.484791+00:00",
+  "status": "rejected",
+  "llm_score": 58,
+  "llm_cat": "research",
+  "llm_desc": "安全研究团队披露 PewDiePie 旗下 Odysseus AI 工作区的两处漏洞，属 AI 安全交叉领域研究",
+  "site_name": "Endor Labs"
+ }
+]

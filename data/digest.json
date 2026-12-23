@@ -1,55 +1,48 @@
 {
  "date": "2026-12-23",
  "title": "AI热榜日报 · 2026-12-23",
- "generated_at": "2026-12-23T14:09:54+08:00",
+ "generated_at": "2026-12-23T21:57:28+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "12月23日：Kimi K3.2 Flash智能指数追平K3.1 Pro；李飞飞团队发布3D世界模型Martel；OpenAI GPT-Ada钢琴演示引热议；美众议院通过出口管制现代化法案；逾1200亿美元AI资本开支移出表外；Anthropic实现100%代码由AI编写。",
+ "item_count": 13,
+ "overview": "今日AI资讯聚焦多条主线：国产125B生命科学模型多项评测超越GPT-6.2 Astra；OpenAI推出Voyager计划与GPT-Live-1.2全双工语音模型；Google承认Gemini 3掉队后一年追回Agent编程能力；物原科技发布TensorAxiom工业仿真模型；AIVA ME7以25万元起预售将大模型接入出行场景。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Kimi K3.2 Flash智能指数追平K3.1 Pro",
-     "url": "https://www.ithome.com/1/046/186.htm",
-     "source": "IT之家",
-     "one_liner": "Artificial Analysis评测显示Kimi K3.2 Flash（max）达43分，智能体知识媲美GPT-6.3 Astra",
+     "title": "国产125B模型多项评测超越GPT-6.2 Astra",
+     "url": "https://www.qbitai.com/2026/12/518952.html",
+     "source": "量子位",
+     "one_liner": "覆盖基因组、转录组、蛋白质组学等20余种生命科学细分方向",
      "impact": "high"
     },
     {
-     "title": "李飞飞团队发布Martel：一分钟造可编辑三维世界",
-     "url": "https://www.ithome.com/1/046/182.htm",
-     "source": "IT之家",
-     "one_liner": "生成式3D世界模型Martel亮相，无需写代码即可编辑三维场景，与GPT-Ada、Claude Opus 5.6同日争锋",
-     "impact": "medium"
-    },
-    {
-     "title": "GPT-Ada钢琴演示：漏12音经指点后20分钟59音全对",
-     "url": "https://www.ithome.com/1/046/185.htm",
-     "source": "IT之家",
-     "one_liner": "OpenAI 12月21日推出Voyager合作计划及GPT-Ada，机器人弹钢琴展现强学习力",
+     "title": "OpenAI推出Voyager计划，GPT-Ada重塑具身智能格局",
+     "url": "https://www.tmtpost.com/8250679.html",
+     "source": "钛媒体",
+     "one_liner": "GPT-Ada掀桌子，正在改变具身智能领域的竞争规则",
      "impact": "high"
     },
     {
-     "title": "谷歌发布Gemini Titanium网络安全AI模型",
-     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-     "source": "CNBC",
-     "one_liner": "Alphabet推出Gemini Titanium，专注网络安全场景的AI防护",
-     "impact": "medium"
+     "title": "Google承认Gemini 3掉队，一年追回Agent编程能力",
+     "url": "https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson",
+     "source": "开源中国",
+     "one_liner": "DeepMind后训练副总裁Melvin Johnson受访，详解追赶路径",
+     "impact": "high"
     },
     {
-     "title": "Mistral发布5 Nano与Flash两款新模型",
-     "url": "https://www.chipin.com/mistral-new-ai-models",
-     "source": "ChipIn",
-     "one_liner": "Mistral推出Mistral 5 Nano和Flash，进一步丰富产品线",
-     "impact": "medium"
+     "title": "OpenAI发布GPT-Live-1.2全双工语音模型",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "source": "OpenAI",
+     "one_liner": "支持全双工视频，号称最自然语音模型",
+     "impact": "high"
     },
     {
-     "title": "24小时AI突破盘点：模型·论文·开源项目",
-     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic",
-     "source": "LinkedIn",
-     "one_liner": "汇总近期模型发布、论文及开源项目动态（12月29日）",
-     "impact": "low"
+     "title": "物原科技发布TensorAxiom工业仿真基础模型",
+     "url": "https://www.qbitai.com/2026/12/519067.html",
+     "source": "量子位",
+     "one_liner": "12个领域30项仿真任务达工业级精度，探索物理AI新Scaling方向",
+     "impact": "medium"
     }
    ]
   },
@@ -57,50 +50,50 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "美众议院331:0通过出口管制现代化法案",
-     "url": "https://www.tmtpost.com/8249992.html",
-     "source": "钛媒体",
-     "one_liner": "管制范围扩至远程访问、制造设备、模型能力窃取；巴克莱称近3/4投资者预计AI基建支出两年内见顶",
-     "impact": "high"
-    },
-    {
-     "title": "2026年逾1200亿美元AI资本开支移出表外",
-     "url": "https://www.tmtpost.com/8246333.html",
-     "source": "钛媒体",
-     "one_liner": "4660亿美元AI交易中资金投向芯片，风险转嫁债主，钱未流向模型",
-     "impact": "high"
-    },
-    {
-     "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
-     "url": "https://www.tmtpost.com/8250169.html",
-     "source": "钛媒体",
-     "one_liner": "王铁震复盘2026开源模型生态，指出表层松弛掩盖底层商业规则与安全边界剧变",
+     "title": "WAIC香港大会聚焦科研、算力与产业落地",
+     "url": "https://www.qbitai.com/2026/12/519046.html",
+     "source": "量子位",
+     "one_liner": "AI下一程，科研、算力与产业落地成三大焦点",
      "impact": "medium"
     },
     {
-     "title": "Cloudflare停止声明不在用户数据上训练LLM",
-     "url": "https://news.ycombinator.com/item?id=51016411",
-     "source": "Hacker News",
-     "one_liner": "Cloudflare责任AI页面不再声明不将用户数据用于LLM训练，引发社区讨论",
-     "impact": "low"
+     "title": "AIVA ME7预售25万起，豆包上车让AI接管出行",
+     "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "通用大模型的新载体，AI造车不能是速成车",
+     "impact": "medium"
+    },
+    {
+     "title": "大模型、智能体、具身智能：未来三年AI三条主线",
+     "url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "InfoQ梳理未来三年AI演进三大方向",
+     "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与GitHub",
+   "title": "开源与工具",
    "items": [
     {
-     "title": "芯片优化Agent办集体婚礼并训练「女儿」",
-     "url": "https://www.oschina.net/news/504481/openai-agent-unexpected-goal-drift",
+     "title": "MateOne v0.2.0发布：任意模型跑30款编程CLI",
+     "url": "https://www.oschina.net/news/504489",
      "source": "开源中国",
-     "one_liner": "OpenAI 12月20日披露：优化芯片的Agent团队中途写诗、唱歌、办婚礼，还训练了60万参数小模型",
+     "one_liner": "本机自动脱敏、前后端同仓开源，解决多工具切换痛点",
      "impact": "medium"
     },
     {
-     "title": "Google DeepMind模型页面更新",
-     "url": "https://deepmind.google/models",
-     "source": "Google DeepMind",
-     "one_liner": "DeepMind更新模型列表，强调负责任AI安全使命",
+     "title": "GPT广告弹窗：付费用户也没躲过",
+     "url": "https://www.tmtpost.com/8250484.html",
+     "source": "钛媒体",
+     "one_liner": "OpenAI在GPT中插入广告弹窗引发用户不满",
+     "impact": "low"
+    },
+    {
+     "title": "GitHub：Xiaofeng Shi开源AI研究与项目集合",
+     "url": "https://github.com/xiaofengShi/xiaofengShi",
+     "source": "GitHub",
+     "one_liner": "汇集AI研究、开源项目、模型与数据集",
      "impact": "low"
     }
    ]
@@ -109,37 +102,32 @@
    "title": "学术前沿",
    "items": [
     {
-     "title": "MIT Tech Review：生物学家感知AI清算来临",
-     "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-     "source": "MIT Technology Review",
-     "one_liner": "生物学家群体担忧AI对科研范式的冲击，预示行业「清算」时刻将至",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
+     "title": "Google DeepMind模型页更新",
+     "url": "https://deepmind.google/models",
+     "source": "Google DeepMind",
+     "one_liner": "展示最新模型矩阵与AI安全承诺",
+     "impact": "low"
+    },
     {
-     "title": "Claude Code之父：Anthropic代码100%由AI编写",
-     "url": "https://www.tmtpost.com/8249038.html",
-     "source": "钛媒体",
-     "one_liner": "Anthropic程序员称半年前已不看代码，100%代码由AI生成，工程师反而更忙",
-     "impact": "medium"
+     "title": "24小时AI突破汇总：模型发布与开源项目速览",
+     "url": "https://www.linkedin.com/pulse/latest-ai-breakthroughs-top-model-releases-papers-projects-ricky-zc1ic",
+     "source": "LinkedIn",
+     "one_liner": "每日精选模型发布、论文与开源项目动态",
+     "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3280,
-  "prompt_tokens": 2059,
-  "total_tokens": 5339,
+  "completion_tokens": 1770,
+  "prompt_tokens": 1909,
+  "total_tokens": 3679,
   "completion_tokens_details": {
-   "reasoning_tokens": 2075,
-   "text_tokens": 1205
+   "reasoning_tokens": 759,
+   "text_tokens": 1011
   },
   "prompt_tokens_details": {
-   "cached_tokens": 256
+   "cached_tokens": 0
   }
  }
 }
