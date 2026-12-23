@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-23T13:56:57.485909+00:00",
+  "crawled_at": "2026-12-23T23:06:11.696646+00:00",
   "feeds_total": 34,
   "feeds_ok": 28,
   "feeds": [
@@ -138,8 +138,8 @@
     {
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
-      "status": "ok (1490)",
-      "items": 1490
+      "status": "ok (1491)",
+      "items": 1491
     },
     {
       "name": "Hugging Face Blog",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 1
+  "candidates": 2
 }

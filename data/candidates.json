@@ -1,17 +1,32 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-  "domain": "endorlabs.com",
-  "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "domain": "e2b.dev",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "summary": "Comments",
+  "score": 21.42,
+  "region": "global",
+  "discovered_at": "2026-12-23T23:06:11.695103+00:00",
+  "status": "rejected",
+  "llm_score": 75,
+  "llm_cat": "llm",
+  "llm_desc": "AI Agent 沙箱基础设施平台，发布 Firecracker 与 GVisor 等隔离技术的深度对比，专业度高",
+  "site_name": "e2b.dev"
+ },
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "domain": "adriankrebs.ch",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-23T13:56:57.484791+00:00",
+  "discovered_at": "2026-12-23T23:06:11.695238+00:00",
   "status": "rejected",
-  "llm_score": 58,
-  "llm_cat": "research",
-  "llm_desc": "安全研究团队披露 PewDiePie 旗下 Odysseus AI 工作区的两处漏洞，属 AI 安全交叉领域研究",
-  "site_name": "Endor Labs"
+  "llm_score": 56,
+  "llm_cat": "trending",
+  "llm_desc": "独立开发者 Show HN 项目，追踪 Hacker News 上 AI 实验室与模型的舆论情感，小众但有参考性",
+  "site_name": "adriankrebs.ch"
  }
 ]
