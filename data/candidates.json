@@ -1,32 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://devin.ai/blog/neon-vs-opus",
-  "domain": "devin.ai",
-  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "domain": "vectorwire.ai",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "summary": "Comments",
-  "score": 17.01,
+  "score": 21.42,
   "region": "global",
-  "discovered_at": "2026-12-24T06:16:01.246374+00:00",
+  "discovered_at": "2026-12-24T14:06:04.337174+00:00",
   "status": "rejected",
-  "llm_score": 78,
-  "llm_cat": "benchmark",
-  "llm_desc": "Cognition官方博客，发布Neon与Opus等模型的实测对比，侧重基准测试之外的实用洞察。",
-  "site_name": "Devin (devin.ai)"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-  "domain": "adriankrebs.ch",
-  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-24T06:16:01.246407+00:00",
-  "status": "rejected",
-  "llm_score": 52,
-  "llm_cat": "community",
-  "llm_desc": "个人项目，追踪Hacker News上对各大AI实验室及其模型的舆论情绪，属一次性Show HN投稿。",
-  "site_name": "Adrian Krebs (adriankrebs.ch)"
+  "llm_score": 25,
+  "llm_cat": "daily",
+  "llm_desc": "摘要仅为\"Comments\"，无实质内容，疑似低质采集/评论聚合站",
+  "site_name": "vectorwire.ai"
  }
 ]

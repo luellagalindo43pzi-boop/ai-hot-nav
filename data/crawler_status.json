@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-24T06:16:01.248023+00:00",
+  "crawled_at": "2026-12-24T14:06:04.338844+00:00",
   "feeds_total": 34,
   "feeds_ok": 28,
   "feeds": [
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (19)",
-      "items": 19
+      "status": "ok (20)",
+      "items": 20
     },
     {
       "name": "爱范儿",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 2
+  "candidates": 1
 }

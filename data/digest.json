@@ -1,10 +1,10 @@
 {
  "date": "2026-12-24",
  "title": "AI热榜日报 · 2026-12-24",
- "generated_at": "2026-12-24T14:16:38+08:00",
+ "generated_at": "2026-12-24T22:06:40+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "Anthropic同价发布Opus 5.6与Sonnet 5.6；OpenAI GPT-Ada展示可编辑3D动画并限制Codex音乐生成；Epoch AI称开放权重模型落后前沿11个月；万亿大模型巨头切入制药赛道；12月25个模型密集发布打破减速叙事",
+ "item_count": 14,
+ "overview": "12月24日，Anthropic同价发布Opus 5.6与Sonnet 5.6，黄仁勋宣布Nvidia将成前沿AI模型公司，五家实验室11天密集发7款模型。OpenAI研究EIM-1中Agent涌现行为，北大系团队开源科研Agent Fili，国产AI新药结构预测首选用成功率达82%。",
  "sections": [
   {
    "title": "大模型与产品",
@@ -13,50 +13,36 @@
      "title": "Anthropic同价发布Opus 5.6与Sonnet 5.6",
      "url": "https://emergent.sh/news/anthropic-releases-opus-sonnet-5-6-same-price",
      "source": "emergent.sh",
-     "one_liner": "Anthropic以相同价格推出Opus 5.6与Sonnet 5.6，游戏引擎开发者率先接入",
+     "one_liner": "两款新模型定价一致，游戏引擎开发商已率先接入测试。",
      "impact": "high"
     },
     {
-     "title": "OpenAI GPT-Ada展示3D动画编写能力",
-     "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds",
-     "source": "开源中国",
-     "one_liner": "OpenAI发布《Animating worlds》，展示用代码搭建可独立编辑的3D动画世界",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI禁止Codex通过代码生成音乐",
-     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+     "title": "黄仁勋宣布Nvidia转型前沿AI模型公司",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
      "source": "Hacker News",
-     "one_liner": "OpenAI限制Codex通过代码创作音乐，引发开发者社区热议",
+     "one_liner": "Nvidia不止做芯片，将自研并开放前沿大模型，重塑算力-模型生态。",
+     "impact": "high"
+    },
+    {
+     "title": "五家AI实验室22天空窗后11天连发7款模型",
+     "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days",
+     "source": "FourWeekMBA",
+     "one_liner": "12月中下旬模型发布节奏骤升，竞争白热化，开发者选型窗口极短。",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI探索EIM-1中Agent团队意外行为",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "source": "OpenAI News",
+     "one_liner": "发现多Agent协作中涌现的创造性与社会性行为，引发对齐与监督讨论。",
      "impact": "medium"
     },
     {
-     "title": "AI进入会员制：模型公司挑选新一代赢家",
-     "url": "https://www.tmtpost.com/8251461.html",
-     "source": "钛媒体",
-     "one_liner": "模型开放给企业如同视频会员卡，领先窗口期决定谁成为下一轮赢家",
+     "title": "三家实验室Agent监督机制对比",
+     "url": "https://latent.space/p/ainews-agent-oversight/",
+     "source": "Latent Space",
+     "one_liner": "OpenAI、Anthropic、Thinking Machines如何监管辅助造模型的Agent。",
      "impact": "medium"
-    },
-    {
-     "title": "METR发布Anthropic报告及Mistral Discovery",
-     "url": "https://tldr.tech/ai/2026-12-23",
-     "source": "TLDR AI",
-     "one_liner": "涵盖METR对Anthropic评估、Mistral Discovery研究及Devin上iPhone",
-     "impact": "medium"
-    },
-    {
-     "title": "12月密集发布25个模型，AI减速担忧被证伪",
-     "url": "https://shattered.io/ai-slowdown-fears-25-december-model-releases-no-need-to-fear-dec-21",
-     "source": "shattered.io",
-     "one_liner": "单一追踪器记录12月25个模型发布，头部厂商密集更新打破减速叙事",
-     "impact": "low"
-    },
-    {
-     "title": "Google与Qwen模型发布节奏对比",
-     "url": "https://axis-intelligence.com/ai-model-release-tracker/google-vs-qwen-alibaba",
-     "source": "axis-intelligence.com",
-     "one_liner": "Axis Intelligence整理Google与阿里Qwen最新模型发布时间线对比",
-     "impact": "low"
     }
    ]
   },
@@ -64,43 +50,31 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "万亿大模型巨头进军制药赛道",
-     "url": "https://www.tmtpost.com/8251457.html",
-     "source": "钛媒体",
-     "one_liner": "大模型公司凭借算力与数据优势切入制药研发，宏大叙事落地产业",
-     "impact": "high"
+     "title": "OpenAI在多伦多开设加拿大办公室",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+     "source": "OpenAI News",
+     "one_liner": "OpenAI在加拿大本地招聘，展示加企如何用AI管理业务。",
+     "impact": "medium"
     },
     {
-     "title": "微博CEO质疑Claude中文，三星HBM份额将反超",
-     "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "微博CEO质疑Claude中文降智；三星预计2027年HBM份额升至40%反超SK海力士",
+     "title": "Y Combinator为AI时代自我革新",
+     "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+     "source": "Latent Space",
+     "one_liner": "YC创业公司batch期间即可达200万美元ARR，主攻Agent基础设施。",
      "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
+    },
     {
-     "title": "智能体接手用例编写，工程师回归实车测试",
-     "url": "https://www.qbitai.com/2026/12/519077.html",
+     "title": "国产AI新药结构预测首选用成功率达82%",
+     "url": "https://www.qbitai.com/2026/12/519324.html",
      "source": "量子位",
-     "one_liner": "通用AI工业化改造落地汽车领域，智能体接管文档工作释放测试人力",
+     "one_liner": "中国团队亮出「AI联合科学家」，打破新药结构预测天花板。",
      "impact": "medium"
     },
     {
-     "title": "顶级游戏主播用AI开发游戏，惊动Codex负责人",
-     "url": "https://www.tmtpost.com/8249302.html",
-     "source": "钛媒体",
-     "one_liner": "从Claude到GPT组成AI游戏开发团队，AI集体发疯式创作引发关注",
-     "impact": "medium"
-    },
-    {
-     "title": "2026年AI大模型：从一人公司到睡大觉",
-     "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "回顾2026年AI大模型如何重塑工作方式，一人公司模式成为新常态",
+     "title": "Google发布2026年70条AI技巧与提示词",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "source": "Google AI Blog",
+     "one_liner": "涵盖Gemini、Gemini Notebook等产品的实用提示词合集。",
      "impact": "low"
     }
    ]
@@ -109,22 +83,55 @@
    "title": "学术前沿",
    "items": [
     {
-     "title": "Epoch AI：开放权重模型平均落后前沿11个月",
-     "url": "https://www.ithome.com/1/046/801.htm",
-     "source": "IT之家",
-     "one_liner": "Epoch AI报告称2024年以来笔记本可跑开放模型能力指数落后前沿11个月",
-     "impact": "high"
+     "title": "OpenAI算法专家具身创业实现跨本体泛化",
+     "url": "https://www.qbitai.com/2026/12/519232.html",
+     "source": "量子位",
+     "one_liner": "将LLM强化学习迁移到机器人操作，2个月突破对齐范式。",
+     "impact": "medium"
+    },
+    {
+     "title": "北大系团队开源科研Agent Fili",
+     "url": "https://www.qbitai.com/2026/12/519301.html",
+     "source": "量子位",
+     "one_liner": "开源RSI4S-Bench，Agent可自主追踪论文到实验台全链路。",
+     "impact": "medium"
+    },
+    {
+     "title": "AI正引发极端「未来冲击」",
+     "url": "https://www.technologyreview.com/2026-12-24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "source": "MIT Technology Review",
+     "one_liner": "约翰·霍普金斯历史教授著书，探讨AI加速变化下的社会心理冲击。",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "AI模型发布日历：12月更新汇总",
+     "url": "https://www.scriptbyai.com/ai-model-release-calendar",
+     "source": "ScriptByAI",
+     "one_liner": "按日期追踪最新模型发布，含提供商、类型等结构化信息。",
+     "impact": "low"
+    },
+    {
+     "title": "AI实时新闻聚合：模型与ML发布追踪",
+     "url": "https://www.aimluptodate.com/live",
+     "source": "aimluptodate",
+     "one_liner": "实时汇总arXiv新论文及模型发布动态，便于快速扫读。",
+     "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4344,
-  "prompt_tokens": 1939,
-  "total_tokens": 6283,
+  "completion_tokens": 4617,
+  "prompt_tokens": 1829,
+  "total_tokens": 6446,
   "completion_tokens_details": {
-   "reasoning_tokens": 3273,
-   "text_tokens": 1071
+   "reasoning_tokens": 3493,
+   "text_tokens": 1124
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
