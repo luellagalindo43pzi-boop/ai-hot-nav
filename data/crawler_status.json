@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-24T14:06:04.338844+00:00",
+  "crawled_at": "2026-12-24T23:01:02.587421+00:00",
   "feeds_total": 34,
   "feeds_ok": 28,
   "feeds": [
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 1
+  "candidates": 2
 }
