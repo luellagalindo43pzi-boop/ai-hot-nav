@@ -1,55 +1,62 @@
 {
  "date": "2026-12-24",
  "title": "AI热榜日报 · 2026-12-24",
- "generated_at": "2026-12-24T07:06:49+08:00",
+ "generated_at": "2026-12-24T14:16:38+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "百度百舸发布具身AI基础设施助物理AI规模化落地；Anthropic Opus 5.6被曝拒答科研遭数学家集体吐槽；月之暗面Flash对齐DeepSeek V4.1定价；OpenAI ChatGPT明年停支持Intel Mac；百度Agent连中央国企大标",
+ "item_count": 13,
+ "overview": "Anthropic同价发布Opus 5.6与Sonnet 5.6；OpenAI GPT-Ada展示可编辑3D动画并限制Codex音乐生成；Epoch AI称开放权重模型落后前沿11个月；万亿大模型巨头切入制药赛道；12月25个模型密集发布打破减速叙事",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Anthropic内部由数万AI Agent运营，人类追赶中",
-     "url": "https://techcrunch.com/2026-12-23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-     "source": "TechCrunch AI",
-     "one_liner": "Anthropic作为首家上市AI公司，内部由数万Agent驱动运营，人类员工需追赶节奏",
-     "impact": "high"
-    },
-    {
-     "title": "Claude Opus 5.6被曝大范围拒答科研遭数学家吐槽",
-     "url": "https://www.ithome.com/1/046/602.htm",
-     "source": "IT之家",
-     "one_liner": "The Verge报道Anthropic新模型Opus 5.6在科研场景大面积拒答，数学家群体不满",
-     "impact": "high"
-    },
-    {
-     "title": "月之暗面发布Flash模型，价格对齐DeepSeek V4.1",
-     "url": "https://www.tmtpost.com/8249698.html",
-     "source": "钛媒体",
-     "one_liner": "杨植麟与梁文锋竞速，月之暗面首款Flash模型直接对标DeepSeek定价",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI被指连Daybreak模式也在削弱模型能力",
-     "url": "https://news.ycombinator.com/item?id=51027707",
-     "source": "Hacker News",
-     "one_liner": "社区讨论OpenAI近期对模型进行nerf，连Daybreak模式输出质量也下降",
-     "impact": "medium"
-    },
-    {
      "title": "Anthropic同价发布Opus 5.6与Sonnet 5.6",
      "url": "https://emergent.sh/news/anthropic-releases-opus-sonnet-5-6-same-price",
      "source": "emergent.sh",
-     "one_liner": "Anthropic将Opus与Sonnet 5.6定价拉齐，游戏引擎开发者等关注新能力",
+     "one_liner": "Anthropic以相同价格推出Opus 5.6与Sonnet 5.6，游戏引擎开发者率先接入",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI GPT-Ada展示3D动画编写能力",
+     "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds",
+     "source": "开源中国",
+     "one_liner": "OpenAI发布《Animating worlds》，展示用代码搭建可独立编辑的3D动画世界",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI禁止Codex通过代码生成音乐",
+     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+     "source": "Hacker News",
+     "one_liner": "OpenAI限制Codex通过代码创作音乐，引发开发者社区热议",
      "impact": "medium"
     },
     {
-     "title": "ChatGPT及Codex工具明年1月起停止支持Intel Mac",
-     "url": "https://www.ithome.com/1/046/611.htm",
-     "source": "IT之家",
-     "one_liner": "OpenAI宣布2027年1月15日起ChatGPT及多款Codex工具不再兼容Intel芯片Mac",
+     "title": "AI进入会员制：模型公司挑选新一代赢家",
+     "url": "https://www.tmtpost.com/8251461.html",
+     "source": "钛媒体",
+     "one_liner": "模型开放给企业如同视频会员卡，领先窗口期决定谁成为下一轮赢家",
      "impact": "medium"
+    },
+    {
+     "title": "METR发布Anthropic报告及Mistral Discovery",
+     "url": "https://tldr.tech/ai/2026-12-23",
+     "source": "TLDR AI",
+     "one_liner": "涵盖METR对Anthropic评估、Mistral Discovery研究及Devin上iPhone",
+     "impact": "medium"
+    },
+    {
+     "title": "12月密集发布25个模型，AI减速担忧被证伪",
+     "url": "https://shattered.io/ai-slowdown-fears-25-december-model-releases-no-need-to-fear-dec-21",
+     "source": "shattered.io",
+     "one_liner": "单一追踪器记录12月25个模型发布，头部厂商密集更新打破减速叙事",
+     "impact": "low"
+    },
+    {
+     "title": "Google与Qwen模型发布节奏对比",
+     "url": "https://axis-intelligence.com/ai-model-release-tracker/google-vs-qwen-alibaba",
+     "source": "axis-intelligence.com",
+     "one_liner": "Axis Intelligence整理Google与阿里Qwen最新模型发布时间线对比",
+     "impact": "low"
     }
    ]
   },
@@ -57,17 +64,17 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "百度百舸打造具身AI基础设施，加速物理AI落地",
-     "url": "https://www.qbitai.com/2026/12/519073.html",
-     "source": "量子位",
-     "one_liner": "百度百舸从数据基座到统一训练链路，让具身模型更快跑起来",
-     "impact": "medium"
+     "title": "万亿大模型巨头进军制药赛道",
+     "url": "https://www.tmtpost.com/8251457.html",
+     "source": "钛媒体",
+     "one_liner": "大模型公司凭借算力与数据优势切入制药研发，宏大叙事落地产业",
+     "impact": "high"
     },
     {
-     "title": "百度Agent连中央国企大标，不卖工具卖经营效益",
-     "url": "https://www.tmtpost.com/8250658.html",
-     "source": "钛媒体",
-     "one_liner": "百度搭子以经营效益为核心逻辑拿下多个央国企项目，Agent升级为业务引擎",
+     "title": "微博CEO质疑Claude中文，三星HBM份额将反超",
+     "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "微博CEO质疑Claude中文降智；三星预计2027年HBM份额升至40%反超SK海力士",
      "impact": "medium"
     }
    ]
@@ -76,24 +83,24 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "OpenAI推出Persistent/Skydive/Dots三种交互模式",
-     "url": "https://latent.space/p/openai-agentic-modes/",
-     "source": "Latent Space",
-     "one_liner": "OpenAI开发者体验负责人VB介绍三种新Agent交互模式最佳实践",
+     "title": "智能体接手用例编写，工程师回归实车测试",
+     "url": "https://www.qbitai.com/2026/12/519077.html",
+     "source": "量子位",
+     "one_liner": "通用AI工业化改造落地汽车领域，智能体接管文档工作释放测试人力",
      "impact": "medium"
     },
     {
-     "title": "Firecracker与GVisor在AI Agent沙箱中的对比",
-     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-     "source": "Hacker News",
-     "one_liner": "E2B对比两种微虚拟机方案在Agent沙箱场景的隔离性与性能优劣",
-     "impact": "low"
+     "title": "顶级游戏主播用AI开发游戏，惊动Codex负责人",
+     "url": "https://www.tmtpost.com/8249302.html",
+     "source": "钛媒体",
+     "one_liner": "从Claude到GPT组成AI游戏开发团队，AI集体发疯式创作引发关注",
+     "impact": "medium"
     },
     {
-     "title": "失业程序员创业做AI中转站，GPT低至0.6折",
-     "url": "https://www.v2ex.com/t/1267112",
-     "source": "V2EX",
-     "one_liner": "被裁程序员自建AI API中转站，以极低折扣吸引开发者，送V友体验额度",
+     "title": "2026年AI大模型：从一人公司到睡大觉",
+     "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "回顾2026年AI大模型如何重塑工作方式，一人公司模式成为新常态",
      "impact": "low"
     }
    ]
@@ -102,36 +109,22 @@
    "title": "学术前沿",
    "items": [
     {
-     "title": "2026年12月AI模型发布日历汇总",
-     "url": "https://www.scriptbyai.com/ai-model-release-calendar",
-     "source": "ScriptByAI",
-     "one_liner": "按日期追踪2026年12月各厂商最新模型发布，覆盖多类型AI模型",
-     "impact": "low"
-    },
-    {
-     "title": "LM Market Cap追踪69家厂商500款模型动态",
-     "url": "https://lmmarketcap.com/llm-updates",
-     "source": "LM Market Cap",
-     "one_liner": "实时追踪69家提供商500款LLM模型发布与更新，提供市场全景视图",
-     "impact": "low"
-    },
-    {
-     "title": "AI模型与ML发布实时追踪平台更新",
-     "url": "https://www.aimluptodate.com/live",
-     "source": "AI ML Up To Date",
-     "one_liner": "聚合全球AI新品发布与趋势，实时呈现最新模型与工具动态",
-     "impact": "low"
+     "title": "Epoch AI：开放权重模型平均落后前沿11个月",
+     "url": "https://www.ithome.com/1/046/801.htm",
+     "source": "IT之家",
+     "one_liner": "Epoch AI报告称2024年以来笔记本可跑开放模型能力指数落后前沿11个月",
+     "impact": "high"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4688,
-  "prompt_tokens": 1937,
-  "total_tokens": 6625,
+  "completion_tokens": 4344,
+  "prompt_tokens": 1939,
+  "total_tokens": 6283,
   "completion_tokens_details": {
-   "reasoning_tokens": 3547,
-   "text_tokens": 1141
+   "reasoning_tokens": 3273,
+   "text_tokens": 1071
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
