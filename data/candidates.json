@@ -7,11 +7,11 @@
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-24T23:01:02.585547+00:00",
+  "discovered_at": "2026-12-25T06:15:17.160097+00:00",
   "status": "rejected",
-  "llm_score": 75,
-  "llm_cat": "media",
-  "llm_desc": "专业科技与政策分析媒体，持续覆盖开源AI生态及华盛顿政策动向",
+  "llm_score": 62,
+  "llm_cat": "daily",
+  "llm_desc": "美国科技与地缘政策新闻媒体，常设AI产业政策与开源生态深度报道栏目",
   "site_name": "Semafor"
  },
  {
@@ -22,11 +22,11 @@
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-24T23:01:02.585573+00:00",
+  "discovered_at": "2026-12-25T06:15:17.160136+00:00",
   "status": "rejected",
-  "llm_score": 40,
-  "llm_cat": "media",
-  "llm_desc": "独立技术博客，本篇为AirDrop TLS安全漏洞分析，与AI领域关联弱",
-  "site_name": "calif.io"
+  "llm_score": 30,
+  "llm_cat": "research",
+  "llm_desc": "网络安全技术研究博客，本篇为AirDrop零点击漏洞分析，与AI领域无直接关联",
+  "site_name": "Calif"
  }
 ]

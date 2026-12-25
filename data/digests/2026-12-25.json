@@ -1,41 +1,55 @@
 {
  "date": "2026-12-25",
  "title": "AI热榜日报 · 2026-12-25",
- "generated_at": "2026-12-25T07:01:36+08:00",
+ "generated_at": "2026-12-25T14:16:03+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "Anthropic同价发布Opus 5.6与Sonnet 5.6；OpenAI Skydive与Mistral 5同周亮相；面壁智能发布全双工全模态模型MiniCPM-o 5.5；华为昇腾联合潞晨打通世界模型训练全链路；Claude Code转向95%云端运行，WPS AI切入年终汇报场景。",
+ "item_count": 13,
+ "overview": "Anthropic同日发布Opus 5.6与Sonnet 5.6维持原价；OpenAI推出Skydive模型并曝光17个Agent自动举办仙侠婚礼；范式智能开源4B端侧机器人规划模型Phai-E1；Anthropic被曝在东亚收购850吨书籍扫描后销毁，引发行业争议。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Anthropic同价发布Opus 5.6与Sonnet 5.6",
+     "title": "Anthropic同日发布Opus 5.6与Sonnet 5.6维持原价",
      "url": "https://emergent.sh/news/anthropic-releases-opus-sonnet-5-6-same-price",
      "source": "emergent.sh",
-     "one_liner": "两款旗舰模型同步更新且定价不变，游戏引擎开发者率先接入测试。",
+     "one_liner": "两款模型定价不变，游戏引擎开发者率先接入测试",
      "impact": "high"
     },
     {
-     "title": "OpenAI Skydive与Mistral 5领衔本周AI发布",
+     "title": "OpenAI Skydive与Mistral 5等模型密集发布",
      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week",
      "source": "CNET",
-     "one_liner": "OpenAI推出Skydive，Mistral 5同周发布，多模型密集竞争。",
+     "one_liner": "12月中旬一周内多模型同台，竞争节奏加快",
      "impact": "high"
     },
     {
-     "title": "面壁智能发布全双工全模态模型MiniCPM-o 5.5",
-     "url": "https://www.tmtpost.com/8252328.html",
-     "source": "钛媒体",
-     "one_liner": "全球首个原生全双工全模态智能体模型亮相，AI正式走进生活现场。",
+     "title": "范式智能开源4B端侧Phai-E1机器人规划模型",
+     "url": "https://www.qbitai.com/2026/12/519396.html",
+     "source": "量子位",
+     "one_liner": "无网环境可逼近GPT-6.3 Astra级规划，接入PhanthyMotus",
      "impact": "high"
     },
     {
-     "title": "OpenAI同周发布声音生成与动画世界模型",
-     "url": "https://tldr.tech/ai/2026-12-24",
-     "source": "TLDR AI",
-     "one_liner": "OpenAI推出声音生成、Animating Worlds及reward seeking研究。",
+     "title": "OpenAI曝光AI婚礼：17个Agent写中文情书办仙侠婚礼",
+     "url": "https://www.qbitai.com/2026/12/519354.html",
+     "source": "量子位",
+     "one_liner": "Agent自主完成结婚与育儿，首席科学家出席",
      "impact": "medium"
+    },
+    {
+     "title": "Rabbit R1推送OS3转向AI智能体集群专用遥控器",
+     "url": "https://www.ithome.com/1/047/403.htm",
+     "source": "IT之家",
+     "one_liner": "市场反响不佳的硬件借系统更新定位重生",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI卖起早鸟票",
+     "url": "https://www.tmtpost.com/8252312.html",
+     "source": "钛媒体",
+     "one_liner": "领先也有保质期，OpenAI转向商业化新动作",
+     "impact": "low"
     }
    ]
   },
@@ -43,79 +57,72 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "华为昇腾联合潞晨打通世界模型训练全链路",
-     "url": "https://www.ithome.com/1/047/237.htm",
-     "source": "IT之家",
-     "one_liner": "Colossal-AI基于昇腾实现世界模型适配、分布式训练及算子优化全链路。",
+     "title": "Anthropic被曝在东亚收购850吨书籍扫描后销毁原件",
+     "url": "https://www.v2ex.com/t/1267571",
+     "source": "V2EX",
+     "one_liner": "拆书脊扫描后销毁，被批以安全之名打压竞品，争议巨大",
+     "impact": "high"
+    },
+    {
+     "title": "中联重科将具身模型装进挖掘机",
+     "url": "https://www.tmtpost.com/8249409.html",
+     "source": "钛媒体",
+     "one_liner": "快思考与机器人本体及物理场景绑定，装备厂商优势显现",
      "impact": "medium"
     },
     {
-     "title": "谷歌复盘Gemini落地之路：关键决策与成果",
-     "url": "https://www.qbitai.com/2026/12/519214.html",
-     "source": "量子位",
-     "one_liner": "谷歌官方总结Gemini从研发到大规模用户获取过程中的核心打法。",
+     "title": "12月25款模型同日发布创纪录",
+     "url": "https://shattered.io/ai-slowdown-fears-25-december-model-releases-no-need-to-fear-dec-21",
+     "source": "shattered.io",
+     "one_liner": "密集发布打破放缓担忧，AI竞赛加速",
      "impact": "medium"
     },
     {
-     "title": "联想高管反驳AI「大睡理论」：终身学习是最后技能",
-     "url": "https://www.ithome.com/1/047/236.htm",
-     "source": "IT之家",
-     "one_liner": "针对「AI负责卷人负责睡」说法，联想认为终身学习不可被替代。",
-     "impact": "low"
-    },
-    {
-     "title": "五家实验室11天连发7模型打破AI放缓预期",
-     "url": "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days",
-     "source": "FourWeekMBA",
-     "one_liner": "22天静默后密集发布7个模型，节奏远超市场放缓预期。",
+     "title": "曝京东方获批量产iPad Air OLED屏",
+     "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "消费电子供应链动态，高盛预计明年板块继续上涨",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "工具与实践",
+   "title": "开源与工具",
    "items": [
     {
-     "title": "Things待办应用接入ChatGPT与Claude",
-     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-     "source": "TechCrunch",
-     "one_liner": "用户可让AI助手直接创建待办、组织项目并管理日程。",
+     "title": "国产Agent盲测跑通CUDA编译器对标Anthropic",
+     "url": "https://www.tmtpost.com/8248947.html",
+     "source": "钛媒体",
+     "one_liner": "五大难题实测，国产Agent生产力表现超预期",
      "impact": "medium"
     },
     {
-     "title": "Claude Code之父：95%任务已转向云端运行",
-     "url": "https://www.qbitai.com/2026/12/519147.html",
-     "source": "量子位",
-     "one_liner": "Claude Code创始人自曝告别命令行，绝大多数任务在云端完成。",
-     "impact": "medium"
-    },
-    {
-     "title": "WPS AI接盘年终汇报，AI办公四强浮出",
-     "url": "https://www.qbitai.com/2026/12/519165.html",
-     "source": "量子位",
-     "one_liner": "WPS推出AI年终汇报功能，AI办公赛道竞争格局初现。",
+     "title": "ApiGo接口发布平台v5.6.3更新",
+     "url": "https://www.oschina.net/news/504547",
+     "source": "开源中国",
+     "one_liner": "多数据库插件化架构，支持达梦、TiDB等国产库",
      "impact": "low"
     },
     {
-     "title": "开源AI订阅比价与API中转站监测站上线",
-     "url": "https://www.v2ex.com/t/1267415",
-     "source": "V2EX",
-     "one_liner": "开源项目聚合ChatGPT、Claude等订阅渠道，解决分散比价难题。",
+     "title": "phimint终端AI编程Agent v0.18.0发布",
+     "url": "https://www.oschina.net/news/504527",
+     "source": "开源中国",
+     "one_liner": "Rust编写，新增headless模式，精简优化工具",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3862,
-  "prompt_tokens": 1955,
-  "total_tokens": 5817,
+  "completion_tokens": 3773,
+  "prompt_tokens": 2121,
+  "total_tokens": 5894,
   "completion_tokens_details": {
-   "reasoning_tokens": 2853,
-   "text_tokens": 1009
+   "reasoning_tokens": 2798,
+   "text_tokens": 975
   },
   "prompt_tokens_details": {
-   "cached_tokens": 256
+   "cached_tokens": 2048
   }
  }
 }
