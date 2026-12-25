@@ -1,47 +1,32 @@
 [
  {
   "name": "Hacker News · 外链",
+  "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+  "domain": "washingtonpost.com",
+  "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-25T23:00:44.841710+00:00",
+  "status": "rejected",
+  "llm_score": 25,
+  "llm_cat": "daily",
+  "llm_desc": "主流新闻站，本条为航天新闻，与AI无关且摘要仅'Comments'，提取质量差",
+  "site_name": "washingtonpost.com"
+ },
+ {
+  "name": "Hacker News · 外链",
   "url": "https://grugbrain.dev/",
   "domain": "grugbrain.dev",
-  "title": "The Grug Brained Developer",
+  "title": "The Grug Brained Developer (2022)",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-25T14:02:19.687768+00:00",
+  "discovered_at": "2026-12-25T23:00:44.841746+00:00",
   "status": "rejected",
-  "llm_score": 48,
-  "llm_cat": "daily",
-  "llm_desc": "通用软件开发与文化博客，AI 仅偶尔涉及，非 AI 专业来源",
-  "site_name": "The Grug Brained Developer"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-  "domain": "semafor.com",
-  "title": "Open-source AI backers are organizing for a Washington fight",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-25T14:02:19.687799+00:00",
-  "status": "rejected",
-  "llm_score": 58,
-  "llm_cat": "media",
-  "llm_desc": "正规英文新闻媒体，覆盖 AI 政策与产业报道，本篇涉及开源 AI 华盛顿博弈",
-  "site_name": "Semafor"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://calif.io/research/airdrop",
-  "domain": "calif.io",
-  "title": "A full 0-click AirDrop chain from a TLS bug",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-25T14:02:19.687810+00:00",
-  "status": "rejected",
-  "llm_score": 28,
-  "llm_cat": "research",
-  "llm_desc": "安全漏洞研究博客，本文为 AirDrop 0-click 攻击链，与 AI 领域无关",
-  "site_name": "Calif.io"
+  "llm_score": 62,
+  "llm_cat": "resource",
+  "llm_desc": "知名开发者博客，以幽默风格讲解编程概念，内容扎实有长期参考价值",
+  "site_name": "grugbrain.dev"
  }
 ]
