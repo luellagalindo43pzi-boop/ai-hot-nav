@@ -1,17 +1,32 @@
 [
  {
   "name": "Hacker News · 外链",
+  "url": "https://grugbrain.dev/",
+  "domain": "grugbrain.dev",
+  "title": "The Grug Brained Developer",
+  "summary": "Comments",
+  "score": 17.01,
+  "region": "global",
+  "discovered_at": "2026-12-25T14:02:19.687768+00:00",
+  "status": "rejected",
+  "llm_score": 48,
+  "llm_cat": "daily",
+  "llm_desc": "通用软件开发与文化博客，AI 仅偶尔涉及，非 AI 专业来源",
+  "site_name": "The Grug Brained Developer"
+ },
+ {
+  "name": "Hacker News · 外链",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
   "domain": "semafor.com",
   "title": "Open-source AI backers are organizing for a Washington fight",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-25T06:15:17.160097+00:00",
+  "discovered_at": "2026-12-25T14:02:19.687799+00:00",
   "status": "rejected",
-  "llm_score": 62,
-  "llm_cat": "daily",
-  "llm_desc": "美国科技与地缘政策新闻媒体，常设AI产业政策与开源生态深度报道栏目",
+  "llm_score": 58,
+  "llm_cat": "media",
+  "llm_desc": "正规英文新闻媒体，覆盖 AI 政策与产业报道，本篇涉及开源 AI 华盛顿博弈",
   "site_name": "Semafor"
  },
  {
@@ -22,11 +37,11 @@
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-25T06:15:17.160136+00:00",
+  "discovered_at": "2026-12-25T14:02:19.687810+00:00",
   "status": "rejected",
-  "llm_score": 30,
+  "llm_score": 28,
   "llm_cat": "research",
-  "llm_desc": "网络安全技术研究博客，本篇为AirDrop零点击漏洞分析，与AI领域无直接关联",
-  "site_name": "Calif"
+  "llm_desc": "安全漏洞研究博客，本文为 AirDrop 0-click 攻击链，与 AI 领域无关",
+  "site_name": "Calif.io"
  }
 ]

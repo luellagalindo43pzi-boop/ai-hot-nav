@@ -1,54 +1,61 @@
 {
  "date": "2026-12-25",
  "title": "AI热榜日报 · 2026-12-25",
- "generated_at": "2026-12-25T14:16:03+08:00",
+ "generated_at": "2026-12-25T22:03:23+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 13,
- "overview": "Anthropic同日发布Opus 5.6与Sonnet 5.6维持原价；OpenAI推出Skydive模型并曝光17个Agent自动举办仙侠婚礼；范式智能开源4B端侧机器人规划模型Phai-E1；Anthropic被曝在东亚收购850吨书籍扫描后销毁，引发行业争议。",
+ "overview": "12月25日Anthropic同价发布Opus 5.6与Sonnet 5.6，OpenAI推Skydive、Mistral 5同日亮相；亚马逊与OpenAI、Meta洽谈智能体接入合作；腾讯云AI网关升级并联合MiniMax优化沙箱；国银金租切入算力租赁赛道，AI人才争夺战持续升温。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Anthropic同日发布Opus 5.6与Sonnet 5.6维持原价",
+     "title": "Anthropic同价发布Opus 5.6与Sonnet 5.6",
      "url": "https://emergent.sh/news/anthropic-releases-opus-sonnet-5-6-same-price",
-     "source": "emergent.sh",
-     "one_liner": "两款模型定价不变，游戏引擎开发者率先接入测试",
+     "source": "Web · emergent.sh",
+     "one_liner": "两款模型定价一致，游戏引擎开发者率先体验，引发对Anthropic定价策略的讨论",
      "impact": "high"
     },
     {
-     "title": "OpenAI Skydive与Mistral 5等模型密集发布",
+     "title": "OpenAI Skydive、Mistral 5等本周密集发布",
      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week",
-     "source": "CNET",
-     "one_liner": "12月中旬一周内多模型同台，竞争节奏加快",
+     "source": "Web · CNET",
+     "one_liner": "12月18日当周OpenAI与Mistral等多厂商集中释出新模型，竞争白热化",
      "impact": "high"
     },
     {
-     "title": "范式智能开源4B端侧Phai-E1机器人规划模型",
-     "url": "https://www.qbitai.com/2026/12/519396.html",
-     "source": "量子位",
-     "one_liner": "无网环境可逼近GPT-6.3 Astra级规划，接入PhanthyMotus",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI曝光AI婚礼：17个Agent写中文情书办仙侠婚礼",
-     "url": "https://www.qbitai.com/2026/12/519354.html",
-     "source": "量子位",
-     "one_liner": "Agent自主完成结婚与育儿，首席科学家出席",
-     "impact": "medium"
-    },
-    {
-     "title": "Rabbit R1推送OS3转向AI智能体集群专用遥控器",
-     "url": "https://www.ithome.com/1/047/403.htm",
-     "source": "IT之家",
-     "one_liner": "市场反响不佳的硬件借系统更新定位重生",
-     "impact": "medium"
-    },
-    {
-     "title": "OpenAI卖起早鸟票",
-     "url": "https://www.tmtpost.com/8252312.html",
+     "title": "Anthropic拟建「黄金图书馆」整合千年知识",
+     "url": "https://www.tmtpost.com/8252005.html",
      "source": "钛媒体",
-     "one_liner": "领先也有保质期，OpenAI转向商业化新动作",
+     "one_liner": "Claude据称可补全数学家省略的25238行代码，知识库野心指向全人类文明",
+     "impact": "high"
+    },
+    {
+     "title": "亚马逊与OpenAI、Meta洽谈AI智能体接入合作",
+     "url": "https://www.ithome.com/1/047/734.htm",
+     "source": "IT之家",
+     "one_liner": "FT报道谈判进展缓慢，此前亚马逊已宣布与初创公司达成类似合作",
+     "impact": "medium"
+    },
+    {
+     "title": "腾讯云AI网关新版本，模型/MCP/Agent三合一",
+     "url": "https://www.qbitai.com/2026/12/519436.html",
+     "source": "量子位",
+     "one_liner": "云原生服务治理能力延伸至Agent时代，统一纳管模型调用、MCP协议与智能体流量",
+     "impact": "medium"
+    },
+    {
+     "title": "腾讯云联合MiniMax完成20余项沙箱优化",
+     "url": "https://www.qbitai.com/2026/12/519501.html",
+     "source": "量子位",
+     "one_liner": "面向大模型强化学习场景提速，降低沙箱执行延迟",
+     "impact": "medium"
+    },
+    {
+     "title": "2026年12月单日25个模型发布创纪录",
+     "url": "https://shattered.io/ai-slowdown-fears-25-december-model-releases-no-need-to-fear-dec-21",
+     "source": "Web · shattered.io",
+     "one_liner": "针对AI放缓担忧，12月发布节奏并未减速，头部厂商集中释出",
      "impact": "low"
     }
    ]
@@ -57,72 +64,65 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "Anthropic被曝在东亚收购850吨书籍扫描后销毁原件",
-     "url": "https://www.v2ex.com/t/1267571",
-     "source": "V2EX",
-     "one_liner": "拆书脊扫描后销毁，被批以安全之名打压竞品，争议巨大",
-     "impact": "high"
+     "title": "卡帕西遭Hermes主创怒怼，Anthropic被曝限制开放AI",
+     "url": "https://www.qbitai.com/2026/12/519486.html",
+     "source": "量子位",
+     "one_liner": "Anthropic被指限制员工参与开放AI研究，Adam之父也险些因此丢工作",
+     "impact": "medium"
     },
     {
-     "title": "中联重科将具身模型装进挖掘机",
-     "url": "https://www.tmtpost.com/8249409.html",
+     "title": "AI人才争夺战升温，近69万美元年薪仍缺人",
+     "url": "https://www.ithome.com/1/047/735.htm",
+     "source": "IT之家",
+     "one_liner": "美国AI安全机构求职申请增加但资深人才仍供不应求，吸引力不及OpenAI与Anthropic",
+     "impact": "medium"
+    },
+    {
+     "title": "国银金租将算力视为生息资产切入AI产业",
+     "url": "https://www.tmtpost.com/8252822.html",
      "source": "钛媒体",
-     "one_liner": "快思考与机器人本体及物理场景绑定，装备厂商优势显现",
+     "one_liner": "金融租赁公司盯上算力租赁这门新生意，算力正从成本项变为可运营资产",
      "impact": "medium"
     },
     {
-     "title": "12月25款模型同日发布创纪录",
-     "url": "https://shattered.io/ai-slowdown-fears-25-december-model-releases-no-need-to-fear-dec-21",
-     "source": "shattered.io",
-     "one_liner": "密集发布打破放缓担忧，AI竞赛加速",
-     "impact": "medium"
-    },
-    {
-     "title": "曝京东方获批量产iPad Air OLED屏",
-     "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "消费电子供应链动态，高盛预计明年板块继续上涨",
+     "title": "TechCrunch：科技行业为何今年让人疯狂",
+     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+     "source": "TechCrunch AI",
+     "one_liner": "回顾2026年AI行业反复无常的发布节奏与叙事，荒诞感逐年加剧",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "开源与工具",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "国产Agent盲测跑通CUDA编译器对标Anthropic",
-     "url": "https://www.tmtpost.com/8248947.html",
-     "source": "钛媒体",
-     "one_liner": "五大难题实测，国产Agent生产力表现超预期",
+     "title": "Kimi省72%硬件预算，一人两天写出JS引擎",
+     "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+     "source": "InfoQ 中文",
+     "one_liner": "Kimi以极低硬件成本完成推理优化；另探讨OpenAI未全面放开GPT-Ada的原因",
      "impact": "medium"
     },
     {
-     "title": "ApiGo接口发布平台v5.6.3更新",
-     "url": "https://www.oschina.net/news/504547",
-     "source": "开源中国",
-     "one_liner": "多数据库插件化架构，支持达梦、TiDB等国产库",
-     "impact": "low"
-    },
-    {
-     "title": "phimint终端AI编程Agent v0.18.0发布",
-     "url": "https://www.oschina.net/news/504527",
-     "source": "开源中国",
-     "one_liner": "Rust编写，新增headless模式，精简优化工具",
+     "title": "GPT订阅档位选择与渠道讨论",
+     "url": "https://www.v2ex.com/t/1267685",
+     "source": "V2EX",
+     "one_liner": "社区讨论各档位性价比、Apple账号订阅方式及替代途径",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3773,
-  "prompt_tokens": 2121,
-  "total_tokens": 5894,
+  "completion_tokens": 2240,
+  "prompt_tokens": 1952,
+  "total_tokens": 4192,
   "completion_tokens_details": {
-   "reasoning_tokens": 2798,
-   "text_tokens": 975
+   "reasoning_tokens": 1127,
+   "text_tokens": 1113
   },
   "prompt_tokens_details": {
-   "cached_tokens": 2048
+   "cached_tokens": 256
   }
  }
 }
