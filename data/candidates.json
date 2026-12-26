@@ -1,32 +1,17 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-  "domain": "washingtonpost.com",
-  "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "url": "https://freenet.org/about/news/freenet-1-0/",
+  "domain": "freenet.org",
+  "title": "Freenet 1.0",
   "summary": "Comments",
-  "score": 17.01,
+  "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-25T23:00:44.841710+00:00",
+  "discovered_at": "2026-12-26T06:02:57.993588+00:00",
   "status": "rejected",
-  "llm_score": 25,
-  "llm_cat": "daily",
-  "llm_desc": "主流新闻站，本条为航天新闻，与AI无关且摘要仅'Comments'，提取质量差",
-  "site_name": "washingtonpost.com"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://grugbrain.dev/",
-  "domain": "grugbrain.dev",
-  "title": "The Grug Brained Developer (2022)",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2026-12-25T23:00:44.841746+00:00",
-  "status": "rejected",
-  "llm_score": 62,
-  "llm_cat": "resource",
-  "llm_desc": "知名开发者博客，以幽默风格讲解编程概念，内容扎实有长期参考价值",
-  "site_name": "grugbrain.dev"
+  "llm_score": 15,
+  "llm_cat": "research",
+  "llm_desc": "去中心化匿名网络项目，与AI领域无直接关联，摘要仅\"Comments\"，无AI资讯价值",
+  "site_name": "Freenet (freenet.org)"
  }
 ]

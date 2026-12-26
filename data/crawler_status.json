@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-25T23:00:44.843270+00:00",
+  "crawled_at": "2026-12-26T06:02:57.994486+00:00",
   "feeds_total": 34,
-  "feeds_ok": 28,
+  "feeds_ok": 29,
   "feeds": [
     {
       "name": "量子位",
@@ -102,8 +102,8 @@
     {
       "name": "Import AI",
       "url": "https://importai.substack.com/feed",
-      "status": "HTTP 403",
-      "items": 0
+      "status": "ok (20)",
+      "items": 20
     },
     {
       "name": "TLDR AI",
@@ -162,8 +162,8 @@
     {
       "name": "Eugene Yan",
       "url": "https://eugeneyan.com/feed.xml",
-      "status": "ok (216)",
-      "items": 216
+      "status": "ok (217)",
+      "items": 217
     },
     {
       "name": "Chip Huyen",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 2
+  "candidates": 1
 }
