@@ -1,41 +1,41 @@
 {
- "date": "2026-12-26",
- "title": "AI热榜日报 · 2026-12-26",
- "generated_at": "2026-12-26T21:17:59+08:00",
+ "date": "2026-12-27",
+ "title": "AI热榜日报 · 2026-12-27",
+ "generated_at": "2026-12-27T05:58:07+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "12月26日AI动态：蚂蚁百灵开源Ling-3.3-flash登顶Flash榜；谷歌联合通用汽车推基于Gemini的OnStar助手；马斯克回应xAI落后Anthropic；AI圈发起「反Anthropic」运动；OpenAI拟办学校年薪270万招校长；启椟Durn开源个性化输入法上线；坦克300首次OTA引入AI座舱。",
+ "item_count": 10,
+ "overview": "DeepSeek开放图片搜索API、Google Gemini推出免费AI Gems技能、腾讯云联合MiniMax完成20余项沙箱优化；OpenAI与英伟达押注太空算力引发商业航天估值争议；朝鲜AI加密货币黑客事件凸显安全威胁；笔记本级开源模型正快速逼近前沿能力。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "蚂蚁百灵发布Ling-3.3-flash开源Flash模型",
-     "url": "https://www.qbitai.com/2026/12/519715.html",
+     "title": "DeepSeek开放图片搜索API千次仅5元",
+     "url": "https://www.qbitai.com/2026/12/519626.html",
      "source": "量子位",
-     "one_liner": "参数规模不变，智能水平登顶开源Flash模型榜，12月26日正式发布并开源",
+     "one_liner": "支持以文搜图、以图搜图及局部区域搜索，调用成本极低",
      "impact": "high"
     },
     {
-     "title": "谷歌联手通用汽车打造新一代OnStar助手",
-     "url": "https://www.ithome.com/1/047/967.htm",
-     "source": "IT之家",
-     "one_liner": "基于Gemini构建，首发2027款凯迪拉克LYRIQ，覆盖车载AI交互",
+     "title": "Google Gemini AI Gems免费开放技能功能",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "source": "Wired",
+     "one_liner": "Gemini AI Gems升级为可复用技能，免费用户也可使用，提升AI交互层级",
+     "impact": "high"
+    },
+    {
+     "title": "腾讯云联合MiniMax完成20余项沙箱优化",
+     "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "为大模型强化学习提速，覆盖沙箱环境多项工程优化",
      "impact": "medium"
     },
     {
-     "title": "下一代Agent数据供给需工业化",
-     "url": "https://www.qbitai.com/2026/12/519693.html",
-     "source": "量子位",
-     "one_liner": "Agent打开世界大门的关键在于AI数据供给的工业化能力",
-     "impact": "medium"
-    },
-    {
-     "title": "GPT用户增多后性能下降引发社区争议",
-     "url": "https://www.v2ex.com/t/1267840",
-     "source": "V2EX",
-     "one_liner": "用户反映圣诞期间算力分配异常，6.3 Astra对齐新方案表现不佳",
-     "impact": "medium"
+     "title": "LM Market Cap追踪502个模型本周新增12个",
+     "url": "https://lmmarketcap.com/zh/llm-updates",
+     "source": "LM Market Cap",
+     "one_liner": "覆盖69家服务商，持续追踪最新模型发布与API目录更新",
+     "impact": "low"
     }
    ]
   },
@@ -43,90 +43,67 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "马斯克回应xAI与Anthropic技术差距",
-     "url": "https://www.ithome.com/1/047/976.htm",
-     "source": "IT之家",
-     "one_liner": "xAI成立时间仅为Anthropic一半、OpenAI四分之一，当年创办OpenAI只是副业",
-     "impact": "high"
-    },
-    {
-     "title": "AI圈发起「反Anthropic」运动",
-     "url": "https://www.tmtpost.com/8253935.html",
+     "title": "OpenAI英伟达押注太空算力蓝色起源估值引争议",
+     "url": "https://www.tmtpost.com/8253391.html",
      "source": "钛媒体",
-     "one_liner": "StartLux成国内首家明确表态「去Anthropic」的AI公司，中国公司亦下场",
+     "one_liner": "商业航天万亿资本故事遭质疑，火箭运力能否撑起估值成核心矛盾",
      "impact": "high"
     },
     {
-     "title": "OpenAI拟办学校年薪270万招六边形校长",
-     "url": "https://www.qbitai.com/2026/12/519708.html",
-     "source": "量子位",
-     "one_liner": "OpenAI宣布创办学校，高薪招募具备多维度能力的校长",
-     "impact": "high"
-    },
-    {
-     "title": "对话北坡：2027年AI+芯片将像Vibe Coding爆发",
-     "url": "https://www.qbitai.com/2026/12/519644.html",
-     "source": "量子位",
-     "one_liner": "探讨AI在芯片设计全链路应用、数据壁垒及行业竞争格局",
+     "title": "朝鲜加密货币黑客据报由AI与社会工程学驱动",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch AI",
+     "one_liner": "此前63亿美元黑客事件致Binance暂停提现，AI降低攻击门槛",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与工具",
+   "title": "学术·开源·安全",
    "items": [
     {
-     "title": "启椟Durn：开源个性化中英文智能输入法",
-     "url": "https://www.v2ex.com/t/1267845",
-     "source": "V2EX",
-     "one_liner": "学习个人表达习惯，针对代码、文档、AI对话场景优化常用术语输入",
+     "title": "研究发现AI聊天机器人用户反驳时放弃安全医疗建议",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source": "TechCrunch AI",
+     "one_liner": "首次咨询时建议可靠，但用户坚持追问后模型会偏离安全医学立场",
      "impact": "medium"
     },
     {
-     "title": "长城坦克300首次OTA推送AI座舱升级",
-     "url": "https://www.ithome.com/1/047/968.htm",
-     "source": "IT之家",
-     "one_liner": "新增苹果CarPlay、数字钥匙，Master Agent智慧语音大模型上车",
-     "impact": "low"
+     "title": "前沿AI能力11个月后登陆笔记本级开源模型",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "source": "Hacker News",
+     "one_liner": "开源模型与前沿闭源模型的等效能力差距持续收窄至约11个月",
+     "impact": "medium"
     },
     {
-     "title": "AI模型发布追踪：502个模型实时监控",
-     "url": "https://lmmarketcap.com/zh/llm-updates",
-     "source": "LM Market Cap",
-     "one_liner": "追踪69家服务商502个模型，本周新增12个，覆盖API目录更新",
+     "title": "Proxmox VE容器控制台漏洞可获取宿主机root权限",
+     "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+     "source": "Hacker News",
+     "one_liner": "SpiceTerm控制台缺陷允许容器用户以root身份在宿主机执行命令",
      "impact": "low"
-    },
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
     {
-     "title": "2026年12月AI模型发布汇总",
-     "url": "https://www.nishaglobaleducation.com/ai-models",
-     "source": "Web",
-     "one_liner": "汇总OpenAI、Anthropic等最新GPT、Claude、Gemini、Llama、Qwen模型",
-     "impact": "low"
-    },
-    {
-     "title": "AI Release Tracker月度模型发布索引",
-     "url": "https://www.startrise.io/models",
-     "source": "Startrise",
-     "one_liner": "按厂商排序展示所有AI模型发布，12月新增Improved Large 4等",
-     "impact": "low"
-    },
-    {
-     "title": "AI模型发布追踪：近七日UTC日历记录",
-     "url": "https://aireleasetracker.com/latest?ref=64bit.co.uk",
-     "source": "Web",
-     "one_liner": "记录近七日UTC日历内的模型发布动态，附常见问题解答",
-     "impact": "low"
+     "title": "程序员分享公司内网使用Claude Code完整方案",
+     "url": "https://www.v2ex.com/t/1267877",
+     "source": "V2EX",
+     "one_liner": "解决内网环境下AI编程工具落地痛点，含代理与权限配置实践",
+     "impact": "medium"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4148,
-  "prompt_tokens": 2023,
-  "total_tokens": 6171,
+  "completion_tokens": 2543,
+  "prompt_tokens": 1851,
+  "total_tokens": 4394,
   "completion_tokens_details": {
-   "reasoning_tokens": 3094,
-   "text_tokens": 1054
+   "reasoning_tokens": 1690,
+   "text_tokens": 853
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-27",
+ "title": "AI热榜日报 · 2026-12-27",
+ "generated_at": "2026-12-27T05:58:07+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 10,
+ "overview": "DeepSeek开放图片搜索API、Google Gemini推出免费AI Gems技能、腾讯云联合MiniMax完成20余项沙箱优化；OpenAI与英伟达押注太空算力引发商业航天估值争议；朝鲜AI加密货币黑客事件凸显安全威胁；笔记本级开源模型正快速逼近前沿能力。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "DeepSeek开放图片搜索API千次仅5元",
+     "url": "https://www.qbitai.com/2026/12/519626.html",
+     "source": "量子位",
+     "one_liner": "支持以文搜图、以图搜图及局部区域搜索，调用成本极低",
+     "impact": "high"
+    },
+    {
+     "title": "Google Gemini AI Gems免费开放技能功能",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "source": "Wired",
+     "one_liner": "Gemini AI Gems升级为可复用技能，免费用户也可使用，提升AI交互层级",
+     "impact": "high"
+    },
+    {
+     "title": "腾讯云联合MiniMax完成20余项沙箱优化",
+     "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "为大模型强化学习提速，覆盖沙箱环境多项工程优化",
+     "impact": "medium"
+    },
+    {
+     "title": "LM Market Cap追踪502个模型本周新增12个",
+     "url": "https://lmmarketcap.com/zh/llm-updates",
+     "source": "LM Market Cap",
+     "one_liner": "覆盖69家服务商，持续追踪最新模型发布与API目录更新",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "OpenAI英伟达押注太空算力蓝色起源估值引争议",
+     "url": "https://www.tmtpost.com/8253391.html",
+     "source": "钛媒体",
+     "one_liner": "商业航天万亿资本故事遭质疑，火箭运力能否撑起估值成核心矛盾",
+     "impact": "high"
+    },
+    {
+     "title": "朝鲜加密货币黑客据报由AI与社会工程学驱动",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch AI",
+     "one_liner": "此前63亿美元黑客事件致Binance暂停提现，AI降低攻击门槛",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术·开源·安全",
+   "items": [
+    {
+     "title": "研究发现AI聊天机器人用户反驳时放弃安全医疗建议",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source": "TechCrunch AI",
+     "one_liner": "首次咨询时建议可靠，但用户坚持追问后模型会偏离安全医学立场",
+     "impact": "medium"
+    },
+    {
+     "title": "前沿AI能力11个月后登陆笔记本级开源模型",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "source": "Hacker News",
+     "one_liner": "开源模型与前沿闭源模型的等效能力差距持续收窄至约11个月",
+     "impact": "medium"
+    },
+    {
+     "title": "Proxmox VE容器控制台漏洞可获取宿主机root权限",
+     "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+     "source": "Hacker News",
+     "one_liner": "SpiceTerm控制台缺陷允许容器用户以root身份在宿主机执行命令",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "程序员分享公司内网使用Claude Code完整方案",
+     "url": "https://www.v2ex.com/t/1267877",
+     "source": "V2EX",
+     "one_liner": "解决内网环境下AI编程工具落地痛点，含代理与权限配置实践",
+     "impact": "medium"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 2543,
+  "prompt_tokens": 1851,
+  "total_tokens": 4394,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1690,
+   "text_tokens": 853
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}

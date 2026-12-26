@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-26T13:17:14.892256+00:00",
+  "crawled_at": "2026-12-26T21:57:43.572185+00:00",
   "feeds_total": 34,
-  "feeds_ok": 28,
+  "feeds_ok": 27,
   "feeds": [
     {
       "name": "量子位",
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (18)",
-      "items": 18
+      "status": "ok (17)",
+      "items": 17
     },
     {
       "name": "爱范儿",
@@ -60,7 +60,7 @@
     {
       "name": "AI之旅导航",
       "url": "https://www.aijourney.vip/feed",
-      "status": "ok (0)",
+      "status": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
       "items": 0
     },
     {
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 1
+  "candidates": 7
 }
