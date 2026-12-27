@@ -1,33 +1,47 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://osaidefense.org/",
-  "domain": "osaidefense.org",
-  "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "domain": "nippon.com",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.828842+00:00",
-  "status": "rejected",
-  "llm_score": 55,
-  "llm_cat": "llm",
-  "llm_desc": "AI防御与安全主题站点，强调用户对AI的控制权，内容较新，深度待观察",
-  "site_name": "OSAI Defense"
+  "discovered_at": "2026-12-27T13:29:07.739342+00:00",
+  "status": "pending-review"
  },
  {
   "name": "Hacker News · 外链",
-  "url": "https://jeremycai.com/writing/new-model-decay",
-  "domain": "jeremycai.com",
-  "title": "New Model Decay",
+  "url": "https://eprint.iacr.org/2026/3595",
+  "domain": "eprint.iacr.org",
+  "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
   "summary": "Comments",
   "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.829040+00:00",
-  "status": "rejected",
-  "llm_score": 60,
-  "llm_cat": "resource",
-  "llm_desc": "AI/ML领域个人技术博客，文章探讨模型退化等前沿话题，更新频率未知",
-  "site_name": "Jeremy Cai"
+  "discovered_at": "2026-12-27T13:29:07.739533+00:00",
+  "status": "pending-review"
+ },
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "domain": "asahilinux.org",
+  "title": "Asahi Linux Progress Linux 7.4",
+  "summary": "Comments",
+  "score": 12.6,
+  "region": "global",
+  "discovered_at": "2026-12-27T13:29:07.739540+00:00",
+  "status": "pending-review"
+ },
+ {
+  "name": "Hacker News · 外链",
+  "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+  "domain": "jbkempf.com",
+  "title": "Dav1d 1.6.0 Concorde",
+  "summary": "Comments",
+  "score": 12.6,
+  "region": "global",
+  "discovered_at": "2026-12-27T13:29:07.739546+00:00",
+  "status": "pending-review"
  },
  {
   "name": "Hacker News · 外链",
@@ -37,42 +51,30 @@
   "summary": "Comments",
   "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.829047+00:00",
-  "status": "rejected",
-  "llm_score": 55,
-  "llm_cat": "research",
-  "llm_desc": "MIT媒体实验室，该文涉及程序化图形生成，AI关联较弱但学术价值高",
-  "site_name": "MIT Media Lab"
+  "discovered_at": "2026-12-27T13:29:07.739553+00:00",
+  "status": "pending-review"
  },
  {
   "name": "Hacker News · 外链",
   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
   "domain": "bsos.umd.edu",
-  "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+  "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
   "summary": "Comments",
   "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.829053+00:00",
-  "status": "rejected",
-  "llm_score": 25,
-  "llm_cat": "research",
-  "llm_desc": "马里兰大学犯罪学元评价，与AI领域无关，属误收录内容",
-  "site_name": "UMD BSOS"
+  "discovered_at": "2026-12-27T13:29:07.739559+00:00",
+  "status": "pending-review"
  },
  {
   "name": "Hacker News · 外链",
-  "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-  "domain": "tianxingwu.github.io",
-  "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+  "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+  "domain": "twitter.com",
+  "title": "Neural nets, fluids and splats on a 1988 console [video]",
   "summary": "Comments",
   "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.829059+00:00",
-  "status": "rejected",
-  "llm_score": 72,
-  "llm_cat": "research",
-  "llm_desc": "大规模文本到视频生成（WorldFlow）论文作者页，AI生成方向前沿研究",
-  "site_name": "Tianxing Wu"
+  "discovered_at": "2026-12-27T13:29:07.739565+00:00",
+  "status": "pending-review"
  },
  {
   "name": "Hacker News · 外链",
@@ -82,26 +84,18 @@
   "summary": "Comments",
   "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.829065+00:00",
-  "status": "rejected",
-  "llm_score": 30,
-  "llm_cat": "resource",
-  "llm_desc": "创意编程语言项目官网，与AI领域无直接关联，属编程工具站",
-  "site_name": "Dither Lang"
+  "discovered_at": "2026-12-27T13:29:07.739571+00:00",
+  "status": "pending-review"
  },
  {
   "name": "Hacker News · 外链",
-  "url": "https://ukpirateradio.co.uk/",
-  "domain": "ukpirateradio.co.uk",
-  "title": "UK Pirate Radio – Archive of British pirate radio stations",
+  "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+  "domain": "seangoedecke.com",
+  "title": "Managers, here's why you should still hire human engineers",
   "summary": "Comments",
   "score": 12.6,
   "region": "global",
-  "discovered_at": "2026-12-27T05:54:41.829083+00:00",
-  "status": "rejected",
-  "llm_score": 15,
-  "llm_cat": "media",
-  "llm_desc": "英国海盗电台历史存档站，与AI领域完全无关",
-  "site_name": "UK Pirate Radio"
+  "discovered_at": "2026-12-27T13:29:07.739578+00:00",
+  "status": "pending-review"
  }
 ]

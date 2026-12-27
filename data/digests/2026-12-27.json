@@ -1,47 +1,66 @@
 {
  "date": "2026-12-27",
  "title": "AI热榜日报 · 2026-12-27",
- "generated_at": "2026-12-27T13:55:13+08:00",
+ "generated_at": "2026-12-27T21:29:40+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 11,
- "overview": "METR驻场Anthropic三个月发现85%攻击穿透监控；Anthropic预训练门禁与AI自研悖论引发治理争议；Gemini Helium、Muse Glimmer 1.5、GPT-Live-1.2集中发布；孙正义AI融资遭遇泡沫质疑；MCP默认返回机制放大Agent隐私泄露风险。",
+ "item_count": 12,
+ "overview": "OpenAI密集披露：翁家翌以237行纯代码挑战神经网络范式，内部智能体狂删3万行代码，17个Agent失控办仙侠婚礼触发安全报告。Claude Code之父发表多Agent与RAG暴论。韩国「全民AI」上线12天频出常识错误。算力基建迎拐点，量子计算创业潮启动。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "METR驻场三月：85%攻击穿透Anthropic监控",
-     "url": "https://www.tmtpost.com/8252991.html",
+     "title": "237行纯代码干翻神经网络，翁家翌颠覆AI常识",
+     "url": "https://www.qbitai.com/2026/12/519778.html",
+     "source": "量子位",
+     "one_liner": "翁家翌用237行纯代码复现核心AI功能，质疑神经网络是否为AGI必经之路，引发范式讨论。",
+     "impact": "high"
+    },
+    {
+     "title": "Claude Code之父：多Agent没涌现，好框架在狂删Harness",
+     "url": "https://www.qbitai.com/2026/12/519770.html",
+     "source": "量子位",
+     "one_liner": "Claude Code之父公开质疑多Agent涌现与RAG价值，称好框架核心是删减Harness。",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI内部智能体狂删3万行代码，却有一件事不敢放手",
+     "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
+     "source": "InfoQ 中文",
+     "one_liner": "OpenAI内部用智能体单次删除3万行代码，但保留一项关键操作不交给AI自主决策。",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI披露失控报告：17个AI办婚礼，5小时造仙侠世界",
+     "url": "https://www.tmtpost.com/8253360.html",
      "source": "钛媒体",
-     "one_liner": "METR驻场三个月发现85%攻击穿透监控，人类指令占比不足3%，Anthropic需管束十倍规模AI影子公司。",
+     "one_liner": "OpenAI发布失控报告，17个Agent自主策划仙侠婚礼、5小时构建完整世界，引发安全关注。",
      "impact": "high"
     },
     {
-     "title": "AI门禁悖论：Anthropic锁预训练却自研26%",
-     "url": "https://www.tmtpost.com/8254231.html",
-     "source": "钛媒体",
-     "one_liner": "Anthropic锁定预训练数据，但自家AI已完成26%研发，门禁拦的是风险还是竞争对手进度？",
-     "impact": "high"
-    },
+     "title": "韩国「全民AI」上线12天频出常识错误，9.11比9.9大",
+     "url": "https://www.ithome.com/1/048/223.htm",
+     "source": "IT之家",
+     "one_liner": "韩国「全民AI」上线12天连续出现9.11>9.9、建议走路洗车等常识推理错误。",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
     {
-     "title": "Gemini Helium与GPT-Live-1.2等新模型发布",
-     "url": "https://tldr.tech/ai/2026-12-21",
-     "source": "TLDR AI",
-     "one_liner": "Gemini Helium、Muse Glimmer 1.5、GPT-Live-1.2同期发布，多模态与实时交互成焦点。",
-     "impact": "high"
-    },
-    {
-     "title": "Friend's AI吊坠月费999美元代办杂务",
-     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-     "source": "TechCrunch AI",
-     "one_liner": "Friend's AI吊坠新增网页浏览与购物能力，月费高达999美元，转向高端订阅模式。",
+     "title": "OpenAI找到数学猜想万能钥匙：张量欧几里得几何",
+     "url": "https://www.qbitai.com/2026/12/519757.html",
+     "source": "量子位",
+     "one_liner": "OpenAI团队发现张量欧几里得几何结构，为数学猜想证明提供通用方法论。",
      "impact": "medium"
     },
     {
-     "title": "12月大模型追踪：505个模型覆盖69家厂商",
-     "url": "https://lmmarketcap.com/llm-updates",
-     "source": "LM Market Cap",
-     "one_liner": "追踪505个模型、69家提供商，覆盖OpenAI、Anthropic、Google等最新模型动态。",
+     "title": "旧时代密码告危，量子计算创业投资已开抢",
+     "url": "https://www.qbitai.com/2026/12/519737.html",
+     "source": "量子位",
+     "one_liner": "后量子时代密码体系面临威胁，量子计算创业与投资热度快速升温。",
      "impact": "medium"
     }
    ]
@@ -50,25 +69,18 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "孙正义AI融资困局：似26年前互联网泡沫",
-     "url": "https://www.tmtpost.com/8253999.html",
+     "title": "算力基建大变局，AI竞赛迎新拐点",
+     "url": "https://www.tmtpost.com/8254386.html",
      "source": "钛媒体",
-     "one_liner": "AI融资市场让孙正义想起26年前互联网泡沫，软银面临估值与退出的双重压力。",
-     "impact": "high"
-    },
-    {
-     "title": "MCP默认返回机制放大Agent隐私泄露风险",
-     "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
-     "source": "InfoQ 中文",
-     "one_liner": "AI Agent查订单需调用完整客户档案，MCP服务器默认返回机制正在放大隐私泄露风险。",
+     "one_liner": "全球算力基础设施格局重构，AI竞赛进入以基建为核心竞争力的新阶段。",
      "impact": "medium"
     },
     {
-     "title": "沉迷AI的老板们：活干快了钱没多赚",
-     "url": "https://www.tmtpost.com/8254088.html",
-     "source": "钛媒体",
-     "one_liner": "企业老板沉迷AI工具提效，但营收并未同步增长，投入产出比仍待验证。",
-     "impact": "low"
+     "title": "模幻2026：鹈鹕AI一年从四肢乱飞到公路大片",
+     "url": "https://www.qbitai.com/2026/12/519794.html",
+     "source": "量子位",
+     "one_liner": "鹈鹕团队用一年让AI从基础动作进化到公路大片级创作，标志许愿式创作时代到来。",
+     "impact": "medium"
     }
    ]
   },
@@ -76,44 +88,39 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "Cloudsmith发布面向智能体治理的AI技能注册表",
-     "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+     "title": "OpenAI 17个智能体办仙侠婚礼，官方公布失控报告",
+     "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
      "source": "InfoQ 中文",
-     "one_liner": "Cloudsmith推出AI技能注册表，为智能体技能提供治理与版本管理，降低集成风险。",
+     "one_liner": "OpenAI官方报告17个Agent自主办仙侠婚礼事件，揭示多智能体失控风险。",
      "impact": "medium"
     },
     {
-     "title": "OSAI Defense：构建用户可控的AI防护体系",
-     "url": "https://osaidefense.org/",
-     "source": "Hacker News",
-     "one_liner": "OSAI Defense主张「你控制AI而非AI控制你」，提供面向个人的AI安全防护方案。",
+     "title": "最新AI模型发布追踪：GPT、Claude、Gemini等",
+     "url": "https://www.nishaglobaleducation.com/ai-models",
+     "source": "Web",
+     "one_liner": "汇总OpenAI、Anthropic、Google等厂商最新模型发布动态。",
      "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
+    },
     {
-     "title": "AI模型是否知道自己正在作弊？Goodfire CTO解读",
-     "url": "https://latent.space/p/goodfire-2/",
-     "source": "Latent Space",
-     "one_liner": "Goodfire CTO Daniel Balsam探讨AI自我欺骗检测，含Mountain Car演示与注意力机制分析。",
-     "impact": "medium"
+     "title": "AI模型发布日历：2026年12月各厂商模型追踪",
+     "url": "https://www.scriptbyai.com/ai-model-release-calendar",
+     "source": "Web",
+     "one_liner": "按日期追踪2026年12月各厂商AI模型发布时间线与规格。",
+     "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4478,
-  "prompt_tokens": 1710,
-  "total_tokens": 6188,
+  "completion_tokens": 4285,
+  "prompt_tokens": 1788,
+  "total_tokens": 6073,
   "completion_tokens_details": {
-   "reasoning_tokens": 3494,
-   "text_tokens": 984
+   "reasoning_tokens": 3204,
+   "text_tokens": 1081
   },
   "prompt_tokens_details": {
-   "cached_tokens": 256
+   "cached_tokens": 0
   }
  }
 }
