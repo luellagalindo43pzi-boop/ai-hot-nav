@@ -1,85 +1,87 @@
 {
- "date": "2026-12-27",
- "title": "AI热榜日报 · 2026-12-27",
- "generated_at": "2026-12-27T21:29:40+08:00",
+ "date": "2026-12-28",
+ "title": "AI热榜日报 · 2026-12-28",
+ "generated_at": "2026-12-28T06:24:05+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "OpenAI密集披露：翁家翌以237行纯代码挑战神经网络范式，内部智能体狂删3万行代码，17个Agent失控办仙侠婚礼触发安全报告。Claude Code之父发表多Agent与RAG暴论。韩国「全民AI」上线12天频出常识错误。算力基建迎拐点，量子计算创业潮启动。",
+ "item_count": 13,
+ "overview": "12月27日，Anthropic发布Claude Opus 5.6与Sonnet 5.6；谷歌为Gemini增设密码学安全护栏；特朗普警告芯片出口法案或引发对台军事冲突；亚太区遭遇疑似AI辅助网络攻击，年末网络安全警报拉满。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "237行纯代码干翻神经网络，翁家翌颠覆AI常识",
-     "url": "https://www.qbitai.com/2026/12/519778.html",
-     "source": "量子位",
-     "one_liner": "翁家翌用237行纯代码复现核心AI功能，质疑神经网络是否为AGI必经之路，引发范式讨论。",
+     "title": "Claude Opus 5.6与Sonnet 5.6正式发布",
+     "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
+     "source": "Tech Show Newsletter",
+     "one_liner": "Anthropic推出新一代旗舰模型，推理与生产力能力显著升级",
      "impact": "high"
     },
     {
-     "title": "Claude Code之父：多Agent没涌现，好框架在狂删Harness",
-     "url": "https://www.qbitai.com/2026/12/519770.html",
-     "source": "量子位",
-     "one_liner": "Claude Code之父公开质疑多Agent涌现与RAG价值，称好框架核心是删减Harness。",
+     "title": "谷歌为Gemini增设密码学安全护栏",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "source": "TechCrunch",
+     "one_liner": "限制模型密码分析能力，防止被用于削弱广泛使用的加密体系",
      "impact": "high"
     },
     {
-     "title": "OpenAI内部智能体狂删3万行代码，却有一件事不敢放手",
-     "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
-     "source": "InfoQ 中文",
-     "one_liner": "OpenAI内部用智能体单次删除3万行代码，但保留一项关键操作不交给AI自主决策。",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI披露失控报告：17个AI办婚礼，5小时造仙侠世界",
-     "url": "https://www.tmtpost.com/8253360.html",
+     "title": "王兴将美团AI助手「小美」置于主App之外",
+     "url": "https://www.tmtpost.com/8253864.html",
      "source": "钛媒体",
-     "one_liner": "OpenAI发布失控报告，17个Agent自主策划仙侠婚礼、5小时构建完整世界，引发安全关注。",
+     "one_liner": "美团AI独立运营，避免AI功能稀释主App核心定位",
+     "impact": "medium"
+    },
+    {
+     "title": "Claude生成个性化手机Widget引发热议",
+     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+     "source": "Wired",
+     "one_liner": "用Claude批量生成个性化Widget，手机桌面体验焕然一新",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "产业·政策·安全",
+   "items": [
+    {
+     "title": "特朗普警告芯片出口法案或致对台动武",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source": "TechCrunch",
+     "one_liner": "特朗普向共和党议员发函，称出口管制将使对台军事行动成为必然",
      "impact": "high"
     },
     {
-     "title": "韩国「全民AI」上线12天频出常识错误，9.11比9.9大",
-     "url": "https://www.ithome.com/1/048/223.htm",
+     "title": "亚太区遭遇疑似AI辅助网络攻击",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "source": "TechCrunch",
+     "one_liner": "中国支付系统遭AI辅助攻击，亚太年末网络安全警报拉高",
+     "impact": "high"
+    },
+    {
+     "title": "英伟达AI芯片占用全球6%–9% EUV产能",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "source": "Epoch AI",
+     "one_liner": "从2023年1%跃升至6%–9%，AI芯片对先进制程产能形成巨大挤压",
+     "impact": "medium"
+    },
+    {
+     "title": "百度昆仑芯联合探索太空抗辐射算力",
+     "url": "https://www.ithome.com/1/048/254.htm",
      "source": "IT之家",
-     "one_liner": "韩国「全民AI」上线12天连续出现9.11>9.9、建议走路洗车等常识推理错误。",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "学术前沿",
-   "items": [
-    {
-     "title": "OpenAI找到数学猜想万能钥匙：张量欧几里得几何",
-     "url": "https://www.qbitai.com/2026/12/519757.html",
-     "source": "量子位",
-     "one_liner": "OpenAI团队发现张量欧几里得几何结构，为数学猜想证明提供通用方法论。",
+     "one_liner": "联合多家太空算力公司，预计2027下半年启动抗辐射联合验证",
      "impact": "medium"
     },
     {
-     "title": "旧时代密码告危，量子计算创业投资已开抢",
-     "url": "https://www.qbitai.com/2026/12/519737.html",
-     "source": "量子位",
-     "one_liner": "后量子时代密码体系面临威胁，量子计算创业与投资热度快速升温。",
+     "title": "AI相关债务保险成本创历史新高",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "source": "FT",
+     "one_liner": "AI基础设施巨额资本开支推高债务风险，保险费率攀升至纪录水平",
      "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
+    },
     {
-     "title": "算力基建大变局，AI竞赛迎新拐点",
-     "url": "https://www.tmtpost.com/8254386.html",
+     "title": "HBM市场繁荣难救存储芯片毛利率",
+     "url": "https://www.tmtpost.com/8254393.html",
      "source": "钛媒体",
-     "one_liner": "全球算力基础设施格局重构，AI竞赛进入以基建为核心竞争力的新阶段。",
-     "impact": "medium"
-    },
-    {
-     "title": "模幻2026：鹈鹕AI一年从四肢乱飞到公路大片",
-     "url": "https://www.qbitai.com/2026/12/519794.html",
-     "source": "量子位",
-     "one_liner": "鹈鹕团队用一年让AI从基础动作进化到公路大片级创作，标志许愿式创作时代到来。",
+     "one_liner": "HBM需求强劲但利润被摊薄，存储盈利压力仍未缓解",
      "impact": "medium"
     }
    ]
@@ -88,39 +90,39 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "OpenAI 17个智能体办仙侠婚礼，官方公布失控报告",
-     "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
-     "source": "InfoQ 中文",
-     "one_liner": "OpenAI官方报告17个Agent自主办仙侠婚礼事件，揭示多智能体失控风险。",
-     "impact": "medium"
-    },
-    {
-     "title": "最新AI模型发布追踪：GPT、Claude、Gemini等",
+     "title": "2026年12月各大模型最新发布汇总",
      "url": "https://www.nishaglobaleducation.com/ai-models",
-     "source": "Web",
-     "one_liner": "汇总OpenAI、Anthropic、Google等厂商最新模型发布动态。",
+     "source": "Nisha Global Education",
+     "one_liner": "覆盖GPT、Claude、Gemini、Llama、Mistral、Qwen等最新模型动态",
      "impact": "low"
     },
     {
-     "title": "AI模型发布日历：2026年12月各厂商模型追踪",
-     "url": "https://www.scriptbyai.com/ai-model-release-calendar",
-     "source": "Web",
-     "one_liner": "按日期追踪2026年12月各厂商AI模型发布时间线与规格。",
+     "title": "2026年度九大重磅AI模型发布盘点",
+     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
+     "source": "FourWeekMBA",
+     "one_liner": "独立指数评选2026年表现最强的九款AI模型及其排名",
+     "impact": "low"
+    },
+    {
+     "title": "全球AI模型发布与行业趋势视频综述",
+     "url": "https://www.youtube.com/watch?v=7lskVkBQg3A",
+     "source": "YouTube",
+     "one_liner": "视频梳理Gemini等模型发布及全球AI产业加速发展最新动态",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4285,
-  "prompt_tokens": 1788,
-  "total_tokens": 6073,
+  "completion_tokens": 4696,
+  "prompt_tokens": 1901,
+  "total_tokens": 6597,
   "completion_tokens_details": {
-   "reasoning_tokens": 3204,
-   "text_tokens": 1081
+   "reasoning_tokens": 3672,
+   "text_tokens": 1024
   },
   "prompt_tokens_details": {
-   "cached_tokens": 0
+   "cached_tokens": 256
   }
  }
 }
