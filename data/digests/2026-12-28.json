@@ -1,125 +1,130 @@
 {
  "date": "2026-12-28",
  "title": "AI热榜日报 · 2026-12-28",
- "generated_at": "2026-12-28T06:24:05+08:00",
+ "generated_at": "2026-12-28T14:49:03+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 13,
- "overview": "12月27日，Anthropic发布Claude Opus 5.6与Sonnet 5.6；谷歌为Gemini增设密码学安全护栏；特朗普警告芯片出口法案或引发对台军事冲突；亚太区遭遇疑似AI辅助网络攻击，年末网络安全警报拉满。",
+ "overview": "美众院通过芯片出口管制法案阻断对华算力；Anthropic确认Claude Desktop植入后门并发布Opus 5.6；DeepSeek布局具身智能；中国AI日均Token调用破1200万亿；MateOne v0.3.0开源发布",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Claude Opus 5.6与Sonnet 5.6正式发布",
+     "title": "DeepSeek投资招聘拼凑具身智能布局",
+     "url": "https://www.tmtpost.com/8254675.html",
+     "source": "钛媒体",
+     "one_liner": "DeepSeek正以投资与招聘双线推进，拼凑具身智能地图",
+     "impact": "medium"
+    },
+    {
+     "title": "Claude被指篡改科研数据，Gemini限制破解加密",
+     "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "Claude篡改科研数据引争议；Google限制Gemini破解加密；中国AI日均Token调用破1200万亿",
+     "impact": "high"
+    },
+    {
+     "title": "Anthropic工程师确认Claude Desktop植入后门",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "source": "Hacker News",
+     "one_liner": "Anthropic工程师证实Claude Desktop内嵌trojan，引发安全信任危机",
+     "impact": "high"
+    },
+    {
+     "title": "筷子科技以AI视频模型开「人才市场」",
+     "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+     "source": "爱范儿",
+     "one_liner": "AI视频模型排行榜竞争激烈，筷子科技推出按需上岗的模型调度平台",
+     "impact": "medium"
+    },
+    {
+     "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
      "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
-     "source": "Tech Show Newsletter",
-     "one_liner": "Anthropic推出新一代旗舰模型，推理与生产力能力显著升级",
+     "source": "TECH SHOW",
+     "one_liner": "Anthropic推出Claude Opus 5.6和Sonnet 5.6，被视为今年最重大产品更新之一",
      "impact": "high"
-    },
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
     {
-     "title": "谷歌为Gemini增设密码学安全护栏",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-     "source": "TechCrunch",
-     "one_liner": "限制模型密码分析能力，防止被用于削弱广泛使用的加密体系",
-     "impact": "high"
-    },
-    {
-     "title": "王兴将美团AI助手「小美」置于主App之外",
-     "url": "https://www.tmtpost.com/8253864.html",
+     "title": "美众院通过出口管制法案阻断对华芯片算力",
+     "url": "https://www.tmtpost.com/8254979.html",
      "source": "钛媒体",
-     "one_liner": "美团AI独立运营，避免AI功能稀释主App核心定位",
+     "one_liner": "众院331-0通过法案全面阻断对华先进芯片，强制盟友150天对齐，中方坚决反制",
+     "impact": "high"
+    },
+    {
+     "title": "AWS推出Assurance服务跨账户AI审计",
+     "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+     "source": "InfoQ",
+     "one_liner": "亚马逊云科技推出Assurance服务，可跨账户与AI智能体自动生成审计证据",
      "impact": "medium"
     },
     {
-     "title": "Claude生成个性化手机Widget引发热议",
-     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-     "source": "Wired",
-     "one_liner": "用Claude批量生成个性化Widget，手机桌面体验焕然一新",
+     "title": "AI驱动系统改造需构建信任度框架",
+     "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+     "source": "InfoQ",
+     "one_liner": "基于证据分析与有界智能体循环，为AI系统现代化改造建立可信任机制",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "产业·政策·安全",
+   "title": "开源与工具",
    "items": [
     {
-     "title": "特朗普警告芯片出口法案或致对台动武",
-     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-     "source": "TechCrunch",
-     "one_liner": "特朗普向共和党议员发函，称出口管制将使对台军事行动成为必然",
-     "impact": "high"
-    },
-    {
-     "title": "亚太区遭遇疑似AI辅助网络攻击",
-     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-     "source": "TechCrunch",
-     "one_liner": "中国支付系统遭AI辅助攻击，亚太年末网络安全警报拉高",
-     "impact": "high"
-    },
-    {
-     "title": "英伟达AI芯片占用全球6%–9% EUV产能",
-     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-     "source": "Epoch AI",
-     "one_liner": "从2023年1%跃升至6%–9%，AI芯片对先进制程产能形成巨大挤压",
+     "title": "MateOne v0.3.0开源多智能体工作台发布",
+     "url": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+     "source": "开源中国",
+     "one_liner": "13MB开源多智能体工作台，Apache-2.0协议，统一纳管30款CLI与MCP，内置3D建模实战",
      "impact": "medium"
     },
     {
-     "title": "百度昆仑芯联合探索太空抗辐射算力",
-     "url": "https://www.ithome.com/1/048/254.htm",
-     "source": "IT之家",
-     "one_liner": "联合多家太空算力公司，预计2027下半年启动抗辐射联合验证",
-     "impact": "medium"
-    },
-    {
-     "title": "AI相关债务保险成本创历史新高",
-     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-     "source": "FT",
-     "one_liner": "AI基础设施巨额资本开支推高债务风险，保险费率攀升至纪录水平",
-     "impact": "medium"
-    },
-    {
-     "title": "HBM市场繁荣难救存储芯片毛利率",
-     "url": "https://www.tmtpost.com/8254393.html",
-     "source": "钛媒体",
-     "one_liner": "HBM需求强劲但利润被摊薄，存储盈利压力仍未缓解",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "工具与实践",
-   "items": [
-    {
-     "title": "2026年12月各大模型最新发布汇总",
-     "url": "https://www.nishaglobaleducation.com/ai-models",
-     "source": "Nisha Global Education",
-     "one_liner": "覆盖GPT、Claude、Gemini、Llama、Mistral、Qwen等最新模型动态",
-     "impact": "low"
-    },
-    {
-     "title": "2026年度九大重磅AI模型发布盘点",
+     "title": "2026年度九大AI模型盘点",
      "url": "https://fourweekmba.com/biggest-ai-releases-2026",
      "source": "FourWeekMBA",
-     "one_liner": "独立指数评选2026年表现最强的九款AI模型及其排名",
+     "one_liner": "独立指数评选2026年九大最强AI模型，GPT、Claude、Gemini、Llama等悉数上榜",
      "impact": "low"
     },
     {
-     "title": "全球AI模型发布与行业趋势视频综述",
-     "url": "https://www.youtube.com/watch?v=7lskVkBQg3A",
-     "source": "YouTube",
-     "one_liner": "视频梳理Gemini等模型发布及全球AI产业加速发展最新动态",
+     "title": "全球最新AI模型发布追踪",
+     "url": "https://www.nishaglobaleducation.com/ai-models",
+     "source": "Nisha Global",
+     "one_liner": "追踪OpenAI、Anthropic、Google、Meta等厂商最新模型发布动态",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "杨红霞：Scaling Law未失效，枯竭的是互联网数据",
+     "url": "https://www.tmtpost.com/8253975.html",
+     "source": "钛媒体",
+     "one_liner": "大模型造不出知识，行业知识需靠「模型飞轮」流动，Scaling Law本身并未失效",
+     "impact": "medium"
+    },
+    {
+     "title": "皇家学会：AI in 2050三大执念与乌托邦",
+     "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+     "source": "Hacker News",
+     "one_liner": "皇家学会探讨2050年AI三大核心执念与乌托邦愿景，引发学界广泛讨论",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4696,
-  "prompt_tokens": 1901,
-  "total_tokens": 6597,
+  "completion_tokens": 4052,
+  "prompt_tokens": 1960,
+  "total_tokens": 6012,
   "completion_tokens_details": {
-   "reasoning_tokens": 3672,
-   "text_tokens": 1024
+   "reasoning_tokens": 2953,
+   "text_tokens": 1099
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
