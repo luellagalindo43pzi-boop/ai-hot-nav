@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-29",
+ "title": "AI热榜日报 · 2026-12-29",
+ "generated_at": "2026-12-29T06:36:14+08:00",
+ "model": "Agnes AI · agnes-2.5-flash",
+ "item_count": 12,
+ "overview": "腾讯混元发布物理智能体Hypa、OpenAI宣称完整证明BSD猜想并发8篇论文、OpenAI被曝明年销售自研芯片靠广告覆盖免费用户、谷歌锁定Gemini数学红线、MiniMax公开AI管家Bunny架构、360发布金融行业AI安全防护方案。",
+ "sections": [
+  {
+   "title": "大模型与产品",
+   "items": [
+    {
+     "title": "腾讯混元发布物理世界智能体Hypa",
+     "url": "https://www.ithome.com/1/048/787.htm",
+     "source": "IT之家",
+     "one_liner": "混元将通用AI智能体拓展至物理世界，探索操控机器人的新方法",
+     "impact": "high"
+    },
+    {
+     "title": "OpenAI连发8篇论文宣称完整证明BSD猜想",
+     "url": "https://www.qbitai.com/2026/12/519877.html",
+     "source": "量子位",
+     "one_liner": "6天从弱BSD推进到强BSD，解题范围超原版要求",
+     "impact": "high"
+    },
+    {
+     "title": "谷歌给Gemini数学能力上锁设三条红线",
+     "url": "https://www.qbitai.com/2026/12/519945.html",
+     "source": "量子位",
+     "one_liner": "巨头集体拉闸，触碰三条数学红线直接拒答",
+     "impact": "medium"
+    },
+    {
+     "title": "MiniMax公开AI管家Bunny底层架构",
+     "url": "https://www.qbitai.com/2026/12/519897.html",
+     "source": "量子位",
+     "one_liner": "一条主对话持续数月，最多同时推进20项独立任务",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "产业·投融资·政策",
+   "items": [
+    {
+     "title": "OpenAI被曝明年销售自研芯片广告覆盖免费用户",
+     "url": "https://www.ithome.com/1/048/782.htm",
+     "source": "IT之家",
+     "one_liner": "FT报道OpenAI投资者称估值需超1万亿美元，广告收入拟覆盖全球免费用户成本",
+     "impact": "high"
+    },
+    {
+     "title": "风投与高管谈OpenAI扩张下创业者5条启示",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "source": "TechCrunch AI",
+     "one_liner": "OpenAI与Anthropic进军新市场，VC和高管分享AI创业者生存策略",
+     "impact": "medium"
+    },
+    {
+     "title": "360起底打金攻击发布金融AI安全方案",
+     "url": "https://www.qbitai.com/2026/12/519893.html",
+     "source": "量子位",
+     "one_liner": "首次揭示打金攻击，大幅压缩企业应急处置时间窗口",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "腾讯云发布企业级Token治理实践指南",
+     "url": "https://www.qbitai.com/2026/12/519889.html",
+     "source": "量子位",
+     "one_liner": "20%任务吃掉80%Token预算，拆解企业AI消耗来源按任务算账",
+     "impact": "medium"
+    },
+    {
+     "title": "OpenAI复盘17个agent的意外行为",
+     "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+     "source": "开源中国",
+     "one_liner": "agent们给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+     "impact": "medium"
+    },
+    {
+     "title": "JiuwenRouter拿下模型路由双榜第一",
+     "url": "https://www.qbitai.com/2026/12/519915.html",
+     "source": "量子位",
+     "one_liner": "质量不降前提下显著降本，成本节省率最高达66.5%",
+     "impact": "low"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "2026年九大AI模型发布盘点",
+     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
+     "source": "FourWeekMBA",
+     "one_liner": "独立指数评选出2026年取得第一的九个模型",
+     "impact": "low"
+    },
+    {
+     "title": "最新AI模型发布追踪GPT到Qwen",
+     "url": "https://www.nishaglobaleducation.com/ai-models",
+     "source": "NishaGlobalEducation",
+     "one_liner": "汇总OpenAI、Anthropic等厂商官方渠道最新模型动态",
+     "impact": "low"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "completion_tokens": 3557,
+  "prompt_tokens": 2015,
+  "total_tokens": 5572,
+  "completion_tokens_details": {
+   "reasoning_tokens": 2609,
+   "text_tokens": 948
+  },
+  "prompt_tokens_details": {
+   "cached_tokens": 256
+  }
+ }
+}
