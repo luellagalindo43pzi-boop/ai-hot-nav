@@ -1,60 +1,67 @@
 {
- "date": "2026-12-29",
- "title": "AI热榜日报 · 2026-12-29",
- "generated_at": "2026-12-29T15:17:41+08:00",
+ "date": "2026-12-30",
+ "title": "AI热榜日报 · 2026-12-30",
+ "generated_at": "2026-12-30T04:04:35+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 13,
- "overview": "OpenAI连发8篇2478页论文剑指七大数学难题；大模型进入「小步快跑」迭代时代；Anthropic开发者情绪低迷而$ANT市值破2万亿；三星部署办公AI智能体「角宿一」；国产AI在电池电解液筛选、哈勃图像增强等科研场景加速落地。",
+ "item_count": 12,
+ "overview": "12月29日AI动态：Sand.ai开源MAGI-2视频模型并适配国产算力；OpenAI推出iPhone端App开发功能；国产大模型市场份额突破八成、使用成本持续下降；Nvidia投资超百家AI初创；智元具身智能强调部署护城河；Coding Agent记忆方案从向量库转向本地Markdown。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "大模型进入「小步快跑」生态竞速时代",
-     "url": "https://www.tmtpost.com/8255098.html",
-     "source": "钛媒体",
-     "one_liner": "大模型竞争从参数规模转向迭代速度，生态竞速成行业主旋律",
+     "title": "Sand.ai开源MAGI-2，国产算力快速适配",
+     "url": "https://www.qbitai.com/2026/12/520025.html",
+     "source": "量子位",
+     "one_liner": "MAGI-2放出全套代码权重，视频生成模型新标杆，国产算力可快速适配",
      "impact": "high"
     },
     {
-     "title": "2026年度九大旗舰模型发布盘点",
+     "title": "OpenAI新功能：iPhone直接开发App",
+     "url": "https://www.qbitai.com/2026/12/520014.html",
+     "source": "量子位",
+     "one_liner": "OpenAI将编程门槛再降一档，无需Mac即可用iPhone完成App开发",
+     "impact": "medium"
+    },
+    {
+     "title": "国产大模型份额破八成，使用成本持续下探",
+     "url": "https://www.tmtpost.com/8255757.html",
+     "source": "钛媒体",
+     "one_liner": "挤完泡沫后应用层迎新一轮增长，国产份额超80%，成本竞争加剧",
+     "impact": "high"
+    },
+    {
+     "title": "2026年度九大头部AI模型盘点",
      "url": "https://fourweekmba.com/biggest-ai-releases-2026",
      "source": "FourWeekMBA",
-     "one_liner": "独立榜单评选2026年9款登顶模型，覆盖多模态与推理赛道",
-     "impact": "medium"
-    },
-    {
-     "title": "LLM市场追踪：508个模型来自69家提供商",
-     "url": "https://lmmarketcap.com/llm-updates",
-     "source": "LM Market Cap",
-     "one_liner": "12月LLM更新追踪，记录最新模型发布与提供商动态",
-     "impact": "medium"
-    },
-    {
-     "title": "Claude科研猜想曝光中国药企肾病新药方向",
-     "url": "https://www.qbitai.com/2026/12/519838.html",
-     "source": "量子位",
-     "one_liner": "7款在研1款上市，Claude辅助构建肾病新药研发矩阵",
+     "one_liner": "独立榜单评选2026年登顶九款模型，覆盖多模态与推理赛道",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "学术前沿",
+   "title": "开源与GitHub",
    "items": [
     {
-     "title": "OpenAI连发8篇论文剑指世界七大数学难题",
-     "url": "https://www.tmtpost.com/8256147.html",
-     "source": "钛媒体",
-     "one_liner": "8篇关联手稿共2478页，瞄准未解数学难题",
-     "impact": "high"
+     "title": "国产AI大模型发展现状调查（9厂8测16模）",
+     "url": "https://www.v2ex.com/t/1268626",
+     "source": "V2EX",
+     "one_liner": "覆盖9家厂商8次实测16款模型，2026年度国产大模型观察报告",
+     "impact": "medium"
     },
     {
-     "title": "国产AI赋能科研：电池电解液筛选与哈勃图像增强",
-     "url": "https://www.qbitai.com/2026/12/519851.html",
-     "source": "量子位",
-     "one_liner": "AI助力汽车电池电解液筛选及哈勃老照片清晰度提升",
-     "impact": "medium"
+     "title": "12月LLM模型发布与厂商动态汇总",
+     "url": "https://lmmarketcap.com/llm-updates",
+     "source": "LM Market Cap",
+     "one_liner": "汇总12月各厂商模型发布与版本更新，含DeepSeek-V4.1-Flash等",
+     "impact": "low"
+    },
+    {
+     "title": "12月最新AI模型发布追踪",
+     "url": "https://aireleasetracker.com/latest?model=DeepSeek-V4.1-Flash",
+     "source": "AI Release Tracker",
+     "one_liner": "持续追踪OpenAI、Anthropic、Google等最新模型发布动态",
+     "impact": "low"
     }
    ]
   },
@@ -62,69 +69,55 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "Anthropic开发者情绪低迷，$ANT市值突破2万亿",
-     "url": "https://latent.space/p/ainews-declaude/",
-     "source": "Latent Space",
-     "one_liner": "Gergely Orosz卸载Claude桌面版，开发者社区负面情绪蔓延",
+     "title": "Nvidia 2023以来最大规模AI初创投资",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "source": "TechCrunch AI",
+     "one_liner": "Nvidia以暴涨财富投资超百家AI初创，覆盖实验室到机器人",
      "impact": "high"
     },
     {
-     "title": "三星电子部署办公AI智能体「角宿一」",
-     "url": "https://www.ithome.com/1/049/099.htm",
-     "source": "IT之家",
-     "one_liner": "三星DX部门引入Spica智能体，自动处理重复性办公任务",
+     "title": "智元姚卯青：规模化部署已成护城河",
+     "url": "https://www.tmtpost.com/8255718.html",
+     "source": "钛媒体",
+     "one_liner": "2026上半年具身智能由技术叙事转向部署叙事，规模化成核心壁垒",
      "impact": "medium"
     },
     {
-     "title": "TECH SHOW发布12月AI产业月报",
-     "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
-     "source": "TECH SHOW",
-     "one_liner": "AI行业进入关键转折期，报告梳理12月核心产业动态",
-     "impact": "low"
+     "title": "LibTV、updream与即梦重塑视频模型供应格局",
+     "url": "https://www.tmtpost.com/8256717.html",
+     "source": "钛媒体",
+     "one_liner": "AI视频行业走向成熟形态，头部工具链厂商成为新时代供应商",
+     "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与工具实践",
+   "title": "工具与实践",
    "items": [
     {
-     "title": "JeeSite V5.20.1发布：新增AI IDE与智能体",
-     "url": "https://www.oschina.net/news/504601",
-     "source": "开源中国",
-     "one_liner": "新增AI辅助开发规则、对话分页、模型热切换等体验优化",
+     "title": "DeepSeek作者谈华为卡与「人类黄金时代」",
+     "url": "https://www.qbitai.com/2026/12/519988.html",
+     "source": "量子位",
+     "one_liner": "「Agent一天地上一年」，今年来了好多华为卡，算力生态加速",
      "impact": "medium"
     },
     {
-     "title": "V2EX热议：2027年开发者工作流全面AI化",
-     "url": "https://www.v2ex.com/t/1268502",
+     "title": "Coding Agent长期记忆：从向量库回到本地Markdown",
+     "url": "https://www.v2ex.com/t/1268616",
      "source": "V2EX",
-     "one_liner": "PRD用ChatGPT、UI用AI生图，手动敲代码已成少数",
-     "impact": "medium"
-    },
-    {
-     "title": "谷歌70条AI使用技巧走红，一招年省2800元",
-     "url": "https://www.qbitai.com/2026/12/519825.html",
-     "source": "量子位",
-     "one_liner": "高效AI使用技巧合集，单条技巧即可年省2800元",
-     "impact": "low"
-    },
-    {
-     "title": "AI解决马桶水溅屁股的「世纪难题」",
-     "url": "https://www.qbitai.com/2026/12/519809.html",
-     "source": "量子位",
-     "one_liner": "AI优化马桶水流设计，从工程角度解决溅水问题",
+     "one_liner": "多项目并行时外挂向量检索不如本地Markdown，实测体会分享",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3739,
-  "prompt_tokens": 1871,
-  "total_tokens": 5610,
+  "completion_tokens": 3740,
+  "prompt_tokens": 1935,
+  "total_tokens": 5675,
   "completion_tokens_details": {
-   "reasoning_tokens": 2740,
-   "text_tokens": 999
+   "reasoning_tokens": 2777,
+   "text_tokens": 963
   },
   "prompt_tokens_details": {
    "cached_tokens": 256
