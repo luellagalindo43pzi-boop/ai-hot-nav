@@ -1,86 +1,86 @@
 {
- "date": "2026-12-30",
- "title": "AI热榜日报 · 2026-12-30",
- "generated_at": "2026-12-30T14:41:40+08:00",
+ "date": "2026-12-31",
+ "title": "AI热榜日报 · 2026-12-31",
+ "generated_at": "2026-12-31T03:40:03+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
  "item_count": 11,
- "overview": "Anthropic因「间谍软件」事件遭1.8万GitHub仓库MITNC集体抵制；小米发布Xiaomi-Robotics-2通用机器人基座模型；全球首个通用物理基础模型实现仿真提速1000倍；openPangu开源昇腾950训推全链路。",
+ "overview": "OpenAI发布前沿模型GPT-Ada聚焦芯片设计与企业科研合作；小米推出通用机器人基座模型Xiaomi-Robotics-2；月之暗面Kimi Flash定价拉平DeepSeek；智谱等国产大模型推进芯片适配；360发布AI全自动防御体系。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Anthropic被曝植入「间谍软件」抓账号倒卖",
-     "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
-     "source": "InfoQ 中文",
-     "one_liner": "Anthropic被指在Claude中植入监控代码用于账号倒卖，OpenAI也被曝曾动过类似念头",
+     "title": "OpenAI推出GPT-Ada：能造芯片不开放公众",
+     "url": "http://www.geekpark.net/news/376141",
+     "source": "极客公园",
+     "one_liner": "OpenAI发布面向企业和科研机构的前沿模型GPT-Ada，可造芯片、重写内核，不向公众开放。",
      "impact": "high"
+    },
+    {
+     "title": "Opus 5.6与GPT-6.3发布引发剪辑师危机",
+     "url": "http://www.geekpark.net/news/376029",
+     "source": "极客公园",
+     "one_liner": "OpenAI和Anthropic用视频展示新模型编程能力，剪辑师岗位面临AI替代压力。",
+     "impact": "medium"
+    },
+    {
+     "title": "Kimi Flash实测：定价拉平DeepSeek",
+     "url": "http://www.geekpark.net/news/376140",
+     "source": "极客公园",
+     "one_liner": "月之暗面正式发布K3.2 Flash，定价与DeepSeek看齐，补齐小模型能力缺口。",
+     "impact": "medium"
     },
     {
      "title": "小米发布Xiaomi-Robotics-2通用机器人基座模型",
-     "url": "https://www.ithome.com/1/049/685.htm",
-     "source": "IT之家",
-     "one_liner": "开放场景开箱即用，连续自主作业20小时，完成折叠3294个料箱",
-     "impact": "high"
-    },
-    {
-     "title": "全球首个通用物理基础模型：仿真提速1000倍",
-     "url": "https://www.qbitai.com/2026/12/519952.html",
+     "url": "https://www.qbitai.com/2026/12/520099.html",
      "source": "量子位",
-     "one_liner": "打通设计、仿真、制造全闭环，工业仿真迎来Scaling新维度",
+     "one_liner": "小米发布国内首个真实场景开箱即用的通用机器人基座模型，走向真实世界。",
+     "impact": "high"
+    }
+   ]
+  },
+  {
+   "title": "产业·芯片·政策",
+   "items": [
+    {
+     "title": "智谱等国产大模型推进芯片适配将有好消息",
+     "url": "https://www.ithome.com/1/050/053.htm",
+     "source": "IT之家",
+     "one_liner": "据玉渊潭天报道，智谱等国产大模型企业推进国产芯片适配，实际开发中已取得成效。",
      "impact": "high"
     },
     {
-     "title": "Google盘点2026年60大AI产品发布",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-     "source": "Google AI Blog",
-     "one_liner": "按月时间线回顾含Gemini 4在内的2026年重要AI产品与模型发布",
+     "title": "周鸿祎：智能体将成网络攻防主体",
+     "url": "https://www.qbitai.com/2026/12/520070.html",
+     "source": "量子位",
+     "one_liner": "360就银企直联系统遭AI攻击举办说明会，推出AI全自动防御体系应对智能体攻防。",
+     "impact": "medium"
+    },
+    {
+     "title": "自变量要给造机器人的同行卖大脑",
+     "url": "http://www.geekpark.net/news/376052",
+     "source": "极客公园",
+     "one_liner": "具身智能开始走大语言模型路径，自变量为机器人公司提供通用AI大脑能力。",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "开源与GitHub",
+   "title": "开源与生态",
    "items": [
     {
-     "title": "1.8万GitHub仓库采用MITNC许可抵制Anthropic",
-     "url": "https://www.ithome.com/1/049/686.htm",
-     "source": "IT之家",
-     "one_liner": "截至12月29日，17902个公开仓库转向MITNC协议，开发者以代码库表达不满",
-     "impact": "high"
-    },
-    {
-     "title": "openPangu打通昇腾950与A3训推全流程并开源",
-     "url": "https://www.ithome.com/1/049/681.htm",
-     "source": "IT之家",
-     "one_liner": "历时40天接力，6大代码仓开源，昇腾CANN训推全链路实践正式开放",
-     "impact": "medium"
-    },
-    {
-     "title": "开源Rust工作台MateOne v0.3.2统一纳管30款AI CLI",
-     "url": "https://www.oschina.net/news/504635",
-     "source": "开源中国",
-     "one_liner": "内置替代IDEA、Navicat、Postman、K8s的全套研发面板",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
-    {
-     "title": "太初元碁助力三大低空技术成果在深圳发布",
-     "url": "https://www.qbitai.com/2026/12/519961.html",
+     "title": "Anthropic封开源作者引争议",
+     "url": "https://www.qbitai.com/2026/12/520049.html",
      "source": "量子位",
-     "one_liner": "国产算力筑基低空经济，三大技术成果落地深圳",
+     "one_liner": "A社被指白嫖开源工具后封禁作者，AlphaFold2作者质疑Claude存在泄密风险。",
      "impact": "medium"
     },
     {
-     "title": "科技巨头高薪招公关说服社区居民接纳数据中心",
-     "url": "https://www.ithome.com/1/049/682.htm",
-     "source": "IT之家",
-     "one_liner": "Anthropic、OpenAI等竞相招聘公关人才，应对居民反对数据中心落户",
-     "impact": "medium"
+     "title": "B站AI无限竞技场：00后创作者占比超五成",
+     "url": "https://www.qbitai.com/2026/12/520088.html",
+     "source": "量子位",
+     "one_liner": "B站发布2026 AI测评趋势，00后创作者占比超五成，生活兴趣类测评更受青睐。",
+     "impact": "low"
     }
    ]
   },
@@ -88,32 +88,32 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "RoboScience发布Dodopod咚咚包：免费开放",
-     "url": "https://www.qbitai.com/2026/12/519999.html",
+     "title": "OpenAI初代机器人负责人转向大模型写代码",
+     "url": "https://www.qbitai.com/2026/12/520043.html",
      "source": "量子位",
-     "one_liner": "三步教机器人新本领，人人可创造机器人新玩法",
-     "impact": "low"
+     "one_liner": "端到端学习十年不如让大模型替人写代码，OpenAI初代机器人负责人公开「倒戈」。",
+     "impact": "medium"
     },
     {
-     "title": "2026年最大AI发布：独立榜单九款模型上榜",
-     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
-     "source": "FourWeekMBA",
-     "one_liner": "基于独立指数评选出2026年最具影响力的九款AI模型",
+     "title": "30天44个AI模型发布，追踪数据分歧",
+     "url": "https://tech-insider.org/ai-model-releases-44-in-30-days-trackers-disagree-december",
+     "source": "tech-insider.org",
+     "one_liner": "12月30天内追踪到44个AI模型发布，各追踪器对「发布」定义不同导致数据分歧。",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 5406,
-  "prompt_tokens": 2064,
-  "total_tokens": 7470,
+  "completion_tokens": 4619,
+  "prompt_tokens": 2082,
+  "total_tokens": 6701,
   "completion_tokens_details": {
-   "reasoning_tokens": 4477,
-   "text_tokens": 929
+   "reasoning_tokens": 3662,
+   "text_tokens": 957
   },
   "prompt_tokens_details": {
-   "cached_tokens": 0
+   "cached_tokens": 256
   }
  }
 }
