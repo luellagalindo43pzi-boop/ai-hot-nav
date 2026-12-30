@@ -1,40 +1,40 @@
 {
  "date": "2026-12-30",
  "title": "AI热榜日报 · 2026-12-30",
- "generated_at": "2026-12-30T04:04:35+08:00",
+ "generated_at": "2026-12-30T14:41:40+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 12,
- "overview": "12月29日AI动态：Sand.ai开源MAGI-2视频模型并适配国产算力；OpenAI推出iPhone端App开发功能；国产大模型市场份额突破八成、使用成本持续下降；Nvidia投资超百家AI初创；智元具身智能强调部署护城河；Coding Agent记忆方案从向量库转向本地Markdown。",
+ "item_count": 11,
+ "overview": "Anthropic因「间谍软件」事件遭1.8万GitHub仓库MITNC集体抵制；小米发布Xiaomi-Robotics-2通用机器人基座模型；全球首个通用物理基础模型实现仿真提速1000倍；openPangu开源昇腾950训推全链路。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "Sand.ai开源MAGI-2，国产算力快速适配",
-     "url": "https://www.qbitai.com/2026/12/520025.html",
-     "source": "量子位",
-     "one_liner": "MAGI-2放出全套代码权重，视频生成模型新标杆，国产算力可快速适配",
+     "title": "Anthropic被曝植入「间谍软件」抓账号倒卖",
+     "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+     "source": "InfoQ 中文",
+     "one_liner": "Anthropic被指在Claude中植入监控代码用于账号倒卖，OpenAI也被曝曾动过类似念头",
      "impact": "high"
     },
     {
-     "title": "OpenAI新功能：iPhone直接开发App",
-     "url": "https://www.qbitai.com/2026/12/520014.html",
-     "source": "量子位",
-     "one_liner": "OpenAI将编程门槛再降一档，无需Mac即可用iPhone完成App开发",
-     "impact": "medium"
-    },
-    {
-     "title": "国产大模型份额破八成，使用成本持续下探",
-     "url": "https://www.tmtpost.com/8255757.html",
-     "source": "钛媒体",
-     "one_liner": "挤完泡沫后应用层迎新一轮增长，国产份额超80%，成本竞争加剧",
+     "title": "小米发布Xiaomi-Robotics-2通用机器人基座模型",
+     "url": "https://www.ithome.com/1/049/685.htm",
+     "source": "IT之家",
+     "one_liner": "开放场景开箱即用，连续自主作业20小时，完成折叠3294个料箱",
      "impact": "high"
     },
     {
-     "title": "2026年度九大头部AI模型盘点",
-     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
-     "source": "FourWeekMBA",
-     "one_liner": "独立榜单评选2026年登顶九款模型，覆盖多模态与推理赛道",
+     "title": "全球首个通用物理基础模型：仿真提速1000倍",
+     "url": "https://www.qbitai.com/2026/12/519952.html",
+     "source": "量子位",
+     "one_liner": "打通设计、仿真、制造全闭环，工业仿真迎来Scaling新维度",
+     "impact": "high"
+    },
+    {
+     "title": "Google盘点2026年60大AI产品发布",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "source": "Google AI Blog",
+     "one_liner": "按月时间线回顾含Gemini 4在内的2026年重要AI产品与模型发布",
      "impact": "medium"
     }
    ]
@@ -43,25 +43,25 @@
    "title": "开源与GitHub",
    "items": [
     {
-     "title": "国产AI大模型发展现状调查（9厂8测16模）",
-     "url": "https://www.v2ex.com/t/1268626",
-     "source": "V2EX",
-     "one_liner": "覆盖9家厂商8次实测16款模型，2026年度国产大模型观察报告",
+     "title": "1.8万GitHub仓库采用MITNC许可抵制Anthropic",
+     "url": "https://www.ithome.com/1/049/686.htm",
+     "source": "IT之家",
+     "one_liner": "截至12月29日，17902个公开仓库转向MITNC协议，开发者以代码库表达不满",
+     "impact": "high"
+    },
+    {
+     "title": "openPangu打通昇腾950与A3训推全流程并开源",
+     "url": "https://www.ithome.com/1/049/681.htm",
+     "source": "IT之家",
+     "one_liner": "历时40天接力，6大代码仓开源，昇腾CANN训推全链路实践正式开放",
      "impact": "medium"
     },
     {
-     "title": "12月LLM模型发布与厂商动态汇总",
-     "url": "https://lmmarketcap.com/llm-updates",
-     "source": "LM Market Cap",
-     "one_liner": "汇总12月各厂商模型发布与版本更新，含DeepSeek-V4.1-Flash等",
-     "impact": "low"
-    },
-    {
-     "title": "12月最新AI模型发布追踪",
-     "url": "https://aireleasetracker.com/latest?model=DeepSeek-V4.1-Flash",
-     "source": "AI Release Tracker",
-     "one_liner": "持续追踪OpenAI、Anthropic、Google等最新模型发布动态",
-     "impact": "low"
+     "title": "开源Rust工作台MateOne v0.3.2统一纳管30款AI CLI",
+     "url": "https://www.oschina.net/news/504635",
+     "source": "开源中国",
+     "one_liner": "内置替代IDEA、Navicat、Postman、K8s的全套研发面板",
+     "impact": "medium"
     }
    ]
   },
@@ -69,24 +69,17 @@
    "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "Nvidia 2023以来最大规模AI初创投资",
-     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-     "source": "TechCrunch AI",
-     "one_liner": "Nvidia以暴涨财富投资超百家AI初创，覆盖实验室到机器人",
-     "impact": "high"
-    },
-    {
-     "title": "智元姚卯青：规模化部署已成护城河",
-     "url": "https://www.tmtpost.com/8255718.html",
-     "source": "钛媒体",
-     "one_liner": "2026上半年具身智能由技术叙事转向部署叙事，规模化成核心壁垒",
+     "title": "太初元碁助力三大低空技术成果在深圳发布",
+     "url": "https://www.qbitai.com/2026/12/519961.html",
+     "source": "量子位",
+     "one_liner": "国产算力筑基低空经济，三大技术成果落地深圳",
      "impact": "medium"
     },
     {
-     "title": "LibTV、updream与即梦重塑视频模型供应格局",
-     "url": "https://www.tmtpost.com/8256717.html",
-     "source": "钛媒体",
-     "one_liner": "AI视频行业走向成熟形态，头部工具链厂商成为新时代供应商",
+     "title": "科技巨头高薪招公关说服社区居民接纳数据中心",
+     "url": "https://www.ithome.com/1/049/682.htm",
+     "source": "IT之家",
+     "one_liner": "Anthropic、OpenAI等竞相招聘公关人才，应对居民反对数据中心落户",
      "impact": "medium"
     }
    ]
@@ -95,32 +88,32 @@
    "title": "工具与实践",
    "items": [
     {
-     "title": "DeepSeek作者谈华为卡与「人类黄金时代」",
-     "url": "https://www.qbitai.com/2026/12/519988.html",
+     "title": "RoboScience发布Dodopod咚咚包：免费开放",
+     "url": "https://www.qbitai.com/2026/12/519999.html",
      "source": "量子位",
-     "one_liner": "「Agent一天地上一年」，今年来了好多华为卡，算力生态加速",
-     "impact": "medium"
+     "one_liner": "三步教机器人新本领，人人可创造机器人新玩法",
+     "impact": "low"
     },
     {
-     "title": "Coding Agent长期记忆：从向量库回到本地Markdown",
-     "url": "https://www.v2ex.com/t/1268616",
-     "source": "V2EX",
-     "one_liner": "多项目并行时外挂向量检索不如本地Markdown，实测体会分享",
+     "title": "2026年最大AI发布：独立榜单九款模型上榜",
+     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
+     "source": "FourWeekMBA",
+     "one_liner": "基于独立指数评选出2026年最具影响力的九款AI模型",
      "impact": "low"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 3740,
-  "prompt_tokens": 1935,
-  "total_tokens": 5675,
+  "completion_tokens": 5406,
+  "prompt_tokens": 2064,
+  "total_tokens": 7470,
   "completion_tokens_details": {
-   "reasoning_tokens": 2777,
-   "text_tokens": 963
+   "reasoning_tokens": 4477,
+   "text_tokens": 929
   },
   "prompt_tokens_details": {
-   "cached_tokens": 256
+   "cached_tokens": 0
   }
  }
 }
