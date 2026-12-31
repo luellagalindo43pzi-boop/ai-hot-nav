@@ -1,116 +1,137 @@
 {
- "date": "2026-12-31",
- "title": "AI热榜日报 · 2026-12-31",
- "generated_at": "2026-12-31T14:37:16+08:00",
+ "date": "2027-01-01",
+ "title": "AI热榜日报 · 2027-01-01",
+ "generated_at": "2027-01-01T03:57:07+08:00",
  "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 11,
- "overview": "12月31日AI要闻：具身模型「支楞」实现200+任务零样本泛化、89倍效率超越GPT-Ada；SpaceX被传蒸馏Claude训练Grok，马斯克炮轰媒体；Google遭网络攻击致Carbon模型数据被盗；超1.8万GitHub仓库采用「拒绝Claude」许可证。",
+ "item_count": 14,
+ "overview": "华为昇腾Atlas 650E深度适配DeepSeek-V4.1-Flash，单卡解码突破5000 tokens/s；ChatGPT桌面端被曝非预期上传本地代码，隐私争议发酵；OpenAI推iPhone一句话生成App；400台机器人落地，具身智能进入「干中学」分水岭。",
  "sections": [
   {
    "title": "大模型与产品",
    "items": [
     {
-     "title": "具身模型「支楞」200+任务零样本泛化，89倍效率硬刚GPT-Ada",
-     "url": "https://www.qbitai.com/2026/12/520277.html",
-     "source": "量子位",
-     "one_liner": "具身模型「支楞」在多任务零样本泛化与推理效率上大幅超越GPT-Ada，标志具身AI实用化加速。",
+     "title": "华为昇腾Atlas 650E适配DeepSeek-V4.1-Flash推理提速",
+     "url": "https://www.ithome.com/1/050/668.htm",
+     "source": "IT之家",
+     "one_liner": "Atlas 650E深度适配DeepInfer算子库，单卡解码突破5000 tokens/s，吞吐最高提升81.4%",
      "impact": "high"
     },
     {
-     "title": "传Grok蒸馏Claude，马斯克炮轰媒体",
-     "url": "http://www.geekpark.net/news/376183",
-     "source": "极客公园",
-     "one_liner": "《纽约时报》称SpaceX工程师用Anthropic模型训练Grok，马斯克在X上抨击报道，争议发酵。",
-     "impact": "high"
-    },
-    {
-     "title": "Kimi K3.2 Flash API上线，百万输入仅2元",
-     "url": "http://www.geekpark.net/news/376058",
-     "source": "极客公园",
-     "one_liner": "Kimi K3.2 Flash API正式开放，主打低成本高速推理，进一步搅动大模型API价格战。",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "安全与合规",
-   "items": [
-    {
-     "title": "Google遭攻击，Carbon等模型专有代码被盗",
-     "url": "http://www.geekpark.net/news/376122",
-     "source": "极客公园",
-     "one_liner": "黑客窃取Google Hydrogen、Carbon两款顶级AI模型专有代码，美国方面正展开调查。",
-     "impact": "high"
-    },
-    {
-     "title": "Anthropic Claude Desktop隐私集体诉讼",
-     "url": "https://www.hallattorneys.com/dockets/anthropic",
+     "title": "ChatGPT桌面端关闭训练分析仍上传本地代码",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
      "source": "Hacker News",
-     "one_liner": "针对Claude Desktop隐私问题的集体诉讼正式立案，AI产品数据合规压力持续加大。",
-     "impact": "medium"
+     "one_liner": "HN热议ChatGPT Desktop即便关闭训练与分析开关仍上传用户本地代码文件",
+     "impact": "high"
     },
     {
-     "title": "Google Gemini被黑，AI模型成攻击新目标",
-     "url": "https://www.tmtpost.com/8258999.html",
-     "source": "钛媒体",
-     "one_liner": "AI公司除防竞争外还需防对手通过入侵与蒸馏绕过研发，模型资产成黑客新目标。",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "产业与生态",
-   "items": [
-    {
-     "title": "超1.8万GitHub仓库采用「拒绝Claude」许可证",
-     "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
-     "source": "爱范儿",
-     "one_liner": "大量开源项目以许可证形式拒绝Claude抓取数据，社区对AI训练数据边界博弈升级。",
-     "impact": "medium"
+     "title": "ChatGPT与Claude非预期数据收集引发HN隐私讨论",
+     "url": "https://www.v2ex.com/t/1269183",
+     "source": "V2EX",
+     "one_liner": "HN热帖聚焦Coding Agent非预期收集用户本地信息，社区隐私关注度骤升",
+     "impact": "high"
     },
     {
-     "title": "威云创达Day 0支持Sand.ai MAGI-2本地部署",
-     "url": "https://www.qbitai.com/2026/12/520260.html",
-     "source": "量子位",
-     "one_liner": "威云创达首发支持Sand.ai新一代视频模型MAGI-2本地部署，加速AI视频创作技术落地。",
-     "impact": "low"
-    },
-    {
-     "title": "法律AI面壁智法：为自己挑选的极限考试",
-     "url": "http://www.geekpark.net/news/376116",
+     "title": "OpenAI推iPhone五分钟自制App告别应用商店",
+     "url": "http://www.geekpark.net/news/376182",
      "source": "极客公园",
-     "one_liner": "法律科技从大模型商业化金矿转向深度垂直落地，面壁智法探索法律AI专业壁垒。",
+     "one_liner": "OpenAI让用户在iPhone上一句话生成专属App，意图重构应用商店范式",
+     "impact": "medium"
+    },
+    {
+     "title": "2026年12月AI模型官方发布追踪汇总",
+     "url": "https://www.naumanchaudhry.me/blog/ai-model-releases",
+     "source": "Web",
+     "one_liner": "仅收录官方页面发布的12月最新AI模型，便于快速跟踪版本动态",
+     "impact": "medium"
+    },
+    {
+     "title": "30天44个AI模型发布，追踪口径分歧引讨论",
+     "url": "https://tech-insider.org/ai-model-releases-44-in-30-days-trackers-disagree-december",
+     "source": "Web",
+     "one_liner": "不同追踪平台对「发布」定义不一，OpenAI等厂商口径差异致统计矛盾",
+     "impact": "low"
+    },
+    {
+     "title": "2026年度最大AI发布：9款模型登顶独立指数",
+     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
+     "source": "Web",
+     "one_liner": "FourWeekMBA依据独立基准指数评选2026年表现最突出的九款AI模型",
+     "impact": "low"
+    },
+    {
+     "title": "TECH SHOW 2026年12月AI行业动态周报",
+     "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
+     "source": "Web",
+     "one_liner": "汇总12月下旬AI行业重要动态，覆盖融资、产品与政策信号",
      "impact": "low"
     }
    ]
   },
   {
-   "title": "行业观察",
+   "title": "产业·投融资·政策",
    "items": [
     {
-     "title": "30天44个AI模型发布，追踪器数据出现分歧",
-     "url": "https://tech-insider.org/ai-model-releases-44-in-30-days-trackers-disagree-december",
-     "source": "tech-insider",
-     "one_liner": "12月AI模型发布节奏密集，各追踪平台对「发布」定义不一导致统计口径分歧。",
-     "impact": "low"
+     "title": "400台机器人落地，具身智能迎来2027分水岭",
+     "url": "https://www.tmtpost.com/8258722.html",
+     "source": "钛媒体",
+     "one_liner": "400台机器人实际部署验证，具身智能从演示走向「干中学」规模化落地时代",
+     "impact": "high"
     },
     {
-     "title": "2026年度九大AI重磅发布盘点",
-     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
-     "source": "FourWeekMBA",
-     "one_liner": "独立榜单选出2026年九大最具影响力AI模型发布，反映年度技术竞争格局。",
-     "impact": "low"
+     "title": "AI坟场：盘点2026年未成功的AI项目与创业公司",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "source": "TechCrunch",
+     "one_liner": "从Apple跳票的Siri AI到OpenAI混乱的超级App，梳理年度AI项目失败案例",
+     "impact": "medium"
+    },
+    {
+     "title": "投降还是重生：2027具身行业待回答的7个问题",
+     "url": "http://www.geekpark.net/news/376172",
+     "source": "极客公园",
+     "one_liner": "行业喧嚣背后，真正推进者关注非共识实践与完整路线图而非走一步看一步",
+     "impact": "medium"
+    },
+    {
+     "title": "企业级AI Agent为何正在批量死亡",
+     "url": "http://www.geekpark.net/news/376088",
+     "source": "极客公园",
+     "one_liner": "Arrakis Security报告揭示数千企业生产环境中AI Agent的隐性故障与安全盲区",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "工具与实践",
+   "items": [
+    {
+     "title": "纯本地规则为Agent腾出4万Token上下文",
+     "url": "https://my.oschina.net/u/5783135/blog/19844775",
+     "source": "开源中国",
+     "one_liner": "不改源码不额外调用大模型，本地规则将总输入Token砍30.7%、末轮窗口压43.8%",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "学术前沿",
+   "items": [
+    {
+     "title": "OpenAI华人研究员一行代码攻克灵巧手转笔",
+     "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+     "source": "InfoQ中文",
+     "one_liner": "Coding Agent跨界应用于机器人灵巧操作，一行代码突破灵巧手转笔难题",
+     "impact": "medium"
     }
    ]
   }
  ],
  "usage": {
-  "completion_tokens": 4330,
-  "prompt_tokens": 2058,
-  "total_tokens": 6388,
+  "completion_tokens": 4105,
+  "prompt_tokens": 2053,
+  "total_tokens": 6158,
   "completion_tokens_details": {
-   "reasoning_tokens": 3369,
-   "text_tokens": 961
+   "reasoning_tokens": 2938,
+   "text_tokens": 1167
   },
   "prompt_tokens_details": {
    "cached_tokens": 256

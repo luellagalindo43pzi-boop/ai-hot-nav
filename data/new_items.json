@@ -1,103 +1,103 @@
 [
  {
-  "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-  "url": "https://www.qbitai.com/2026/12/520277.html",
-  "published": "Thu, 31 Dec 2026 03:41:23 +0000",
-  "summary": "",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 28.7
- },
- {
-  "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
-  "url": "http://www.geekpark.net/news/376183",
-  "published": "Thu, 31 Dec 2026 08:49:46 +0800",
-  "summary": "\nGrok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》\n12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。\n《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止。这种利用一个模型的输出来训练另一个模型的做法，通常被称为「蒸馏」。据该报报道，Ant",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 26.88
- },
- {
-  "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-  "url": "https://www.hallattorneys.com/dockets/anthropic",
-  "published": "Thu, 31 Dec 2026 05:56:02 +0000",
-  "summary": "Comments",
-  "source": "Hacker News",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 25.83
- },
- {
-  "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-  "url": "https://www.qbitai.com/2026/12/520260.html",
-  "published": "Thu, 31 Dec 2026 03:16:53 +0000",
-  "summary": "让前沿模型真正服务于生产",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
-  "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
-  "published": "Thu, 31 Dec 2026 00:13:44 +0000",
-  "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗\n· Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台\n· 高盛预计，AI 相关安全支出年增速或达 45% 至 50%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-  "source": "爱范儿",
-  "feed_weight": 7,
-  "region": "cn",
-  "score": 23.52
- },
- {
-  "title": "Google的Gemini被黑了，AI模型成了黑客的新目标",
-  "url": "https://www.tmtpost.com/8258999.html",
-  "published": "Thu, 31 Dec 2026 11:06:36 +0800",
-  "summary": "过去，AI公司需要防止竞争对手训练出比自己更强的模型；现在，它们还需要防止竞争对手通过入侵、蒸馏等方式，绕过自己的研发投入。",
-  "source": "钛媒体",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 22.96
- },
- {
-  "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」",
-  "url": "http://www.geekpark.net/news/376122",
-  "published": "Wed, 30 Dec 2026 08:26:34 +0800",
-  "summary": "\n&nbsp;Google 遭受网络攻击，Hydrogen 、 Carbon 数据被盗\n美国方面正在调查 Google 遭遇的网络攻击事件：黑客窃取了 Google 两款顶级 AI 模型的专有代码。这暴露出全球大型科技企业最宝贵的知识产权，极易成为网络入侵的目标。\nAlphabet 旗下的 Google 周二表示，12 月 24‑25 日，托管 Gemini 高级模型的一处测试环境遭到网络入侵。攻击者获取了 Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型的代码副本。\nGoogle 表示，暂无证据显示模型被篡改、存在内部人员涉案，也没有客户、用户、训练数据遭到非",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 22.96
- },
- {
-  "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
-  "url": "http://www.geekpark.net/news/376116",
-  "published": "Tue, 29 Dec 2026 21:40:14 +0800",
-  "summary": "\n\n作者｜Cynthia\n编辑｜郑玄\n&nbsp;\n\n\n资本的嗅觉，总是比大众提前半拍感受到水温的变化。\n时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资总和，AI+法律的市场情绪瞬间被推向顶点。\n但高速增长的故事，到了 2026 年，就被画上了休止符：截至今年前三季度，全球范围内法律 AI 的融资额为 29 亿美元，相比 202",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 22.96
- },
- {
-  "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
-  "url": "http://www.geekpark.net/news/376058",
-  "published": "Tue, 29 Dec 2026 08:35:50 +0800",
-  "summary": "\nDeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡\n近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。\n他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。\n他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手中的事，一起欢呼。」（来源：财联社）\n\n",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 22.96
- },
- {
-  "title": "How to get the AI pop-ups in your Google Docs to go away",
-  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-  "published": "Wed, 30 Dec 2026 15:27:00 +0000",
-  "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+  "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
   "source": "TechCrunch AI",
   "feed_weight": 9,
   "region": "global",
   "score": 21.42
+ },
+ {
+  "title": "ChatGPT Desktop uploads local code with training and analytics off",
+  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+  "published": "Thu, 31 Dec 2026 15:01:25 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 21.42
+ },
+ {
+  "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+  "url": "https://www.ithome.com/1/050/668.htm",
+  "published": "Thu, 31 Dec 2026 15:33:34 GMT",
+  "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。▲ Atlas 650E × DeepSeek-V4.1-Flash 性能表现据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模型包含 5520 亿主干参数和 1960 亿 Engram 参数。相比 vLLM-Ascend v0.34.0rc，128K",
+  "source": "IT之家",
+  "feed_weight": 6,
+  "region": "cn",
+  "score": 20.16
+ },
+ {
+  "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+  "url": "https://my.oschina.net/u/5783135/blog/19844775",
+  "published": "Thu, 31 Dec 2026 14:37:29 +0800",
+  "summary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
+  "source": "开源中国",
+  "feed_weight": 6,
+  "region": "cn",
+  "score": 20.16
+ },
+ {
+  "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+  "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+  "published": "Thu, 31 Dec 2026 19:18:24 GMT",
+  "summary": "点击查看原文>",
+  "source": "InfoQ 中文",
+  "feed_weight": 7,
+  "region": "cn",
+  "score": 20.09
+ },
+ {
+  "title": "[OpenAI] 关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+  "url": "https://www.v2ex.com/t/1269183",
+  "published": "2026-12-31T16:11:39Z",
+  "summary": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。\nChatGPT Desktop uploads local code with training and analytics off\nClaude Sift Beacon Evidence",
+  "source": "V2EX 最热",
+  "feed_weight": 5,
+  "region": "cn",
+  "score": 19.25
+ },
+ {
+  "title": "400台机器人，“洗”出了2027具身智能分水岭",
+  "url": "https://www.tmtpost.com/8258722.html",
+  "published": "Thu, 31 Dec 2026 18:02:00 +0800",
+  "summary": "具身智能开启“干中学”时代",
+  "source": "钛媒体",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 19.04
+ },
+ {
+  "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+  "url": "http://www.geekpark.net/news/376182",
+  "published": "Thu, 31 Dec 2026 00:40:55 +0800",
+  "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。\n这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。\n但这一点随着 O",
+  "source": "极客公园",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 19.04
+ },
+ {
+  "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
+  "url": "http://www.geekpark.net/news/376172",
+  "published": "Wed, 30 Dec 2026 18:52:16 +0800",
+  "summary": "具身智能现在太吵了。行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。这些东西不会上热搜，但它们决定这个行业的下一步。我们一直探寻这些。如果你也是——欢迎来到极客公园 In The Loop。👇作者｜Li Yuan2026 年的最后三个月里，对于具身智能行业，是很奇怪的三个月。具身智能很久没有这么热闹过了。几乎每隔几天，就有一个新的机器人视频让人震惊瘫坐，这个也可以做到了吗？但与此同时，过去几年里最希望这些事情发生的一群人，却弥漫着一种丧丧的情绪。过去几年，尽管对于",
+  "source": "极客公园",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 19.04
+ },
+ {
+  "title": "企业级 Agent 为什么正在批量死亡？",
+  "url": "http://www.geekpark.net/news/376088",
+  "published": "Tue, 29 Dec 2026 14:12:41 +0800",
+  "summary": "作者｜Cynthia\n编辑｜郑玄\n\n\n2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。\n在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无数次尝试后的无疾而终。\n为什么被寄予厚望的企业级 Agent，落地后的保质期却如此短暂？\n是否具备自进化能力，或许是其中关键。\n\n\n\n\n\n\n\n\n&nbsp;\n01\n\n\n\n\n\n\n\n\n企业级 Agen",
+  "source": "极客公园",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 19.04
  },
  {
   "source": "Web · www.naumanchaudhry.me",
@@ -117,29 +117,12 @@
   ]
  },
  {
-  "source": "Web · newzvia.com",
-  "title": "Artificial Intelligence News | Latest AI product launches bring new models and tools",
-  "url": "https://newzvia.com/artificial-intelligence-news/latest-ai-product-launches-december-2026",
-  "summary": "# Artificial Intelligence / Latest AI product launches bring new models and tools\n## What the New Products Do\nRecent developments centre on smarter reasoning systems designed to handle complex logic tasks. Companies are also pushing enterprise AI agents and workflows meant to automate office tasks. These tools rely on large language models — the technology behind ChatGPT and its rivals.\n\nVoice AI integration is another big push in the latest round of product updates. Users can now speak to appli",
-  "published_at": "Thu, 24 Dec 2026 09:40:18 GMT",
-  "web_score": 0.7902352515010039,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
-  "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
- },
- {
   "source": "Web · tech-insider.org",
   "title": "AI Model Releases: 44 in 30 Days, Trackers Disagree",
   "url": "https://tech-insider.org/ai-model-releases-44-in-30-days-trackers-disagree-december",
   "summary": "# Why Release Counts Diverge\n## What Counts as a Release?\nOpenAI adds its own twist. Its release notes show GPT-6.2 Cyber, announced December 21 for approved organizations, and GPT-Live-1.2, a voice model announced December 18. They are distinct products, but only one is open to general API users. Whether an invite-only model belongs in a release count is a judgment call that trackers settle differently. A lab that ships several models in one week, as Meta did with its Muse Image 2, Video 2 and ",
   "published_at": "Tue, 29 Dec 2026 12:08:55 GMT",
-  "web_score": 0.7881796908790377,
+  "web_score": 0.793756098886162,
   "score": 78,
   "heat": 78,
   "quality": 78,
@@ -156,7 +139,24 @@
   "url": "https://fourweekmba.com/biggest-ai-releases-2026",
   "summary": "The biggest AI releases of 2026 are the nine models that took first place on an independent index when they came out: five from OpenAI and four from Anthropic. The latest is OpenAI’s GPT-Ada, on 21 December. Only selected companies and research groups can use it.\n\nNo model from Google, Meta, xAI or China took the top spot this year. How the two leaders earn money is on our pages about the OpenAI business model and the Anthropic business model.\n\nThe key insight: First place does not last. GPT-5.4",
   "published_at": "Sat, 26 Dec 2026 07:26:56 GMT",
-  "web_score": 0.7838846009550517,
+  "web_score": 0.7810963076805393,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · techshowasia.substack.com",
+  "title": "Latest AI News: Dec 2026 - TECH SHOW Newsletter",
+  "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
+  "summary": "AI Industry Report: 26 Dec 2026\n\nThe artificial intelligence industry is entering another important phase.\n\nThe competition is no longer just about building smarter chatbots.\n\nTechnology companies are fighting to control the entire AI ecosystem, from advanced models and computing infrastructure to autonomous agents, enterprise applications and scientific research.\n\nThis week brought several important developments.\n\nAnthropic introduced two new Claude models while triggering a debate over access ",
+  "published_at": "Fri, 25 Dec 2026 21:55:05 GMT",
+  "web_score": 0.7730929902657953,
   "score": 78,
   "heat": 78,
   "quality": 78,
