@@ -1,10 +1,10 @@
 {
-  "total": 2469,
+  "total": 2470,
   "categories": {
     "github": 2154,
     "trending": 28,
     "llm": 47,
-    "research": 50,
+    "research": 51,
     "benchmark": 20,
     "daily": 42,
     "nav": 38,
@@ -14,7 +14,7 @@
   },
   "curated": 302,
   "github": 2154,
-  "auto": 13,
+  "auto": 14,
   "total_stars": 32279031,
-  "updated": "2026-12-26"
+  "updated": "2026-12-31"
 }
