@@ -1,0 +1,118 @@
+{
+ "date": "2027-01-02",
+ "title": "AI热榜日报 · 2027-01-02",
+ "generated_at": "2027-01-02T03:57:33+08:00",
+ "model": "本地模板回退",
+ "item_count": 11,
+ "overview": "今日自动抓取 14 条有效 AI 资讯（本版为本地模板日报：模型服务调用失败（https://api.mosi.cn/v1/chat/completions）：primary=HTTP 402: {\"error\":{\"message\":\"billing error\",\"type\":\"billing_）。配置 MODEL_API_KEY 后即可生成模型撰写的深度总览与分板块解读。",
+ "sections": [
+  {
+   "title": "信源 · The Rundown AI",
+   "items": [
+    {
+     "title": "The Rundown’s 2027 AI predictions",
+     "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
+     "source": "The Rundown AI",
+     "one_liner": "PLUS: Anthropic’s hidden Claude checks cause backlash",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · V2EX 最热",
+   "items": [
+    {
+     "title": "[推广] [自荐] 做了一个什么都能回答的 AI 平台，支持 DeepSeek、Kimi 破甲版、GPT、Claude 等 160+ 模型，一个 API Key",
+     "url": "https://www.v2ex.com/t/1269344",
+     "source": "V2EX 最热",
+     "one_liner": "各位 V 友好，我们是 SUSU AI，一个专注于多模型 API 和无审查 AI 服务的小团队。\n不知道大家平时使用 AI 有没有遇到过这样的情况：\n明明问的是",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · 量子位",
+   "items": [
+    {
+     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+     "url": "https://www.qbitai.com/2026/12/520409.html",
+     "source": "量子位",
+     "one_liner": "「我们真是一群弱智。」",
+     "impact": "medium"
+    },
+    {
+     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+     "url": "https://www.qbitai.com/2026/12/520392.html",
+     "source": "量子位",
+     "one_liner": "唐诗、宋词、元曲、明清小说、AI短剧。",
+     "impact": "medium"
+    },
+    {
+     "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+     "url": "https://www.qbitai.com/2026/12/520306.html",
+     "source": "量子位",
+     "one_liner": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · TechCrunch AI",
+   "items": [
+    {
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "source": "TechCrunch AI",
+     "one_liner": "Quitting social media is easier said than done. But, if you're tired of your fee",
+     "impact": "medium"
+    },
+    {
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "source": "TechCrunch AI",
+     "one_liner": "AI may be coming up with ideas of its own now, including a strange new kind of m",
+     "impact": "medium"
+    },
+    {
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI offic",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "source": "TechCrunch AI",
+     "one_liner": "If you think anything is private anymore, ask Alexandr Wang how his day is going",
+     "impact": "medium"
+    },
+    {
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "source": "TechCrunch AI",
+     "one_liner": "Below is a list of some of our favorites that covered cybersecurity and defense,",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · Hacker News",
+   "items": [
+    {
+     "title": "localhost has automatic subdomains",
+     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+     "source": "Hacker News",
+     "one_liner": "Comments",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · Web · aitoolsrecap.com",
+   "items": [
+    {
+     "title": "Every AI Model Released in December 2026",
+     "url": "https://aitoolsrecap.com/Month/December",
+     "source": "Web · aitoolsrecap.com",
+     "one_liner": "5 min read 411 views 30 WED AI News, 30 December 2026: Three Stories Three AI st",
+     "impact": "medium"
+    }
+   ]
+  }
+ ],
+ "usage": {}
+}

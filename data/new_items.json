@@ -1,110 +1,110 @@
 [
  {
-  "title": "Edge AI Daily 早报（1月1日）",
-  "url": "https://www.tmtpost.com/8259821.html",
-  "published": "Fri, 01 Jan 2027 09:12:00 +0800",
-  "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能达官方约六成。",
-  "source": "钛媒体",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 34.72
- },
- {
-  "title": "这年头具身大模型的就业面，属实有点广了啊…",
-  "url": "https://www.qbitai.com/2026/12/520408.html",
-  "published": "Thu, 31 Dec 2026 08:16:03 +0000",
-  "summary": "模型能力用于新的行业作业任务",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 28.7
- },
- {
-  "title": "清华三兄弟：Skydive还需要更本质的创新",
-  "url": "https://www.qbitai.com/2026/12/520348.html",
-  "published": "Thu, 31 Dec 2026 07:40:32 +0000",
-  "summary": "时空稀疏视觉大模型XeeAGI，面世了",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-  "url": "https://www.qbitai.com/2026/12/520322.html",
-  "published": "Thu, 31 Dec 2026 06:30:02 +0000",
-  "summary": "连10后都进命题组了",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-  "url": "https://www.qbitai.com/2026/12/520317.html",
-  "published": "Thu, 31 Dec 2026 05:28:39 +0000",
-  "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-  "source": "量子位",
-  "feed_weight": 10,
-  "region": "cn",
-  "score": 23.8
- },
- {
-  "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
-  "url": "https://www.ithome.com/1/050/743.htm",
-  "published": "Fri, 01 Jan 2027 05:19:47 GMT",
-  "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。用户即便关闭了模型训练权限和本地分析功能，应用仍会把本地代码的改动上传到 OpenAI 的分析端点。报告同时强调，测试无法证明这些数据是否被 OpenAI 保留，也无法证明数据是否被用于模型训练。IT之家援引博文介绍，本次测试对象为 macOS arm64 平台上的 ChatGPT Desktop ",
-  "source": "IT之家",
-  "feed_weight": 6,
-  "region": "cn",
-  "score": 23.1
- },
- {
-  "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
-  "url": "https://www.ithome.com/1/050/761.htm",
-  "published": "Fri, 01 Jan 2027 06:02:44 GMT",
-  "summary": "IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析，认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan Patel）今天（1 月 1 日）在 X 平台发布推文，表示外界一直有声音称 Grok 5 源自 Anthropic 的模型，但在他看来事实并非如此。为佐证这一判断，帕特尔发布了一张基于 SemiAnalysis 旗下 GDPx 基准测试绘制的雷",
-  "source": "IT之家",
-  "feed_weight": 6,
-  "region": "cn",
-  "score": 20.16
- },
- {
-  "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
-  "url": "http://www.geekpark.net/news/376244",
-  "published": "Fri, 01 Jan 2027 08:44:12 +0800",
-  "summary": "\nSpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成\nSpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。\n已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美元。Grok.com 上 Ultra 的月费为 200 美元，而苹果美国 App Store 中，Grok Build（",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 19.04
- },
- {
-  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
-  "url": "https://latent.space/p/ainews-grok-5/",
-  "published": "Fri, 01 Jan 2027 02:03:22 GMT",
-  "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
-  "source": "Latent Space",
+  "title": "The Rundown’s 2027 AI predictions",
+  "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
+  "published": "Fri, 01 Jan 2027 11:00:00 GMT",
+  "summary": "PLUS: Anthropic’s hidden Claude checks cause backlash",
+  "source": "The Rundown AI",
   "feed_weight": 8,
   "region": "global",
-  "score": 19.04
+  "score": 22.96
  },
  {
-  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-  "published": "Wed, 30 Dec 2026 22:45:31 GMT",
-  "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
-  "source": "Latent Space",
-  "feed_weight": 8,
+  "title": "[推广] [自荐] 做了一个什么都能回答的 AI 平台，支持 DeepSeek、Kimi 破甲版、GPT、Claude 等 160+ 模型，一个 API Key 即可使用",
+  "url": "https://www.v2ex.com/t/1269344",
+  "published": "2027-01-01T15:55:24Z",
+  "summary": "各位 V 友好，我们是 SUSU AI，一个专注于多模型 API 和无审查 AI 服务的小团队。\n不知道大家平时使用 AI 有没有遇到过这样的情况：\n明明问的是一个非常实际的问题，AI 却花了大量篇幅告诉你应该保持理性、遵守法律、咨询专业人士，最后再补充一堆免责声明。\n几百上千字看下来，真正解决问题的内容却没几句。\n有时候甚至连正常的商业分析、小说创作、社会事件讨论、技术研究，也会被直接拒绝。\n更让人无奈的是，你每个月还要为此支付不低的订阅费用。\n所以，我们做了一个自己也想长期使用的产品。\nSUSU AI —— 什么都能回答的 AI。\n🌐 官网：https://ai.susubun.com\n目",
+  "source": "V2EX 最热",
+  "feed_weight": 5,
+  "region": "cn",
+  "score": 19.25
+ },
+ {
+  "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+  "url": "https://www.qbitai.com/2026/12/520409.html",
+  "published": "Thu, 31 Dec 2026 08:08:17 +0000",
+  "summary": "「我们真是一群弱智。」",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 18.9
+ },
+ {
+  "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+  "url": "https://www.qbitai.com/2026/12/520392.html",
+  "published": "Thu, 31 Dec 2026 07:51:19 +0000",
+  "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 18.9
+ },
+ {
+  "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+  "url": "https://www.qbitai.com/2026/12/520306.html",
+  "published": "Thu, 31 Dec 2026 05:21:39 +0000",
+  "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 18.9
+ },
+ {
+  "title": "How to regain control of your feed if you’re sticking with social media",
+  "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+  "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
   "region": "global",
-  "score": 19.04
+  "score": 17.01
  },
  {
-  "source": "Web · fourweekmba.com",
-  "title": "Biggest AI Releases of 2026: The 9 That Took First Place - FourWeekMBA",
-  "url": "https://fourweekmba.com/biggest-ai-releases-2026",
-  "summary": "The biggest AI releases of 2026 are the nine models that took first place on an independent index when they came out: five from OpenAI and four from Anthropic. The latest is OpenAI’s GPT-Ada, on 21 December. Only selected companies and research groups can use it.\n\nNo model from Google, Meta, xAI or China took the top spot this year. How the two leaders earn money is on our pages about the OpenAI business model and the Anthropic business model.\n\nThe key insight: First place does not last. GPT-5.4",
-  "published_at": "Sat, 26 Dec 2026 07:26:56 GMT",
+  "title": "AI is coming up with math that even experts find strange",
+  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+  "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "published": "Wed, 30 Dec 2026 00:02:26 +0000",
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "published": "Tue, 29 Dec 2026 23:23:56 +0000",
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "source": "TechCrunch AI",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "title": "localhost has automatic subdomains",
+  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+  "published": "Fri, 01 Jan 2027 12:46:10 +0000",
+  "summary": "Comments",
+  "source": "Hacker News",
+  "feed_weight": 9,
+  "region": "global",
+  "score": 17.01
+ },
+ {
+  "source": "Web · aitoolsrecap.com",
+  "title": "Every AI Model Released in December 2026",
+  "url": "https://aitoolsrecap.com/Month/December",
+  "summary": "5 min read 411 views 30 WED AI News, 30 December 2026: Three Stories Three AI stories for 30 December 2026: OpenAI adding live iPhone and iPad previews to Codex Cloud, four model releases from Christmas week including Tencent Hy4.1 flash at 74.9% on OSWorld 2.1, and Google shipping admin controls that let its business agent run Anthropic and OpenAI models. 5 min read 524 views 29 TUE AI News, 29 December 2026: Three Stories Three AI stories for 29 December 2026: AWS Bedrock Managed Agents runnin",
+  "published_at": "Thu, 31 Dec 2026 00:00:00 GMT",
   "web_score": 0.787768,
   "score": 78,
   "heat": 78,
@@ -117,46 +117,46 @@
   ]
  },
  {
-  "source": "Web · thehype.news",
-  "title": "AI Model Releases - December 2026 | thehype.news",
-  "url": "https://thehype.news/calendar/releases",
-  "summary": "# AI model releases calendar Beta\nA calendar of every notable AI model release — language models, image, video, speech and music generators — from 43 studios, with release dates, context windows, prices and benchmark results. It currently holds 592 models released over the last twelve months and updates on its own as new models ship.\n\nWhat sets it apart: for each major lab it estimates when the next model is likely to arrive, combining the lab's release history with current rumors, and it collec",
-  "published_at": "Thu, 31 Dec 2026 00:00:00 GMT",
-  "web_score": 0.7733047642164284,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
-  "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
- },
- {
-  "source": "Web · techshowasia.substack.com",
-  "title": "Latest AI News: Dec 2026 - TECH SHOW Newsletter",
-  "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
-  "summary": "AI Industry Report: 26 Dec 2026\n\nThe artificial intelligence industry is entering another important phase.\n\nThe competition is no longer just about building smarter chatbots.\n\nTechnology companies are fighting to control the entire AI ecosystem, from advanced models and computing infrastructure to autonomous agents, enterprise applications and scientific research.\n\nThis week brought several important developments.\n\nAnthropic introduced two new Claude models while triggering a debate over access ",
-  "published_at": "Fri, 25 Dec 2026 21:55:05 GMT",
-  "web_score": 0.7670908664170624,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
-  "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
- },
- {
   "source": "Web · lmmarketcap.com",
-  "title": "LLM Updates (December 2026) - AI Model Releases & Provider Activity | LM Market Cap",
+  "title": "LLM Updates (January 2027) - AI Model Releases & Provider Activity | LM Market Cap",
   "url": "https://lmmarketcap.com/llm-updates",
-  "summary": "# AI Model Releases & Provider Updates\nTracking508 models from 69 providers. See the latest model releases, provider cadence, and endpoint updates.\n\nTotal Tracked\n\n508\n\nlive models\n\nThis Week\n\n9\n\nmodels added\n\nThis Month\n\n43\n\nmodels added\n\nActive Providers\n\n20\n\nreleased in 30 days\n\n## Latest AI News\n\nTechCrunch·Dec 27, 2026\n\n### Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nIt can be a fraught decision for tech companies to restrict AI model capabilities in th",
-  "published_at": "Sun, 27 Dec 2026 00:00:00 GMT",
-  "web_score": 0.7447987050153746,
+  "summary": "# AI Model Releases & Provider Updates\nTracking 501 models from 68 providers. See the latest model releases, provider cadence, and endpoint updates.\n\nTotal Tracked\n\n501\n\nlive models\n\nThis Week\n\n1\n\nmodels added\n\nThis Month\n\n39\n\nmodels added\n\nActive Providers\n\n18\n\nreleased in 30 days\n\n## Latest AI News\n\nThe Decoder·Jan 1, 2027\n\n### Anthropic discloses a second Claude data leak involving fraud detection vendor Sift\n\nThe leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 ",
+  "published_at": "Fri, 01 Jan 2027 12:00:02 GMT",
+  "web_score": 0.7700018095878296,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · thehype.news",
+  "title": "AI Model Releases - January 2027 | thehype.news",
+  "url": "https://thehype.news/calendar/releases",
+  "summary": "# AI model releases calendar Beta\nA calendar of every notable AI model release — language models, image, video, speech and music generators — from 43 studios, with release dates, context windows, prices and benchmark results. It currently holds 553 models released over the last twelve months and updates on its own as new models ship.\n\nWhat sets it apart: for each major lab it estimates when the next model is likely to arrive, combining the lab's release history with current rumors, and it collec",
+  "published_at": "Thu, 31 Dec 2026 00:00:00 GMT",
+  "web_score": 0.7463191582581237,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · fourweekmba.com",
+  "title": "Biggest AI Releases of 2026: The 9 That Took First Place - FourWeekMBA",
+  "url": "https://fourweekmba.com/biggest-ai-releases-2026",
+  "summary": "The biggest AI releases of 2026 are the nine models that took first place on an independent index when they came out: five from OpenAI and four from Anthropic. The latest is OpenAI’s GPT-Ada, on 21 December. Only selected companies and research groups can use it.\n\nNo model from Google, Meta, xAI or China took the top spot this year. How the two leaders earn money is on our pages about the OpenAI business model and the Anthropic business model.\n\nThe key insight: First place does not last. GPT-5.4",
+  "published_at": "Sat, 26 Dec 2026 07:26:56 GMT",
+  "web_score": 0.7414923578961754,
   "score": 78,
   "heat": 78,
   "quality": 78,
