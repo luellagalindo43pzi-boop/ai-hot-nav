@@ -1,137 +1,103 @@
 [
  {
-  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-  "published": "Thu, 31 Dec 2026 18:30:00 +0000",
-  "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-  "source": "TechCrunch AI",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 21.42
+  "title": "Edge AI Daily 早报（1月1日）",
+  "url": "https://www.tmtpost.com/8259821.html",
+  "published": "Fri, 01 Jan 2027 09:12:00 +0800",
+  "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能达官方约六成。",
+  "source": "钛媒体",
+  "feed_weight": 8,
+  "region": "cn",
+  "score": 34.72
  },
  {
-  "title": "ChatGPT Desktop uploads local code with training and analytics off",
-  "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-  "published": "Thu, 31 Dec 2026 15:01:25 +0000",
-  "summary": "Comments",
-  "source": "Hacker News",
-  "feed_weight": 9,
-  "region": "global",
-  "score": 21.42
+  "title": "这年头具身大模型的就业面，属实有点广了啊…",
+  "url": "https://www.qbitai.com/2026/12/520408.html",
+  "published": "Thu, 31 Dec 2026 08:16:03 +0000",
+  "summary": "模型能力用于新的行业作业任务",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 28.7
  },
  {
-  "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-  "url": "https://www.ithome.com/1/050/668.htm",
-  "published": "Thu, 31 Dec 2026 15:33:34 GMT",
-  "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。▲ Atlas 650E × DeepSeek-V4.1-Flash 性能表现据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模型包含 5520 亿主干参数和 1960 亿 Engram 参数。相比 vLLM-Ascend v0.34.0rc，128K",
+  "title": "清华三兄弟：Skydive还需要更本质的创新",
+  "url": "https://www.qbitai.com/2026/12/520348.html",
+  "published": "Thu, 31 Dec 2026 07:40:32 +0000",
+  "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 23.8
+ },
+ {
+  "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+  "url": "https://www.qbitai.com/2026/12/520322.html",
+  "published": "Thu, 31 Dec 2026 06:30:02 +0000",
+  "summary": "连10后都进命题组了",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 23.8
+ },
+ {
+  "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+  "url": "https://www.qbitai.com/2026/12/520317.html",
+  "published": "Thu, 31 Dec 2026 05:28:39 +0000",
+  "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+  "source": "量子位",
+  "feed_weight": 10,
+  "region": "cn",
+  "score": 23.8
+ },
+ {
+  "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+  "url": "https://www.ithome.com/1/050/743.htm",
+  "published": "Fri, 01 Jan 2027 05:19:47 GMT",
+  "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。用户即便关闭了模型训练权限和本地分析功能，应用仍会把本地代码的改动上传到 OpenAI 的分析端点。报告同时强调，测试无法证明这些数据是否被 OpenAI 保留，也无法证明数据是否被用于模型训练。IT之家援引博文介绍，本次测试对象为 macOS arm64 平台上的 ChatGPT Desktop ",
+  "source": "IT之家",
+  "feed_weight": 6,
+  "region": "cn",
+  "score": 23.1
+ },
+ {
+  "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+  "url": "https://www.ithome.com/1/050/761.htm",
+  "published": "Fri, 01 Jan 2027 06:02:44 GMT",
+  "summary": "IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析，认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan Patel）今天（1 月 1 日）在 X 平台发布推文，表示外界一直有声音称 Grok 5 源自 Anthropic 的模型，但在他看来事实并非如此。为佐证这一判断，帕特尔发布了一张基于 SemiAnalysis 旗下 GDPx 基准测试绘制的雷",
   "source": "IT之家",
   "feed_weight": 6,
   "region": "cn",
   "score": 20.16
  },
  {
-  "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
-  "url": "https://my.oschina.net/u/5783135/blog/19844775",
-  "published": "Thu, 31 Dec 2026 14:37:29 +0800",
-  "summary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
-  "source": "开源中国",
-  "feed_weight": 6,
-  "region": "cn",
-  "score": 20.16
- },
- {
-  "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-  "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
-  "published": "Thu, 31 Dec 2026 19:18:24 GMT",
-  "summary": "点击查看原文>",
-  "source": "InfoQ 中文",
-  "feed_weight": 7,
-  "region": "cn",
-  "score": 20.09
- },
- {
-  "title": "[OpenAI] 关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-  "url": "https://www.v2ex.com/t/1269183",
-  "published": "2026-12-31T16:11:39Z",
-  "summary": "在 https://news.ycombinator.com 上看到，现在 Top2 的帖子都是关于 Coding Agent 非预期的收集用户本地信息，Hacker News 中大家对隐私的关注度还是挺高的。\nChatGPT Desktop uploads local code with training and analytics off\nClaude Sift Beacon Evidence",
-  "source": "V2EX 最热",
-  "feed_weight": 5,
-  "region": "cn",
-  "score": 19.25
- },
- {
-  "title": "400台机器人，“洗”出了2027具身智能分水岭",
-  "url": "https://www.tmtpost.com/8258722.html",
-  "published": "Thu, 31 Dec 2026 18:02:00 +0800",
-  "summary": "具身智能开启“干中学”时代",
-  "source": "钛媒体",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 19.04
- },
- {
-  "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
-  "url": "http://www.geekpark.net/news/376182",
-  "published": "Thu, 31 Dec 2026 00:40:55 +0800",
-  "summary": "一直以来，关于 AI 手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI 将根据每个人的需求，一句话帮你生成 App。\n这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给 AI 能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的 iOS 与 App Store 生态，这一点直接决定了几乎所有 iOS 用户都不可能体验到类似安卓上那样快速构建 APP、快速迭代的体验；用手机直接编辑、生成自己独属的 APP，更是天方夜谭。\n但这一点随着 O",
+  "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+  "url": "http://www.geekpark.net/news/376244",
+  "published": "Fri, 01 Jan 2027 08:44:12 +0800",
+  "summary": "\nSpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成\nSpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。\n已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美元。Grok.com 上 Ultra 的月费为 200 美元，而苹果美国 App Store 中，Grok Build（",
   "source": "极客公园",
   "feed_weight": 8,
   "region": "cn",
   "score": 19.04
  },
  {
-  "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
-  "url": "http://www.geekpark.net/news/376172",
-  "published": "Wed, 30 Dec 2026 18:52:16 +0800",
-  "summary": "具身智能现在太吵了。行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。这些东西不会上热搜，但它们决定这个行业的下一步。我们一直探寻这些。如果你也是——欢迎来到极客公园 In The Loop。👇作者｜Li Yuan2026 年的最后三个月里，对于具身智能行业，是很奇怪的三个月。具身智能很久没有这么热闹过了。几乎每隔几天，就有一个新的机器人视频让人震惊瘫坐，这个也可以做到了吗？但与此同时，过去几年里最希望这些事情发生的一群人，却弥漫着一种丧丧的情绪。过去几年，尽管对于",
-  "source": "极客公园",
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "url": "https://latent.space/p/ainews-grok-5/",
+  "published": "Fri, 01 Jan 2027 02:03:22 GMT",
+  "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+  "source": "Latent Space",
   "feed_weight": 8,
-  "region": "cn",
-  "score": 19.04
- },
- {
-  "title": "企业级 Agent 为什么正在批量死亡？",
-  "url": "http://www.geekpark.net/news/376088",
-  "published": "Tue, 29 Dec 2026 14:12:41 +0800",
-  "summary": "作者｜Cynthia\n编辑｜郑玄\n\n\n2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。\n在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无数次尝试后的无疾而终。\n为什么被寄予厚望的企业级 Agent，落地后的保质期却如此短暂？\n是否具备自进化能力，或许是其中关键。\n\n\n\n\n\n\n\n\n&nbsp;\n01\n\n\n\n\n\n\n\n\n企业级 Agen",
-  "source": "极客公园",
-  "feed_weight": 8,
-  "region": "cn",
-  "score": 19.04
- },
- {
-  "source": "Web · www.naumanchaudhry.me",
-  "title": "Latest AI model releases 2026, from official pages only",
-  "url": "https://www.naumanchaudhry.me/blog/ai-model-releases",
-  "summary": "# Latest AI model releases 2026, from official pages only\n## Latest AI model releases 2026: December\n- 21 Dec, Anthropic: Claude Opus 5.6, for long-running agentic coding and knowledge work, and Claude Sonnet 5.6, for well-scoped coding, agent and enterprise work.\n- 21 Dec, Mistral: the Voxtral 3.1 audio models, in public preview.\n- 21 Dec, OpenAI: GPT-6.2 Cyber, for approved organizations only.\n- 18 Dec, Google: Gemini Helium, aimed at high-volume work.\n- 18 Dec, OpenAI: GPT-Live-1.2, a voice m",
-  "published_at": "Fri, 25 Dec 2026 00:00:00 GMT",
-  "web_score": 0.8101787,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
   "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
+  "score": 19.04
  },
  {
-  "source": "Web · tech-insider.org",
-  "title": "AI Model Releases: 44 in 30 Days, Trackers Disagree",
-  "url": "https://tech-insider.org/ai-model-releases-44-in-30-days-trackers-disagree-december",
-  "summary": "# Why Release Counts Diverge\n## What Counts as a Release?\nOpenAI adds its own twist. Its release notes show GPT-6.2 Cyber, announced December 21 for approved organizations, and GPT-Live-1.2, a voice model announced December 18. They are distinct products, but only one is open to general API users. Whether an invite-only model belongs in a release count is a judgment call that trackers settle differently. A lab that ships several models in one week, as Meta did with its Muse Image 2, Video 2 and ",
-  "published_at": "Tue, 29 Dec 2026 12:08:55 GMT",
-  "web_score": 0.793756098886162,
-  "score": 78,
-  "heat": 78,
-  "quality": 78,
-  "cat": "daily",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+  "published": "Wed, 30 Dec 2026 22:45:31 GMT",
+  "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+  "source": "Latent Space",
+  "feed_weight": 8,
   "region": "global",
-  "tags": [
-   "联网搜索",
-   "Tavily"
-  ]
+  "score": 19.04
  },
  {
   "source": "Web · fourweekmba.com",
@@ -139,7 +105,24 @@
   "url": "https://fourweekmba.com/biggest-ai-releases-2026",
   "summary": "The biggest AI releases of 2026 are the nine models that took first place on an independent index when they came out: five from OpenAI and four from Anthropic. The latest is OpenAI’s GPT-Ada, on 21 December. Only selected companies and research groups can use it.\n\nNo model from Google, Meta, xAI or China took the top spot this year. How the two leaders earn money is on our pages about the OpenAI business model and the Anthropic business model.\n\nThe key insight: First place does not last. GPT-5.4",
   "published_at": "Sat, 26 Dec 2026 07:26:56 GMT",
-  "web_score": 0.7810963076805393,
+  "web_score": 0.787768,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · thehype.news",
+  "title": "AI Model Releases - December 2026 | thehype.news",
+  "url": "https://thehype.news/calendar/releases",
+  "summary": "# AI model releases calendar Beta\nA calendar of every notable AI model release — language models, image, video, speech and music generators — from 43 studios, with release dates, context windows, prices and benchmark results. It currently holds 592 models released over the last twelve months and updates on its own as new models ship.\n\nWhat sets it apart: for each major lab it estimates when the next model is likely to arrive, combining the lab's release history with current rumors, and it collec",
+  "published_at": "Thu, 31 Dec 2026 00:00:00 GMT",
+  "web_score": 0.7733047642164284,
   "score": 78,
   "heat": 78,
   "quality": 78,
@@ -156,7 +139,24 @@
   "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
   "summary": "AI Industry Report: 26 Dec 2026\n\nThe artificial intelligence industry is entering another important phase.\n\nThe competition is no longer just about building smarter chatbots.\n\nTechnology companies are fighting to control the entire AI ecosystem, from advanced models and computing infrastructure to autonomous agents, enterprise applications and scientific research.\n\nThis week brought several important developments.\n\nAnthropic introduced two new Claude models while triggering a debate over access ",
   "published_at": "Fri, 25 Dec 2026 21:55:05 GMT",
-  "web_score": 0.7730929902657953,
+  "web_score": 0.7670908664170624,
+  "score": 78,
+  "heat": 78,
+  "quality": 78,
+  "cat": "daily",
+  "region": "global",
+  "tags": [
+   "联网搜索",
+   "Tavily"
+  ]
+ },
+ {
+  "source": "Web · lmmarketcap.com",
+  "title": "LLM Updates (December 2026) - AI Model Releases & Provider Activity | LM Market Cap",
+  "url": "https://lmmarketcap.com/llm-updates",
+  "summary": "# AI Model Releases & Provider Updates\nTracking508 models from 69 providers. See the latest model releases, provider cadence, and endpoint updates.\n\nTotal Tracked\n\n508\n\nlive models\n\nThis Week\n\n9\n\nmodels added\n\nThis Month\n\n43\n\nmodels added\n\nActive Providers\n\n20\n\nreleased in 30 days\n\n## Latest AI News\n\nTechCrunch·Dec 27, 2026\n\n### Google says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nIt can be a fraught decision for tech companies to restrict AI model capabilities in th",
+  "published_at": "Sun, 27 Dec 2026 00:00:00 GMT",
+  "web_score": 0.7447987050153746,
   "score": 78,
   "heat": 78,
   "quality": 78,

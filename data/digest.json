@@ -1,140 +1,118 @@
 {
  "date": "2027-01-01",
  "title": "AI热榜日报 · 2027-01-01",
- "generated_at": "2027-01-01T03:57:07+08:00",
- "model": "Agnes AI · agnes-2.5-flash",
- "item_count": 14,
- "overview": "华为昇腾Atlas 650E深度适配DeepSeek-V4.1-Flash，单卡解码突破5000 tokens/s；ChatGPT桌面端被曝非预期上传本地代码，隐私争议发酵；OpenAI推iPhone一句话生成App；400台机器人落地，具身智能进入「干中学」分水岭。",
+ "generated_at": "2027-01-01T15:05:04+08:00",
+ "model": "本地模板回退",
+ "item_count": 11,
+ "overview": "今日自动抓取 14 条有效 AI 资讯（本版为本地模板日报：模型服务调用失败（https://api.mosi.cn/v1/chat/completions）：primary=HTTP 402: {\"error\":{\"message\":\"billing error\",\"type\":\"billing_）。配置 MODEL_API_KEY 后即可生成模型撰写的深度总览与分板块解读。",
  "sections": [
   {
-   "title": "大模型与产品",
+   "title": "信源 · 钛媒体",
    "items": [
     {
-     "title": "华为昇腾Atlas 650E适配DeepSeek-V4.1-Flash推理提速",
-     "url": "https://www.ithome.com/1/050/668.htm",
-     "source": "IT之家",
-     "one_liner": "Atlas 650E深度适配DeepInfer算子库，单卡解码突破5000 tokens/s，吞吐最高提升81.4%",
-     "impact": "high"
-    },
-    {
-     "title": "ChatGPT桌面端关闭训练分析仍上传本地代码",
-     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-     "source": "Hacker News",
-     "one_liner": "HN热议ChatGPT Desktop即便关闭训练与分析开关仍上传用户本地代码文件",
-     "impact": "high"
-    },
-    {
-     "title": "ChatGPT与Claude非预期数据收集引发HN隐私讨论",
-     "url": "https://www.v2ex.com/t/1269183",
-     "source": "V2EX",
-     "one_liner": "HN热帖聚焦Coding Agent非预期收集用户本地信息，社区隐私关注度骤升",
-     "impact": "high"
-    },
-    {
-     "title": "OpenAI推iPhone五分钟自制App告别应用商店",
-     "url": "http://www.geekpark.net/news/376182",
-     "source": "极客公园",
-     "one_liner": "OpenAI让用户在iPhone上一句话生成专属App，意图重构应用商店范式",
-     "impact": "medium"
-    },
-    {
-     "title": "2026年12月AI模型官方发布追踪汇总",
-     "url": "https://www.naumanchaudhry.me/blog/ai-model-releases",
-     "source": "Web",
-     "one_liner": "仅收录官方页面发布的12月最新AI模型，便于快速跟踪版本动态",
-     "impact": "medium"
-    },
-    {
-     "title": "30天44个AI模型发布，追踪口径分歧引讨论",
-     "url": "https://tech-insider.org/ai-model-releases-44-in-30-days-trackers-disagree-december",
-     "source": "Web",
-     "one_liner": "不同追踪平台对「发布」定义不一，OpenAI等厂商口径差异致统计矛盾",
-     "impact": "low"
-    },
-    {
-     "title": "2026年度最大AI发布：9款模型登顶独立指数",
-     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
-     "source": "Web",
-     "one_liner": "FourWeekMBA依据独立基准指数评选2026年表现最突出的九款AI模型",
-     "impact": "low"
-    },
-    {
-     "title": "TECH SHOW 2026年12月AI行业动态周报",
-     "url": "https://techshowasia.substack.com/p/latest-ai-news-dec-2026",
-     "source": "Web",
-     "one_liner": "汇总12月下旬AI行业重要动态，覆盖融资、产品与政策信号",
-     "impact": "low"
-    }
-   ]
-  },
-  {
-   "title": "产业·投融资·政策",
-   "items": [
-    {
-     "title": "400台机器人落地，具身智能迎来2027分水岭",
-     "url": "https://www.tmtpost.com/8258722.html",
+     "title": "Edge AI Daily 早报（1月1日）",
+     "url": "https://www.tmtpost.com/8259821.html",
      "source": "钛媒体",
-     "one_liner": "400台机器人实际部署验证，具身智能从演示走向「干中学」规模化落地时代",
-     "impact": "high"
-    },
-    {
-     "title": "AI坟场：盘点2026年未成功的AI项目与创业公司",
-     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-     "source": "TechCrunch",
-     "one_liner": "从Apple跳票的Siri AI到OpenAI混乱的超级App，梳理年度AI项目失败案例",
-     "impact": "medium"
-    },
-    {
-     "title": "投降还是重生：2027具身行业待回答的7个问题",
-     "url": "http://www.geekpark.net/news/376172",
-     "source": "极客公园",
-     "one_liner": "行业喧嚣背后，真正推进者关注非共识实践与完整路线图而非走一步看一步",
-     "impact": "medium"
-    },
-    {
-     "title": "企业级AI Agent为何正在批量死亡",
-     "url": "http://www.geekpark.net/news/376088",
-     "source": "极客公园",
-     "one_liner": "Arrakis Security报告揭示数千企业生产环境中AI Agent的隐性故障与安全盲区",
+     "one_liner": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Off",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "工具与实践",
+   "title": "信源 · 量子位",
    "items": [
     {
-     "title": "纯本地规则为Agent腾出4万Token上下文",
-     "url": "https://my.oschina.net/u/5783135/blog/19844775",
-     "source": "开源中国",
-     "one_liner": "不改源码不额外调用大模型，本地规则将总输入Token砍30.7%、末轮窗口压43.8%",
+     "title": "这年头具身大模型的就业面，属实有点广了啊…",
+     "url": "https://www.qbitai.com/2026/12/520408.html",
+     "source": "量子位",
+     "one_liner": "模型能力用于新的行业作业任务",
+     "impact": "medium"
+    },
+    {
+     "title": "清华三兄弟：Skydive还需要更本质的创新",
+     "url": "https://www.qbitai.com/2026/12/520348.html",
+     "source": "量子位",
+     "one_liner": "时空稀疏视觉大模型XeeAGI，面世了",
+     "impact": "medium"
+    },
+    {
+     "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+     "url": "https://www.qbitai.com/2026/12/520322.html",
+     "source": "量子位",
+     "one_liner": "连10后都进命题组了",
+     "impact": "medium"
+    },
+    {
+     "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+     "url": "https://www.qbitai.com/2026/12/520317.html",
+     "source": "量子位",
+     "one_liner": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "学术前沿",
+   "title": "信源 · IT之家",
    "items": [
     {
-     "title": "OpenAI华人研究员一行代码攻克灵巧手转笔",
-     "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
-     "source": "InfoQ中文",
-     "one_liner": "Coding Agent跨界应用于机器人灵巧操作，一行代码突破灵巧手转笔难题",
+     "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
+     "url": "https://www.ithome.com/1/050/743.htm",
+     "source": "IT之家",
+     "one_liner": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。网络安全公司 Mooth 昨日",
+     "impact": "medium"
+    },
+    {
+     "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
+     "url": "https://www.ithome.com/1/050/761.htm",
+     "source": "IT之家",
+     "one_liner": "IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · 极客公园",
+   "items": [
+    {
+     "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+     "url": "http://www.geekpark.net/news/376244",
+     "source": "极客公园",
+     "one_liner": "\nSpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成\nSpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · Latent Space",
+   "items": [
+    {
+     "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 i",
+     "url": "https://latent.space/p/ainews-grok-5/",
+     "source": "Latent Space",
+     "one_liner": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dro",
+     "impact": "medium"
+    },
+    {
+     "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+     "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+     "source": "Latent Space",
+     "one_liner": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · Web · fourweekmba.com",
+   "items": [
+    {
+     "title": "Biggest AI Releases of 2026: The 9 That Took First Place - FourWeekMBA",
+     "url": "https://fourweekmba.com/biggest-ai-releases-2026",
+     "source": "Web · fourweekmba.com",
+     "one_liner": "The biggest AI releases of 2026 are the nine models that took first place on an ",
      "impact": "medium"
     }
    ]
   }
  ],
- "usage": {
-  "completion_tokens": 4105,
-  "prompt_tokens": 2053,
-  "total_tokens": 6158,
-  "completion_tokens_details": {
-   "reasoning_tokens": 2938,
-   "text_tokens": 1167
-  },
-  "prompt_tokens_details": {
-   "cached_tokens": 256
-  }
- }
+ "usage": {}
 }

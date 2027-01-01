@@ -1,7 +1,7 @@
 {
-  "crawled_at": "2026-12-31T19:56:38.939078+00:00",
+  "crawled_at": "2027-01-01T07:04:32.849727+00:00",
   "feeds_total": 34,
-  "feeds_ok": 30,
+  "feeds_ok": 29,
   "feeds": [
     {
       "name": "量子位",
@@ -12,8 +12,8 @@
     {
       "name": "钛媒体",
       "url": "https://www.tmtpost.com/rss",
-      "status": "ok (19)",
-      "items": 19
+      "status": "ok (17)",
+      "items": 17
     },
     {
       "name": "爱范儿",
@@ -102,8 +102,8 @@
     {
       "name": "Import AI",
       "url": "https://importai.substack.com/feed",
-      "status": "ok (20)",
-      "items": 20
+      "status": "HTTP 403",
+      "items": 0
     },
     {
       "name": "TLDR AI",
@@ -209,5 +209,5 @@
     }
   ],
   "new_items": 60,
-  "candidates": 4
+  "candidates": 3
 }
