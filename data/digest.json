@@ -1,114 +1,121 @@
 {
  "date": "2027-01-02",
  "title": "AI热榜日报 · 2027-01-02",
- "generated_at": "2027-01-02T03:57:33+08:00",
+ "generated_at": "2027-01-02T14:36:09+08:00",
  "model": "本地模板回退",
- "item_count": 11,
+ "item_count": 12,
  "overview": "今日自动抓取 14 条有效 AI 资讯（本版为本地模板日报：模型服务调用失败（https://api.mosi.cn/v1/chat/completions）：primary=HTTP 402: {\"error\":{\"message\":\"billing error\",\"type\":\"billing_）。配置 MODEL_API_KEY 后即可生成模型撰写的深度总览与分板块解读。",
  "sections": [
-  {
-   "title": "信源 · The Rundown AI",
-   "items": [
-    {
-     "title": "The Rundown’s 2027 AI predictions",
-     "url": "https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions",
-     "source": "The Rundown AI",
-     "one_liner": "PLUS: Anthropic’s hidden Claude checks cause backlash",
-     "impact": "medium"
-    }
-   ]
-  },
-  {
-   "title": "信源 · V2EX 最热",
-   "items": [
-    {
-     "title": "[推广] [自荐] 做了一个什么都能回答的 AI 平台，支持 DeepSeek、Kimi 破甲版、GPT、Claude 等 160+ 模型，一个 API Key",
-     "url": "https://www.v2ex.com/t/1269344",
-     "source": "V2EX 最热",
-     "one_liner": "各位 V 友好，我们是 SUSU AI，一个专注于多模型 API 和无审查 AI 服务的小团队。\n不知道大家平时使用 AI 有没有遇到过这样的情况：\n明明问的是",
-     "impact": "medium"
-    }
-   ]
-  },
   {
    "title": "信源 · 量子位",
    "items": [
     {
-     "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-     "url": "https://www.qbitai.com/2026/12/520409.html",
+     "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+     "url": "https://www.qbitai.com/2027/01/520632.html",
      "source": "量子位",
-     "one_liner": "「我们真是一群弱智。」",
+     "one_liner": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
      "impact": "medium"
     },
     {
-     "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-     "url": "https://www.qbitai.com/2026/12/520392.html",
+     "title": "OpenAI也在偷偷回传用户隐私数据……",
+     "url": "https://www.qbitai.com/2027/01/520518.html",
      "source": "量子位",
-     "one_liner": "唐诗、宋词、元曲、明清小说、AI短剧。",
+     "one_liner": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
      "impact": "medium"
     },
     {
-     "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-     "url": "https://www.qbitai.com/2026/12/520306.html",
+     "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+     "url": "https://www.qbitai.com/2027/01/520603.html",
      "source": "量子位",
-     "one_liner": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+     "one_liner": "16张卡单月抠出10万利润",
+     "impact": "medium"
+    },
+    {
+     "title": "把AI训疯的研究，顶会ICLR给全满分",
+     "url": "https://www.qbitai.com/2027/01/520618.html",
+     "source": "量子位",
+     "one_liner": "岁月静好的数据也能训出“降临派”AI。",
+     "impact": "medium"
+    },
+    {
+     "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+     "url": "https://www.qbitai.com/2027/01/520542.html",
+     "source": "量子位",
+     "one_liner": "刚道歉又翻车了……",
+     "impact": "medium"
+    },
+    {
+     "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+     "url": "https://www.qbitai.com/2027/01/520456.html",
+     "source": "量子位",
+     "one_liner": "Siri这下怕是真要提前退休了。",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "信源 · TechCrunch AI",
+   "title": "信源 · 钛媒体",
    "items": [
     {
-     "title": "How to regain control of your feed if you’re sticking with social media",
-     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-     "source": "TechCrunch AI",
-     "one_liner": "Quitting social media is easier said than done. But, if you're tired of your fee",
-     "impact": "medium"
-    },
-    {
-     "title": "AI is coming up with math that even experts find strange",
-     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-     "source": "TechCrunch AI",
-     "one_liner": "AI may be coming up with ideas of its own now, including a strange new kind of m",
-     "impact": "medium"
-    },
-    {
-     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI offic",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-     "source": "TechCrunch AI",
-     "one_liner": "If you think anything is private anymore, ask Alexandr Wang how his day is going",
-     "impact": "medium"
-    },
-    {
-     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-     "source": "TechCrunch AI",
-     "one_liner": "Below is a list of some of our favorites that covered cybersecurity and defense,",
+     "title": "Edge AI Daily 早报（1月2日）",
+     "url": "https://www.tmtpost.com/8260236.html",
+     "source": "钛媒体",
+     "one_liner": "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "信源 · Hacker News",
+   "title": "信源 · IT之家",
    "items": [
     {
-     "title": "localhost has automatic subdomains",
-     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-     "source": "Hacker News",
-     "one_liner": "Comments",
+     "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+     "url": "https://www.ithome.com/1/050/945.htm",
+     "source": "IT之家",
+     "one_liner": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨",
+     "impact": "medium"
+    },
+    {
+     "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+     "url": "https://www.ithome.com/1/050/943.htm",
+     "source": "IT之家",
+     "one_liner": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助",
      "impact": "medium"
     }
    ]
   },
   {
-   "title": "信源 · Web · aitoolsrecap.com",
+   "title": "信源 · 极客公园",
    "items": [
     {
-     "title": "Every AI Model Released in December 2026",
-     "url": "https://aitoolsrecap.com/Month/December",
-     "source": "Web · aitoolsrecap.com",
-     "one_liner": "5 min read 411 views 30 WED AI News, 30 December 2026: Three Stories Three AI st",
+     "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+     "url": "http://www.geekpark.net/news/376246",
+     "source": "极客公园",
+     "one_liner": "\n马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰\n1 月 1 日，伊隆 &middot; 马斯克（Elon Musk）在 X 平",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · Web · chatgbot.ai",
+   "items": [
+    {
+     "title": "New AI Models: Latest AI Model Releases for 2027 — ChatGBot",
+     "url": "https://chatgbot.ai/en/blog/2027-ai-model-releases",
+     "source": "Web · chatgbot.ai",
+     "one_liner": "← Back to blog\n\n# New AI models: the latest AI model releases for 2027\n\nBy the C",
+     "impact": "medium"
+    }
+   ]
+  },
+  {
+   "title": "信源 · Web · thehype.news",
+   "items": [
+    {
+     "title": "AI Model Releases - January 2027 | thehype.news",
+     "url": "https://thehype.news/calendar/releases",
+     "source": "Web · thehype.news",
+     "one_liner": "# AI model releases calendar Beta\nA calendar of every notable AI model release —",
      "impact": "medium"
     }
    ]

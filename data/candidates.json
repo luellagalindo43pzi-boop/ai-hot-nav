@@ -1,24 +1,13 @@
 [
  {
   "name": "Hacker News · 外链",
-  "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-  "domain": "charemza.name",
-  "title": "localhost has automatic subdomains",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "domain": "simonwillison.net",
+  "title": "2026 in LLMs: The year of tools in a loop",
   "summary": "Comments",
   "score": 17.01,
   "region": "global",
-  "discovered_at": "2027-01-01T19:57:02.724336+00:00",
-  "status": "pending-review"
- },
- {
-  "name": "Hacker News · 外链",
-  "url": "https://standardebooks.org/blog/public-domain-day-2027",
-  "domain": "standardebooks.org",
-  "title": "Public Domain Day 2027 in Literature",
-  "summary": "Comments",
-  "score": 17.01,
-  "region": "global",
-  "discovered_at": "2027-01-01T19:57:02.724377+00:00",
+  "discovered_at": "2027-01-02T06:35:37.699891+00:00",
   "status": "pending-review"
  },
  {
@@ -29,7 +18,7 @@
   "summary": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技术突破将成为核心驱动力，彻底拉开指数型参与者与线性参与者的发展差距。 技术的浪潮从不以多数人的认知节奏前行。这篇预判既是对行业趋势的系统梳理，也是一次关于 &quot;如何身处 AI 时代&quot; 的提醒 ----...",
   "score": 14.28,
   "region": "cn",
-  "discovered_at": "2027-01-01T19:57:02.724643+00:00",
+  "discovered_at": "2027-01-02T06:35:37.700034+00:00",
   "status": "pending-review"
  }
 ]
